@@ -1,4 +1,6 @@
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { loadConfigFromFile } from 'vite';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 const root=new URL('../',import.meta.url);
@@ -12,8 +14,22 @@ test('Vercel deploys compiled React, not the retired Python static builder',()=>
   assert.ok(cfg.rewrites.some(x=>x.source===route&&x.destination==='/index.html'),'Missing client deep link '+route);
  }
  assert.doesNotMatch(cfg.buildCommand,/python|site-dist/);
- assert.match(read('vite.config.ts'),/base:\s*["']\/["']/);
  assert.match(JSON.parse(read('package.json')).scripts.typecheck,/generate-campus-data\.mjs/, 'Clean checkout must generate the campus schema before TypeScript');
+});
+test('Vite serves the domain root by default and the Pages subpath when configured', async (t) => {
+ const previous = process.env.VITE_BASE;
+ t.after(() => {
+  if (previous === undefined) delete process.env.VITE_BASE;
+  else process.env.VITE_BASE = previous;
+ });
+ const configPath = new URL('../vite.config.ts', import.meta.url);
+ const loadBase = async () => (await loadConfigFromFile(
+  { command: 'build', mode: 'production' }, fileURLToPath(configPath)
+ )).config.base;
+ delete process.env.VITE_BASE;
+ assert.equal(await loadBase(), '/');
+ process.env.VITE_BASE = '/secure-t/';
+ assert.equal(await loadBase(), '/secure-t/');
 });
 test('Four course programs and eighty lesson weeks have canonical source',()=>{
  const content=read('client/src/data/campus.generated.ts');
