@@ -4,6 +4,7 @@ import { useTranslation, type Lang } from "@/lib/i18n";
 
 const LINKS = [
   { href: "/campus", key: "header.campus" },
+  { href: "/trust-safety", key: "header.trust_safety" },
   { href: "/progress", key: "header.progress" },
   { href: "/mentor", key: "header.mentor" },
   { href: "/services", key: "header.services" },

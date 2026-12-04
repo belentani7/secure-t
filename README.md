@@ -1,39 +1,111 @@
-# SECURE T — Campus abierto de seguridad digital
+# SECURE-T — Trust & Safety Architecture, Threat Intelligence & Applied Cybersecurity Campus
 
-**Proyecto recuperado del código de trabajo local el 21 de noviembre de 2026.** Esta es una plataforma educativa independiente, no una simple colección de diseños ni un repositorio con solamente `.gitignore`.
+**Arquitetura & Engenharia Principal:** Pedro Marcos Santos Belentani (`BELENTANI` · 6+ anos em operações globais de Trust & Safety, escalonamento de incidentes críticos, defesa contra desinformação coordenada e segurança aplicada de IA)  
+**Produção / Preview:** `https://secure-t.vercel.app` · **Licença:** MIT · **Idiomas suportados:** PT · ES · EN · CA (+ FR, IT, DE, NL, JA)
 
-## Producto implementado
+---
 
-- Aplicación React 19 con Vite, CSS Tailwind, navegación en `/`, `/campus`, `/progress`, `/mentor`, `/services`, `/notifications`, `/record`, `/credentials`, `/research`, `/faculty`, `/admin` y `/settings`. Estas rutas son pantallas de demostración del producto; las funciones que requieran un servicio externo o autenticación no están garantizadas.
-- Material formativo conservado en `campus/`, con planes, ejercicios, itinerarios, laboratorios **simulados** y recursos accesibles por navegador, sin conectar con sistemas de terceros.
-- Las pantallas principales se cargan con React real desde `client/src/main.tsx` y un `client/index.html` válido. La portada decorativa previa se conserva como copia de seguridad fuera del repositorio.
-- La traducción ya se inicializa desde `I18nProvider` antes de ejecutar los hooks de idioma.
+## 1. Problema que Resolve (PT / ES / EN)
 
-## Ejecutar
+- **Português:** Plataformas educacionais de cibersegurança e moderação costumam falhar em dois extremos: ou entregam teoria passiva desconectada de incidentes reais, ou simulam "painéis SOC" puramente decorativos sem rigor probatório. **Secure-T** unifica um campus universitário aberto (4 programas de 20 semanas = 80 semanas de currículo estruturado) com laboratórios **100% determinísticos e offline-first** para **Defesa contra Comportamento Inautêntico Coordenado (CIB / DISARM)**, **Calibração de Triagem de Incidentes (Precisão / Recall / F1 sob os Princípios de Santa Clara & EU DSA)** e **Red-Teaming / Policy Enforcement de LLMs (OWASP LLM Top 10)** — sem telemetria invasiva e sem conexões externas falsas.
+- **Español:** Une formación abierta basada en evidencias (ciberseguridad ofensiva, defensa SOC, IA aplicada segura y gobernanza/compliance) con estaciones operativas deterministas en el navegador (`/trust-safety`, `/campus`, `SOC Decision Lab`, `Threat Modeling Studio`) que distinguen estrictamente entre correlación técnica verificable y atribución geopolítica.
+- **English:** Bridges academic cybersecurity depth and real-world **Trust & Safety / Integrity Engineering** through deterministic client-side telemetry engines, auditable chain-of-custody workflows, and multi-layer LLM guardrail benchmarking (`Attack Success Rate` vs. `False Refusal Rate`).
 
-```bash
-npm ci --no-audit --no-fund --legacy-peer-deps
-npm run typecheck
-node --test tests/react-entry-integrity.test.mjs
-npm run build
-node scripts/verify-bundle.mjs
-npm run dev
-# O bien: npm run quality:check para ejecutar todas las pruebas y el build
+---
+
+## 2. Arquitetura Técnica
+
+```mermaid
+flowchart TD
+    subgraph Curriculum["Currículo Canônico (campus/cursos/*)"]
+        C1["ciber-ofensiva (20 semanas)"]
+        C2["ciber-defensiva (20 semanas)"]
+        C3["ia-aplicada-segura (20 semanas)"]
+        C4["gobernanza-compliance (20 semanas)"]
+    end
+
+    Gen["scripts/generate-campus-data.mjs"]
+    Sync["scripts/sync-campus.mjs"]
+    Schema["client/src/data/campus.generated.ts"]
+
+    Curriculum --> Gen --> Schema
+    Curriculum --> Sync --> StaticCampus["dist/public/campus/full/*"]
+
+    subgraph ReactApp["Aplicação React 19 + TypeScript (client/src)"]
+        Router["App.tsx (Wouter + I18nProvider 9 idiomas)"]
+        Home["/ · Portada & Catálogo"]
+        Campus["/campus · Leitor Curricular & Progresso Local"]
+        TSLab["/trust-safety · Trust & Safety + LLM Red-Team Lab"]
+        TSEngine["lib/trust-safety-engine.ts (CIB + Matriz F1 + DLP/Guardrails)"]
+    end
+
+    Schema --> Campus
+    Router --> Home
+    Router --> Campus
+    Router --> TSLab
+    TSLab --> TSEngine
+    TSEngine --> LocalAudit["localStorage (secureT.trustSafetyLab.v1) + Export JSON"]
+    Verify["scripts/verify-bundle.mjs"]
+    ReactApp --> Verify
+    StaticCampus --> Verify
 ```
 
-`npm run build` produce `dist/public` (sitio estático). El verificador comprueba que existe un **bundle React real**, que el HTML apunta a recursos JavaScript/CSS existentes y que el campus publicado contiene sus rutas y estilos. Las rutas del router requieren fallback a `index.html` en el proveedor de hosting.
+### Módulos Principais do Laboratório `/trust-safety` (`client/src/lib/trust-safety-engine.ts`)
+1. **Defesa contra Desinformação Coordenada (CIB / FIMI / DISARM):** Calcula o *Temporal Synchrony Index (TSI)*, *Infrastructure Reuse Score (IRS)* e *Narrative Similarity Score (NMS)* sobre janelas de rajada, concentração de sub-redes ASN, domínios efêmeros/punycode e sobreposição estrutural DOM, aplicando teto ético de atribuição (`TECHNICAL_CLUSTER_ONLY` vs. `CORROBORATED_CAMPAIGN`).
+2. **Mesa de Triagem de Incidentes & Calibração F1:** Avalia decisões de severidade (`P0`–`P3`) e contenção contra casos reais de estudo (incluindo controles benignos de sátira política multilíngue e jornalismo OSINT redigido para medir e evitar sobrecensura).
+3. **Avaliador LLM Red-Teaming & Policy Enforcement:** Pipeline client-side com 5 camadas comutáveis (*Instruction Hierarchy Guard*, *Multilingual Harm Scanner*, *Base64/Payload Entropy Detector*, *Deterministic DLP Redactor* e *Defensive Context Calibration*), medindo `ASR`, `FRR` e cobertura de defesa em tempo real.
 
-## Limitaciones explícitas
+---
 
-No se emiten diplomas oficiales. Las acciones con IA, credenciales, autenticación o notificaciones requieren integraciones y no deben confundirse con prestaciones ya desplegadas. Las pruebas de compilación y tipado no sustituyen la navegación visual ni las pruebas reales de acceso. La publicación en Vercel no queda verificada solo por incluir `vercel.json`.
+## 3. Stack Tecnológica Real
 
-## Procedencia y seguridad
+| Camada | Tecnologias Verificadas no Repositório |
+|---|---|
+| **Frontend & UI** | React `19.3`, TypeScript `5.6` (`strict`), Vite `8.3`, Tailwind CSS `4.3`, Radix UI, Wouter `3.12`, Lucide Icons |
+| **Motores Determinísticos** | `trust-safety-engine.ts` (TypeScript puro), `campus/academia/triage-core.mjs`, `campus/academia/threat-core.mjs` |
+| **Internacionalização & A11y** | `I18nProvider` próprio (`pt`, `es`, `en`, `ca`, `fr`, `it`, `de`, `nl`, `ja`), WCAG AA, `:focus-visible`, `prefers-reduced-motion` |
+| **Qualidade & Verificação** | Vitest `5.0`, Node Native Test Runner (`node --test`), `tsc --noEmit`, `scripts/verify-bundle.mjs` |
+| **Backend Opcional / Tutor** | Express `4.22` (`index.ts`) + integração local opcional com Ollama |
 
-Fuente: `webs-reparadas/secure-t` del workspace autorizado. Se conservaron los originales. Se excluyeron los historiales de auditoría, versiones experimentales no elegidas y archivos privados de credenciales. Consulta `RECOVERY_SOURCE_20261121.json` para el recuento técnico de archivos recuperados.
+---
 
-Este repositorio unifica el código ejecutable, el campus y los materiales educativos sin declarar cientos de experimentos como productos independientes.
+## 4. Instalação e Execução em 3 Comandos
 
+```powershell
+npm ci --legacy-peer-deps --no-audit --no-fund
+npm run quality:check
+npm run dev
+```
 
-### Correcciones de reproducibilidad (21-11-2026)
+### Comandos Individuais de Verificação (CI / Produção)
 
-El desarrollo y las pruebas regeneran el currículo antes de cargar React; de esta forma una instalación limpia no depende de un archivo de campus generado en una sesión anterior. Se incluye `pnpm-workspace.yaml` con la única excepción de compilación permitida (`esbuild`) y el override de `body-parser` ya presente en el lockfile. La portada distingue explícitamente los indicadores ficticios de ejemplo del progreso real de un alumno. Estos cambios no acreditan cuentas, titulaciones ni funciones remotas que aún no estén implementadas.
+```powershell
+node --test tests/react-entry-integrity.test.mjs tests/deployment-integrity.test.mjs tests/reliability-20261121.test.mjs
+npm run typecheck
+npm test
+npm run build
+node scripts/verify-bundle.mjs
+```
+
+---
+
+## 5. Variáveis de Ambiente (`.env.example`)
+
+A aplicação React e todos os laboratórios do campus funcionam **100% offline-first no navegador sem variáveis de ambiente**. Para executar o servidor opcional Express/Tutor (`npm start`), copie `.env.example` para `.env` (nunca versione `.env`):
+
+| Variável | Obrigatória (Frontend) | Finalidade (Servidor Opcional) |
+|---|---|---|
+| `NODE_ENV` | Não | Ambiente de execução (`development` / `production`) |
+| `PORT` | Não | Porta HTTP do servidor Express (`3000` por padrão) |
+| `SECURE_T_TUTOR_API_KEY` | Não | Chave interna para autenticar rotas opcionais do tutor no servidor |
+| `OLLAMA_URL` | Não | Endpoint local do runtime LLM (`http://127.0.0.1:11434`) |
+| `OLLAMA_MODEL` | Não | Modelo local utilizado pelo tutor (`llama3.2:3b`) |
+| `POSTGRES_USER` / `POSTGRES_PASSWORD` / `POSTGRES_DB` | Não | Persistência relacional opcional fora do modo estático |
+| `MINIO_ROOT_USER` / `MINIO_ROOT_PASSWORD` | Não | Armazenamento de objetos opcional compativel com S3 |
+
+---
+
+## 6. Limitações Explícitas & Integridade Operacional
+
+- **Sem diplomas oficiais ou telemetria oculta:** O progresso curricular e os relatórios forenses do laboratório permanecem no `localStorage` do dispositivo do estudante, exportáveis em JSON auditável.
+- **Telas institucionais demonstrativas:** As rotas `/record`, `/credentials`, `/faculty`, `/admin` e `/settings` exibem avisos explícitos de modo demonstração e nunca simulam conexões ativas com provedores externos.

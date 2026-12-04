@@ -15,6 +15,7 @@ const Campus = lazy(() => import("./pages/Campus"));
 const ProgressPage = lazy(() => import("./pages/Progress"));
 const Mentor = lazy(() => import("./pages/Mentor"));
 const Services = lazy(() => import("./pages/Services"));
+const TrustSafetyLab = lazy(() => import("./pages/TrustSafetyLab"));
 
 import { useTranslation } from "@/lib/i18n";
 
@@ -43,6 +44,7 @@ function Router() {
       <Switch>
         <Route path={"/"} component={Home} />
         <Route path={"/campus"} component={Campus} />
+        <Route path={"/trust-safety"} component={TrustSafetyLab} />
         <Route path={"/progress"} component={ProgressPage} />
         <Route path={"/mentor"} component={Mentor} />
         <Route path={"/services"} component={Services} />

@@ -410,5 +410,10 @@
   "services.repository": "Ver el c?digo abierto",
   "services.manual": "La contrataci?n se acuerda manualmente y se factura. Este sitio no procesa pagos ni crea una relaci?n de soporte.",
   "services.back_to_campus": "Volver al campus",
-  "header.services": "Servicios"
+  "header.services": "Servicios",
+  "header.trust_safety": "Trust & Safety Lab",
+  "home.ts_lab.badge": "ARQUITECTURA FLAGSHIP · 6+ AÑOS EN ESCALA GLOBAL",
+  "home.ts_lab.title": "Trust & Safety, Inteligencia de Amenazas y Defensa contra Desinformación Coordinada",
+  "home.ts_lab.desc": "Opera el laboratorio determinista client-side de análisis de redes inauténticas (CIB/DISARM), calibración de triaje de incidentes (Precisión/Recall/F1) y Red-Teaming de LLMs con preservación de expresión legítima.",
+  "home.ts_lab.cta": "Abrir Laboratorio Trust & Safety"
 }

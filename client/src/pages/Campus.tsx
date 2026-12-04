@@ -472,7 +472,26 @@ export default function Campus() {
               </h2>
               <p className="mt-4 text-white/70">{t("campus.tools_sub")}</p>
             </div>
-            <ul className="mt-10 divide-y divide-white/10 border-y border-white/10">
+            <div className="mt-8 rounded-2xl border border-[#b8f36b]/35 bg-[#101d24] p-6 sm:flex sm:items-center sm:justify-between sm:gap-6">
+              <div>
+                <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#b8f36b]">
+                  {t("home.ts_lab.badge")}
+                </p>
+                <h3 className="mt-2 font-display text-xl font-bold text-white">
+                  {t("home.ts_lab.title")}
+                </h3>
+                <p className="mt-2 max-w-2xl text-sm text-white/70">
+                  {t("home.ts_lab.desc")}
+                </p>
+              </div>
+              <Link
+                href="/trust-safety"
+                className="mt-4 inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#b8f36b] px-4 py-3 text-sm font-bold text-[#071016] transition hover:bg-[#d0ff9a] sm:mt-0"
+              >
+                {t("home.ts_lab.cta")} <ArrowUpRight className="size-4" />
+              </Link>
+            </div>
+            <ul className="mt-8 divide-y divide-white/10 border-y border-white/10">
               {TOOLS.map(tool => {
                 const Icon = tool.icon;
                 return (

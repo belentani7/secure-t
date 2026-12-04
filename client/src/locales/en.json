@@ -410,5 +410,10 @@
   "services.repository": "View the open-source project",
   "services.manual": "Services are agreed and invoiced manually. This website does not process payments or create a support agreement.",
   "services.back_to_campus": "Back to campus",
-  "header.services": "Services"
+  "header.services": "Services",
+  "header.trust_safety": "Trust & Safety Lab",
+  "home.ts_lab.badge": "FLAGSHIP ARCHITECTURE · 6+ YEARS AT GLOBAL SCALE",
+  "home.ts_lab.title": "Trust & Safety, Threat Intelligence & Coordinated Disinformation Defense",
+  "home.ts_lab.desc": "Operate the deterministic client-side laboratory for Coordinated Inauthentic Behavior (CIB/DISARM) analysis, incident triage Precision/Recall/F1 calibration, and LLM Red-Teaming guardrail evaluation.",
+  "home.ts_lab.cta": "Launch Trust & Safety Lab"
 }
