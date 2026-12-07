@@ -37,13 +37,14 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 
-  <link rel="canonical" href="https://github.com/belentani7/secure-t/campus/credencial.html" />
-<meta property="og:url" content="https://github.com/belentani7/secure-t/campus/credencial.html" />
+  <link rel="canonical" href="https://secure-t-nu2mj0.freebuff.site/campus/credencial.html" />
+<meta property="og:url" content="https://secure-t-nu2mj0.freebuff.site/campus/credencial.html" />
 <meta name="twitter:description" content="Genera y verifica una credencial con sello hash SHA-256, sin servidor." />
 </head>
 <body>
+<a class="skip-link" href="#app">Saltar al contenido</a>
 <header class="topbar"><div class="bar">
-  <a class="brand" href="index.html">← Campus</a>
+  <nav aria-label="Navegación"><a class="brand" href="index.html">← Campus</a></nav>
   <span class="brand"><span>credencial</span></span>
 </div></header>
 <main class="env" id="app">
@@ -65,9 +66,9 @@
     <option value="gobernanza-compliance">Gobernanza y Compliance Digital</option>
   </select>
   <label class="meta">Tu token anónimo (de la página de progreso)</label>
-  <input type="text" id="token" placeholder="ej. 3f2a... (uuid local)">
+  <input aria-label="Token local de progreso" type="text" id="token" placeholder="ej. 3f2a... (uuid local)">
   <label class="meta">Resumen de la evidencia (qué entregaste)</label>
-  <input type="text" id="evidencia" placeholder="ej. mini-SOC: 3 alertas detectadas + timeline">
+  <input aria-label="Evidencia de la practica" type="text" id="evidencia" placeholder="ej. mini-SOC: 3 alertas detectadas + timeline">
   <div class="fila-botones"><button class="btn" id="sellar" type="button">Sellar credencial</button></div>
   <div class="resultado" id="salida" hidden></div>
 

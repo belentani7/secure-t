@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-06
+titulo: Robustez adversaria y testing
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 6: Robustez adversaria y testing
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 6 de 20

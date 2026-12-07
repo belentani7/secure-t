@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-03
+titulo: Ataques a sistemas de IA
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Identificar ataques adversariales, poisoning y prompt injection con ejemplos","Reproducir una prompt injection en un asistente propio de laboratorio","Aplicar defensas: delimitadores, permisos mínimos, validación de output","Conocer MITRE ATLAS como catálogo de ataques a sistemas de IA"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 3: Ataques a sistemas de IA
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 3 de 20

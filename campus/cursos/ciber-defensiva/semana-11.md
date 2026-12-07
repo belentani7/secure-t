@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-11
+titulo: Analisis basico de malware
+year: 4
+semester: 8
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 11: Analisis basico de malware
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 11 de 20

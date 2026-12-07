@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-01
+titulo: Fundamentos de ML sin humo
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Explicar el ciclo datos → modelo → predicción → error sin tecnicismos vacíos","Distinguir aprendizaje supervisado, no supervisado y por refuerzo","Identificar sobreajuste, sesgo y fuga de datos en ejemplos concretos","Entrenar un clasificador de juguete con scikit-learn y datos abiertos"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 1: Fundamentos de ML sin humo
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 1 de 20

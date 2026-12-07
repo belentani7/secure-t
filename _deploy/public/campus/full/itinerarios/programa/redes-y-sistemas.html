@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redes y sistemas para seguridad · SECURE T</title>
+<meta name="description" content="TCP/IP, DNS, TLS, Linux y Windows/AD desde la perspectiva de quien detecta y contiene.">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://secure-t-nu2mj0.freebuff.site/campus/itinerarios/programa/redes-y-sistemas.html">
+<meta property="og:title" content="Redes y sistemas para seguridad · SECURE T"><meta property="og:description" content="TCP/IP, DNS, TLS, Linux y Windows/AD desde la perspectiva de quien detecta y contiene.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://secure-t-nu2mj0.freebuff.site/campus/itinerarios/programa/redes-y-sistemas.html">
+<link rel="stylesheet" href="../programa.css">
+</head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="bar"><div class="bar-in"><a class="wordmark" href="../../index.html">✳ SECURE T</a>
+<nav aria-label="Principal"><a href="../programa.html">Programa 5 años</a><a href="../cursos-completos.html">Cursos</a><a href="../../">Campus</a></nav></div></header>
+<main id="main">
+<p class="kicker">Año 3 · Semestre 5 · Asignatura</p>
+<h1>Redes y sistemas para seguridad</h1>
+<p class="lead">TCP/IP, DNS, TLS, Linux y Windows/AD desde la perspectiva de quien detecta y contiene.</p>
+<p class="meta-line"><span>12 semanas</span><span>120 horas</span>
+<span>Prerrequisitos: ciber-defensiva</span></p>
+<h2>Resultados de aprendizaje</h2><ul class='clean'>
+<li>Leer una captura y reconstruir una conexión extremo a extremo.</li>
+<li>Endurecer Linux y Windows con benchmarks CIS y verificar el cambio.</li>
+<li>Diseñar segmentación y control de acceso con criterios de Zero Trust.</li>
+</ul>
+<h2>Programa semana a semana</h2><div class="wrap"><table>
+<caption>12 semanas · foco, práctica y evidencia de cada unidad</caption>
+<thead><tr><th scope="col">Semana</th><th scope="col">Unidad</th><th scope="col">Foco</th><th scope="col">Práctica</th><th scope="col">Evidencia</th></tr></thead><tbody>
+<tr><td>1</td><td><strong>Modelo TCP/IP y flujo de una conexión</strong></td><td>Seguir un flujo desde SYN hasta cierre y ubicar dónde se puede observar.</td><td>Analizar una captura propia con tcpdump y anotar cada estado.</td><td>Diagrama de secuencia anotado.</td></tr>
+<tr><td>2</td><td><strong>Direccionamiento, NAT y segmentación</strong></td><td>Explicar por qué una red plana amplía el impacto de un compromiso.</td><td>Dividir un rango en VLANs y documentar reglas mínimas.</td><td>Tabla de subredes y matriz de flujos.</td></tr>
+<tr><td>3</td><td><strong>DNS, correo y sus superficies de abuso</strong></td><td>Reconocer spoofing, envenenamiento y abuso de registros.</td><td>Configurar SPF, DKIM y DMARC en un dominio de prueba.</td><td>Informe de entrega y cabeceras verificadas.</td></tr>
+<tr><td>4</td><td><strong>TLS y PKI en producción</strong></td><td>Verificar cadena, revocación y configuración mínima.</td><td>Auditar un TLS propio y corregir protocolos y cifrados.</td><td>Antes/después con evidencia de handshake.</td></tr>
+<tr><td>5</td><td><strong>Linux: permisos, procesos y systemd</strong></td><td>Localizar persistencia y escalada en un host Linux.</td><td>Revisar unidades, cron y capabilities en una VM propia.</td><td>Inventario de persistencia con hallazgos.</td></tr>
+<tr><td>6</td><td><strong>Windows y Active Directory</strong></td><td>Entender identidad, GPO y delegación como superficie.</td><td>Auditar cuentas privilegiadas y políticas en un laboratorio.</td><td>Matriz de privilegios y riesgos.</td></tr>
+<tr><td>7</td><td><strong>Contenedores y aislamiento</strong></td><td>Distinguir aislamiento real de compartir kernel.</td><td>Revisar namespaces, capabilities y montajes de un contenedor.</td><td>Checklist de endurecimiento aplicado.</td></tr>
+<tr><td>8</td><td><strong>Detección de red: IDS, Zeek y NetFlow</strong></td><td>Elegir la fuente de datos adecuada para cada pregunta.</td><td>Generar tráfico de laboratorio y comparar firmas con flujos.</td><td>Comparativa de detección y falsos positivos.</td></tr>
+<tr><td>9</td><td><strong>Acceso remoto y VPN</strong></td><td>Evaluar MFA, split tunneling y exposición.</td><td>Configurar acceso con MFA y registrar intentos fallidos.</td><td>Registro de pruebas y configuración segura.</td></tr>
+<tr><td>10</td><td><strong>Hardening con benchmarks CIS</strong></td><td>Aplicar cambios medibles sin romper el servicio.</td><td>Puntuar un host, aplicar 10 controles y volver a puntuar.</td><td>Informe de puntuación antes/después.</td></tr>
+<tr><td>11</td><td><strong>Zero Trust aplicado a un caso real</strong></td><td>Pasar de perímetro a verificación continua.</td><td>Definir políticas por identidad y dispositivo para un servicio.</td><td>Documento de políticas y riesgos residuales.</td></tr>
+<tr><td>12</td><td><strong>Proyecto: red segmentada documentada</strong></td><td>Integrar todo en un diseño defendible.</td><td>Construir el diseño, las reglas y el plan de verificación.</td><td>Diseño + pruebas + límites declarados.</td></tr>
+</tbody></table></div>
+<h2>Evaluación</h2><ul class="clean">
+<li>Análisis de capturas y logs (30 %).</li>
+<li>Hardening reproducible con evidencia antes/después (40 %).</li>
+<li>Diseño de red segmentada defendido (30 %).</li>
+</ul>
+<h2>Fuentes de referencia</h2><ul class="clean">
+<li>RFC 9293 (TCP)</li>
+<li>CIS Benchmarks</li>
+<li>NIST SP 800-207</li>
+</ul>
+<div class="note" role="note">Laboratorios solo en equipos propios o con autorización escrita. Si no puedes completar una práctica, decláralo: el progreso se mide por evidencia, no por asistencia.</div>
+</main>
+<footer class="foot"><div class="in"><span><strong>SECURE T · FORMACIÓN RESPONSABLE</strong> · Entornos autorizados · Sin certificación oficial</span>
+<a href="../programa.html">Programa</a></div></footer></body></html>

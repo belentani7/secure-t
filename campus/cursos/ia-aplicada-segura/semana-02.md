@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-02
+titulo: LLMs y prompt engineering responsable
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Explicar cómo funciona un LLM (predicción de token, no comprensión)","Diseñar prompts estructurados (ROL + TAREA + CONTEXTO + FORMATO)","Identificar alucinaciones y aplicar verificación humana sistemática","Conocer los riesgos del OWASP LLM Top 10"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 2: LLMs y prompt engineering responsable
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 2 de 20

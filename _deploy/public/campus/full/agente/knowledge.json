@@ -1,0 +1,2002 @@
+[
+ {
+  "title": "README",
+  "source": ".vercel/README.txt",
+  "text": "Why do I have a folder named \".vercel\" in my project? The \".vercel\" folder is created when you link a directory to a Vercel project."
+ },
+ {
+  "title": "README",
+  "source": ".vercel/README.txt",
+  "text": "What does the \"project.json\" file contain? The \"project.json\" file contains: - The ID of the Vercel project that you linked (\"projectId\") - The ID of the user or team your Vercel project is owned by (\"orgId\")"
+ },
+ {
+  "title": "README",
+  "source": ".vercel/README.txt",
+  "text": "Should I commit the \".vercel\" folder? No, you should not share the \".vercel\" folder with anyone. Upon creation, it will be automatically added to your \".gitignore\" file."
+ },
+ {
+  "title": "404",
+  "source": "404.html",
+  "text": ".skip-link { position: absolute; left: -9999px; top: 0; z-index: 1000; padding: 0.75rem 1rem; background: 000; color: fff; text-decoration: none; }"
+ },
+ {
+  "title": "404",
+  "source": "404.html",
+  "text": ".skip-link:focus { left: 0; outline: 2px solid currentColor; outline-offset: 2px; } Saltar al contenido 404 Esta página no existe Esta página não existe. This page does not exist. Puede que el enlace sea viejo o que el archivo se haya movido. Volver al inicio Abrir el campus © 2026 secure T · Parte del ecosistema Belentani"
+ },
+ {
+  "title": "404",
+  "source": "_deploy/public/404.html",
+  "text": ".skip-link { position: absolute; left: -9999px; top: 0; z-index: 1000; padding: 0.75rem 1rem; background: 000; color: fff; text-decoration: none; }"
+ },
+ {
+  "title": "404",
+  "source": "_deploy/public/404.html",
+  "text": ".skip-link:focus { left: 0; outline: 2px solid currentColor; outline-offset: 2px; } Saltar al contenido 404 Esta página no existe Esta página não existe. This page does not exist. Puede que el enlace sea viejo o que el archivo se haya movido. Volver al inicio Abrir el campus © 2026 secure T · Parte del ecosistema Belentani"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/academia/index.html",
+  "text": "Saltar para o conte&uacute;do Ir para o conteúdo SECURE T OPEN DIGITAL UNIVERSITY SUA JORNADA ◈ Visão geral ▦ Cursos e semestres ▣ Biblioteca de aulas ◎ Tutor interativo ✧ Nossa origem CAMPUS ORIGINAL ↗ 20 semanas por curso ↗ Progresso legado ↗ Radar de ameaças ⌘ Workstation · Lab SOC ✦ Mission Control · Prática ◎ Observatório · Cibersegurança ◇ SOC Decision Lab · PT/ES/EN ▤ Threat Modeling Studio · PT/ES/EN Modo local · sem cadastro Roteiro acadêmico aberto, sem titulação oficial. Academia / Campus digital Acesso livre PT ES EN ESTUDE SEM FRONTEIRAS · PROJETO ABERTO O conhecimento precisa de coragem. Uma jornada de cinco anos em segurança digital, engenharia web e idiomas. Aprenda com laboratórios éticos, projetos e acompanhamento de estudo no seu navegador. Explorar o currículo ↗ ◎ Conversar com o tutor Plano acadêmico de cinco anos em elaboração."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/academia/index.html#1",
+  "text": "Os quatro cursos originais possuem aulas; as novas disciplinas apresentam planos de estudo e atividades, ainda não aulas completas. ST CYBER WEB DEV LANGUAGES ◈ Horizonte de estudo 05 anos Percurso planejado ▦ Semestres planejados 10 Do fundamental à pesquisa ⌘ Disciplinas no mapa 60 3 eixos formativos ◉ Seu progresso local 0% Autodeclarado, sem verificação externa Seu caderno e seus marcos vivem somente neste navegador. Exporte uma cópia para estudar em outro dispositivo; nunca guarde senhas nas anotações. Exportar caderno JSON Importar caderno JSON ◷ Um campus, três fusos. Rio de Janeiro · Barcelona · Dublin — horário local atualizado automaticamente, com horário de verão. 🇧🇷 Rio de Janeiro America/Sao Paulo --:-- 🇪🇸 Barcelona Europe/Madrid --:-- 🇮🇪 Dublin Europe/Dublin --:-- ARQUITETURA DO CONHECIMENTO Seu futuro, semestre por semestre."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/academia/index.html#2",
+  "text": "Explore 60 disciplinas e 240 unidades planejadas em três áreas. Selecione uma matéria para consultar seus conteúdos, exercícios e critérios de entrega. ⌕ Buscar matéria Nenhuma disciplina corresponde aos filtros. PLANO DE ENSINO ✕ Projeto e evidência Marcar um módulo registra apenas uma autodeclaração local. Não equivale a aprovação, avaliação externa nem certificado. ◎ Perguntar sobre esta matéria LABORATÓRIOS ABERTOS · 100% NAVEGADOR Da teoria à prática segura. Experimente criar interfaces e investigar incidentes fictícios. Cada laboratório trabalha apenas com dados fornecidos pela Secure T e nunca testa sistemas externos. Estúdio HTML / CSS Simulador SOC Laboratório de interfaces seguras Edite HTML e CSS. A prévia funciona em iframe isolado: scripts, formulários e rede externos não são executados. Restaurar exemplo Atualizar prévia ↗ HTML Olá, mundo seguro!"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/academia/index.html#3",
+  "text": "Executar scans em máquinas desconhecidas sem autorização. Conferir hipótese BIBLIOTECA ABERTA Aprender com quem ensina de verdade. Aulas extensas e referências de instituições e professores externos. Abrimos a fonte original; não copiamos vídeos nem atribuímos autoria à Secure T. YouTube ✕ O player de YouTube só carrega após clicar; políticas e cookies de terceiros podem aplicar-se. Também pode abrir a aula na fonte original. ACOMPANHAMENTO INTERATIVO Uma conversa pode abrir caminhos. Tutor socrático com recursos do currículo e voz do navegador. Quando disponível e autorizado, experimente o modelo local do seu próprio navegador — sem chave de servidor no cliente. ◎ SECURE T · TUTOR Tutor de aprendizagem Apoio curricular local ♫ Voz desligada ■ Sua pergunta ◉ Enviar ↗ O modo curricular funciona sem enviar mensagens para servidores."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/academia/index.html#4",
+  "text": "Reconhecimento de voz pode usar o serviço do fornecedor do navegador: só use com consentimento. Não introduza senhas nem dados sensíveis. SOBRE A IDEIA Toda grande ideia começa com uma razão humana. A Secure T nasceu quando seu criador encontrou no amor a inspiração para compartilhar conhecimento. Uma ideia íntima tornou-se um compromisso público: abrir caminhos para quem quer aprender, atravessando fronteiras, idiomas e oportunidades. Sem promessas de diplomas oficiais; com curiosidade, responsabilidade e respeito por quem estuda. Há afetos que não pedem reconhecimento. Eles apenas se tornam coisas boas no mundo. © SECURE T · OPEN DIGITAL UNIVERSITY Projeto educativo independente · sem acreditação universitária oficial. Voltar ao início"
+ },
+ {
+  "title": "threat studio",
+  "source": "_deploy/public/campus/full/academia/threat-studio.html",
+  "text": "Pular para a prática / Saltar a la práctica / Skip to practice ← SECURE T / ACADEMIA Idioma / Language Português Español English SECURITY ARCHITECTURE / BLUE TEAM · OPEN LAB Estúdio de Ameaças Secure T · Synthetic learning scenarios only · No accounts, no tracking, no live system scans"
+ },
+ {
+  "title": "triage",
+  "source": "_deploy/public/campus/full/academia/triage.html",
+  "text": "Pular para o exercício / Saltar al ejercicio / Skip to practice ← SECURE T / ACADEMIA PT · ES · EN Português Español English CYBER RANGE / BLUE TEAM · OFFLINE SECURE T · Fictitious training data only · No external scanning · No server-side persistence"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "Threat Intelligence · Dataset fechado Centro de Amenazas Instantánea descargada de CISA KEV y NVD/NIST . No es un servicio en tiempo real; la fecha y posible antigüedad del archivo aparecen debajo. Contrasta avisos urgentes en los organismos oficiales. Cargando datos… Comprobando la antigüedad del conjunto… CISA KEV oficial ↗ · NVD oficial ↗ · Observatorio y fuentes verificadas ↗"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "let allKev = []; let filteredKev = []; let currentPage = 0; let activeFilter = 'all'; let searchTerm = ''; let stats = {}; let nvdItems = [];"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "const generated = Date.parse(data.generated utc); if (!Number.isFinite(generated) generated Date.now() + 86400000) throw new Error('Fecha de generación incorrecta'); const ageDays = Math.max(0, Math.floor((Date.now() - generated) / 86400000)); document.getElementById('stamp').textContent = 'Generado: ' + new Date(generated).toLocaleString('es-ES', {dateStyle:'medium',timeStyle:'short',timeZone:'UTC'}) + ' UTC · Catálogo CISA ' + String(data.kev?.catalog version '—'); document.getElementById('freshness').textContent = ageDays 2 ? '⚠ Atención: esta instantánea tiene ' + ageDays + ' días. NO refleja nuevas alertas; revisa CISA/NVD oficiales.' : 'Instantánea reciente (' + ageDays + ' días). Aun así, no hay consulta en vivo a CISA ni NVD.';"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "document.getElementById('s-total').textContent = (stats.total kev 0).toLocaleString('es'); document.getElementById('s-ransomware').textContent = (stats.ransomware linked 0).toLocaleString('es'); document.getElementById('s-pct').textContent = ${stats.ransomware pct 0}% ; document.getElementById('s-nvd').textContent = nvdItems.length;"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "applyFilter(); renderNvd(); renderStats(); } catch(e) { const area = document.getElementById('kev-table-wrap'); area.replaceChildren(); const message = document.createElement('div'); message.className = 'err-msg'; message.textContent = '⚠ No se pudo cargar el dataset. Consulta los enlaces oficiales y comprueba la publicación.'; area.append(message); document.getElementById('freshness').textContent = '⚠ Datos locales no disponibles.'; } }"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "function renderKevTable() { const start = currentPage PAGE SIZE; const slice = filteredKev.slice(start, start + PAGE SIZE); const total = filteredKev.length;"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "if (!slice.length) { document.getElementById('kev-table-wrap').innerHTML = ' Sin resultados. '; document.getElementById('kev-pager').style.display = 'none'; return; }"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "const today = new Date().toISOString().slice(0,10); const isNew = d = d && (new Date(today) - new Date(d)) < 14 24 60 60 1000;"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "// Timeline SVG const tl = stats.timeline []; if (!tl.length) return; const W = 780, H = 120, PL = 40, PR = 10, PT = 10, PB = 30; const cw = W - PL - PR, ch = H - PT - PB; const maxC = Math.max(1, ...tl.map(t = safeNumber(t.count))); const bw = cw / tl.length;"
+ },
+ {
+  "title": "amenazas",
+  "source": "_deploy/public/campus/full/amenazas.html",
+  "text": "// Search document.getElementById('kev-search').addEventListener('input', e = { searchTerm = e.target.value; applyFilter(); });"
+ },
+ {
+  "title": "Calendario académico — secure-t-university (plan 4 años)",
+  "source": "_deploy/public/campus/full/calendario.md",
+  "text": "Ritmo recomendado: 1 curso por semestre (los 4 principales en 2 años), años 3–4 para laboratorio avanzado y capstone. Auto-pacing real: cada estudiante avanza a su ritmo; el calendario es la ruta sugerida."
+ },
+ {
+  "title": "Calendario académico — secure-t-university (plan 4 años)",
+  "source": "_deploy/public/campus/full/calendario.md",
+  "text": "Año Semestre Curso / actividad Evidencia de cierre --- --- --- --- 1 S1 Ciberseguridad Defensiva: Operar como SOC (empezar por defender) quiz ≥ 60 % + mini-SOC operativo 1 S2 Gobernanza y Compliance Digital expediente de compliance del caso 2 S1 Ciberseguridad Ofensiva: Pensar como Atacante (con base defensiva) 3 hallazgos éticos documentados 2 S2 Inteligencia Artificial Aplicada y Segura tutor con salvaguardas defendido 3 S1–S2 Laboratorio avanzado: cyber range + máquinas vulnerables + desafíos flags verificables acumulados 4 S1 Capstone parte 1: diseño y alcance firmado plan verificable 4 S2 Capstone parte 2: entrega + defensa pública credencial sellada"
+ },
+ {
+  "title": "Cápsula 2026-09-12 [PT]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-12.md",
+  "text": "Cápsula do dia: revise 5 falsos amigos PT- ES. 'Embaraçada' NÃO é 'embarazada': é 'avergonzada'. Um por dia, sem pressa."
+ },
+ {
+  "title": "Cápsula 2026-09-13 [PT]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-13.md",
+  "text": "Cápsula do dia: revise 5 falsos amigos PT- ES. 'Embaraçada' NÃO é 'embarazada': é 'avergonzada'. Um por dia, sem pressa."
+ },
+ {
+  "title": "Cápsula 2026-09-14 [ES]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-14.md",
+  "text": "Cápsula del día: un prompt útil es ROL + TAREA + CONTEXTO + FORMATO. Prueba: 'Actúa como orientador laboral. Dime 5 preguntas de entrevista para camarero en Barcelona. Responde en lista.'"
+ },
+ {
+  "title": "Cápsula 2026-09-15 [EN]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-15.md",
+  "text": "Daily capsule: learn by evidence. After each lesson, write 3 lines in your own words. Teaching someone else is the fastest way to learn."
+ },
+ {
+  "title": "Cápsula 2026-09-16 [PT]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-16.md",
+  "text": "Cápsula do dia: revise 5 falsos amigos PT- ES. 'Embaraçada' NÃO é 'embarazada': é 'avergonzada'. Um por dia, sem pressa."
+ },
+ {
+  "title": "Cápsula 2026-09-17 [PT]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-17.md",
+  "text": "Cápsula do dia: revise 5 falsos amigos PT- ES. 'Embaraçada' NÃO é 'embarazada': é 'avergonzada'. Um por dia, sem pressa."
+ },
+ {
+  "title": "Cápsula 2026-09-18 [ES]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-18.md",
+  "text": "Cápsula del día: un prompt útil es ROL + TAREA + CONTEXTO + FORMATO. Prueba: 'Actúa como orientador laboral. Dime 5 preguntas de entrevista para camarero en Barcelona. Responde en lista.'"
+ },
+ {
+  "title": "Cápsula 2026-09-19 [EN]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-19.md",
+  "text": "Daily capsule: learn by evidence. After each lesson, write 3 lines in your own words. Teaching someone else is the fastest way to learn."
+ },
+ {
+  "title": "Cápsula 2026-09-20 [CA]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-20.md",
+  "text": "Càpsula del dia: per aprendre català, escolta 10 minuts de Parla.cat i repeteix en veu alta. La constància guanya a la intensitat."
+ },
+ {
+  "title": "Cápsula 2026-09-21 [PT]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-21.md",
+  "text": "Cápsula do dia: revise 5 falsos amigos PT- ES. 'Embaraçada' NÃO é 'embarazada': é 'avergonzada'. Um por dia, sem pressa."
+ },
+ {
+  "title": "Cápsula 2026-09-22 [ES]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-22.md",
+  "text": "Cápsula del día: un prompt útil es ROL + TAREA + CONTEXTO + FORMATO. Prueba: 'Actúa como orientador laboral. Dime 5 preguntas de entrevista para camarero en Barcelona. Responde en lista.'"
+ },
+ {
+  "title": "Cápsula 2026-09-23 [EN]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-23.md",
+  "text": "Daily capsule: learn by evidence. After each lesson, write 3 lines in your own words. Teaching someone else is the fastest way to learn."
+ },
+ {
+  "title": "Cápsula 2026-09-24 [CA]",
+  "source": "_deploy/public/campus/full/capsulas/2026-09-24.md",
+  "text": "Càpsula del dia: per aprendre català, escolta 10 minuts de Parla.cat i repeteix en veu alta. La constància guanya a la intensitat."
+ },
+ {
+  "title": "credencial",
+  "source": "_deploy/public/campus/full/credencial.html",
+  "text": "Saltar al contenido ← Campus credencial Constancia local de aprendizaje Genera una constancia personal con huella SHA-256 calculada en tu navegador. Cualquiera puede comprobar que el bloque es internamente coherente, pero no demuestra identidad, autoría, resultados de examen ni aprobación de una institución . Un tercero puede crear otro bloque y calcular su propio hash. Anti-atajo: el sellado comprueba tu progreso local (semanas, quiz, laboratorio, proyecto y examen completos). Revisión humana de evidencias: PLANNED. Fase actual: comprobación local de integridad, sin emisor ni firma digital. Revisión humana y credenciales institucionales: PLANNED."
+ },
+ {
+  "title": "credencial",
+  "source": "_deploy/public/campus/full/credencial.html",
+  "text": "Generar Curso superado Ciberseguridad Ofensiva: Pensar como Atacante Ciberseguridad Defensiva: Operar como SOC Inteligencia Artificial Aplicada y Segura Gobernanza y Compliance Digital Tu token anónimo (de la página de progreso) Resumen de la evidencia (qué entregaste) Sellar credencial"
+ },
+ {
+  "title": "credencial",
+  "source": "_deploy/public/campus/full/credencial.html",
+  "text": "function showResult(el, message, good = false) { el.hidden = false; el.textContent = message; el.className = \"resultado \" + (good ? \"ok\" : \"mal\"); }"
+ },
+ {
+  "title": "credencial",
+  "source": "_deploy/public/campus/full/credencial.html",
+  "text": "NO acredita emisor, identidad ni aprendizaje.\" : \"✗ Huella diferente: los campos no coinciden con el hash.\", computed === block.sello); } catch ( ) { showResult(out, \"Bloque JSON ilegible o no se pudo calcular la huella.\"); } };"
+ },
+ {
+  "title": "Logs mínimos (checklist)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/chuleta.md",
+  "text": "- [ ] Authentication (success AND failure) - [ ] Privilege changes - [ ] Firewall/inbound connections - [ ] Application errors - [ ] Synchronized hour (NTP) — without it there is no correlation - [ ] Defined retention (and legal justification)"
+ },
+ {
+  "title": "NIST 800-61 lifecycle",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/chuleta.md",
+  "text": "1 Preparación → 2 Detección y análisis → 3 Contención → 4 Erradicación → 5 Recuperación → 6 Lecciones aprendidas ← (the one always forgotten)"
+ },
+ {
+  "title": "Ransomware in 4 moves (game of the course)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/chuleta.md",
+  "text": "1. ISOLATE machines (unplug network, do not power off) → 2. PRESERVE evidence (memory, logs) 3. NOTIFY (internal + authority if applicable) → 4. RESTORE from tested backup (never pay)"
+ },
+ {
+  "title": "Hardening in 60 seconds (CIS level 1)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/chuleta.md",
+  "text": "- [ ] Unnecessary services OFF - [ ] SSH: no root, no password (key) - [ ] MFA on all critical accounts - [ ] Automatic updates - [ ] Open ports: only the essential ones - [ ] Tested backup (restore every quarter)"
+ },
+ {
+  "title": "Parte A — Examen (30 % del bloque de evaluación)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/examen.md",
+  "text": "- 12 preguntas tipo test (banco del quiz ampliado) + 2 preguntas cortas de razonamiento. - Sin material. Duración estimada: 45 min."
+ },
+ {
+  "title": "Parte A — Examen (30 % del bloque de evaluación)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/examen.md#1",
+  "text": "- Cubre: S1: Fundamentos: triada CIA y controles, S2: Telemetría: logs y detección, S3: Respuesta a incidentes (NIST 800-61), S4: Hardening y continuidad, S5: Fundamentos de SOC y triaje de alertas, S6: Ingenieria de deteccion y reglas Sigma, S7: Respuesta a incidentes (NIST 800-61r3), S8: Inteligencia de amenazas y TIP, S9: Deteccion y respuesta en endpoints (EDR), S10: Analisis de trafico de red con Zeek/Suricata, S11: Analisis basico de malware, S12: Forense digital y manejo de evidencias, S13: Gestion del ciclo de vida de vulnerabilidades, S14: Hardening y lineas base de configuracion, S15: Gestion de identidades y acceso (IAM), S16: Postura de seguridad en cloud (CSPM/CWPP), S17: Seguridad de aplicaciones y DevSecOps, S18: Proteccion de datos y DLP, S19: Resiliencia: backup, DR y continuidad, S20: Capstone: Ejercicio Purple Team."
+ },
+ {
+  "title": "Entregables",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/examen.md",
+  "text": "1. Evidencia ( evidencia- .md ): Screenshots of the 3 alerts + timeline (who, what, when, source) in evidencia-soc.md . 2. Informe con la estructura de la chuleta: qué, cuánto, cómo, captura, remediación/decisión. 3. Defensa (10 min): demo en vivo respondiendo con el artefacto delante."
+ },
+ {
+  "title": "Superación del curso",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/examen.md",
+  "text": "Bloque Peso Mínimo --- --- --- Participación + ejercicios 30 % entregar ≥ 70 % de semanas Quizzes formativos 30 % ≥ 60 % de aciertos Examen + proyecto 40 % evidencia presentada y defendida"
+ },
+ {
+  "title": "Glosario — Ciberseguridad Defensiva: Operar como SOC",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/glosario.md",
+  "text": "Término Definición en una línea --- --- Tríada CIA Confidentiality, Integrity, Availability: what every control protects. Control preventivo/detectivo/correctivo Stops it from starting / notices it happening / fixes it afterward. Telemetría Set of logs and signals from which detection is built. SIEM Security Information and Event Management: centralizes and correlates logs. Correlación Joining events from different sources into one timeline. EICAR Harmless test file to verify that antivirus detects. NIST 800-61 Incident response lifecycle standard: preparation → lessons learned. Contención Isolate affected machines to stop spread. Erradicación Remove the cause: accounts, malware, entries. Playbook Pre-written script per incident scenario. Hardening Reducing attack surface to the minimum necessary. CIS Benchmark Internationally recognized hardening checklist per system."
+ },
+ {
+  "title": "Glosario — Ciberseguridad Defensiva: Operar como SOC",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/glosario.md#1",
+  "text": "Backup 3-2-1 3 copies, 2 media, 1 offsite; and tested restoration. RPO/RTO How much data I can lose / how long I can be down. False positive Alert that was not an attack: tuning noise. Lecciones aprendidas Post-incident report; without it the cycle does not close."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Curso universitario de defensa: triada CIA, telemetría y logs, SIEM, respuesta a incidentes NIST y hardening. El estudiante opera un mini-SOC con casos reales despersonalizados."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Aplicar la triada CIA para clasificar activos y controles Configurar recolección de logs y detección básica en un SIEM abierto Ejecutar el ciclo de respuesta a incidentes de NIST 800-61 Endurecer un servidor con matriz de hardening verificable"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Curso universitario de defensa: triada CIA, telemetría y logs, SIEM, respuesta a incidentes NIST y hardening. El estudiante opera un mini-SOC con casos reales despersonalizados."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Aplicar la triada CIA para clasificar activos y controles Configurar recolección de logs y detección básica en un SIEM abierto Ejecutar el ciclo de respuesta a incidentes de NIST 800-61 Endurecer un servidor con matriz de hardening verificable"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Participacion y ejercicios semanales: 30% Quizzes formativos por semana: 30% Proyecto final con evidencia: 40% Todo se aprueba demostrando, no adivinando."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Preparación → Detección → Contención → Erradicación → Recuperación → Lecciones [EJERCICIO] Juego de mesa: incidente de ransomware"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Fundamentos de SOC y triaje de alertas [EJERCICIO] Practica guiada: Fundamentos de SOC y triaje de alertas [CASO] Caso real: Fundamentos de SOC y triaje de alertas"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Ingenieria de deteccion y reglas Sigma [EJERCICIO] Practica guiada: Ingenieria de deteccion y reglas Sigma [CASO] Caso real: Ingenieria de deteccion y reglas Sigma"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Respuesta a incidentes (NIST 800-61r3) [EJERCICIO] Practica guiada: Respuesta a incidentes (NIST 800-61r3) [CASO] Caso real: Respuesta a incidentes (NIST 800-61r3)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Inteligencia de amenazas y TIP [EJERCICIO] Practica guiada: Inteligencia de amenazas y TIP [CASO] Caso real: Inteligencia de amenazas y TIP"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Deteccion y respuesta en endpoints (EDR) [EJERCICIO] Practica guiada: Deteccion y respuesta en endpoints (EDR) [CASO] Caso real: Deteccion y respuesta en endpoints (EDR)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Analisis de trafico de red con Zeek/Suricata [EJERCICIO] Practica guiada: Analisis de trafico de red con Zeek/Suricata [CASO] Caso real: Analisis de trafico de red con Zeek/Suricata"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Analisis basico de malware [EJERCICIO] Practica guiada: Analisis basico de malware [CASO] Caso real: Analisis basico de malware"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Forense digital y manejo de evidencias [EJERCICIO] Practica guiada: Forense digital y manejo de evidencias [CASO] Caso real: Forense digital y manejo de evidencias"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Gestion del ciclo de vida de vulnerabilidades [EJERCICIO] Practica guiada: Gestion del ciclo de vida de vulnerabilidades [CASO] Caso real: Gestion del ciclo de vida de vulnerabilidades"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Hardening y lineas base de configuracion [EJERCICIO] Practica guiada: Hardening y lineas base de configuracion [CASO] Caso real: Hardening y lineas base de configuracion"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Gestion de identidades y acceso (IAM) [EJERCICIO] Practica guiada: Gestion de identidades y acceso (IAM) [CASO] Caso real: Gestion de identidades y acceso (IAM)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Postura de seguridad en cloud (CSPM/CWPP) [EJERCICIO] Practica guiada: Postura de seguridad en cloud (CSPM/CWPP) [CASO] Caso real: Postura de seguridad en cloud (CSPM/CWPP)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Seguridad de aplicaciones y DevSecOps [EJERCICIO] Practica guiada: Seguridad de aplicaciones y DevSecOps [CASO] Caso real: Seguridad de aplicaciones y DevSecOps"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Proteccion de datos y DLP [EJERCICIO] Practica guiada: Proteccion de datos y DLP [CASO] Caso real: Proteccion de datos y DLP"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Resiliencia: backup, DR y continuidad [EJERCICIO] Practica guiada: Resiliencia: backup, DR y continuidad [CASO] Caso real: Resiliencia: backup, DR y continuidad"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[LECTURA] Teoria: Capstone: Ejercicio Purple Team [EJERCICIO] Practica guiada: Capstone: Ejercicio Purple Team [CASO] Caso real: Capstone: Ejercicio Purple Team [PROYECTO] Proyecto integrador: Capstone: Ejercicio Purple Team"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Explicar la triada CIA y aplicarla a la clasificación de activos Distinguir controles preventivos, detectivos y correctivos Clasificar activos por impacto en confidencialidad, integridad y disponibilidad Mapear controles a las funciones del NIST CSF"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Confidencialidad (C): solo accede quien debe. Controles: cifrado (AES-256 en reposo, TLS 1.3 en tránsito), control de acceso (RBAC, ABAC), clasificación de datos (público/interno/confidencial/restringido)."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Integridad (I): el dato no se altera sin autorización. Controles: hashing (SHA-256), firmas digitales, logs inmutables, checksums en transferencias, control de versiones."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Disponibilidad (D): el servicio responde cuando se necesita. Controles: redundancia (RAID, clustering), backups 3-2-1, CDN, balanceadores, plan de continuidad de negocio (BCP)."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "La clasificación dirige el presupuesto: un activo con impacto ALTO en las tres dimensiones recibe más controles que uno BAJO/BAJO/BAJO. No se protege todo igual — se protege según el riesgo."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "NIST SP 800-53 — Security and Privacy Controls ISO 27001:2022 — Annex A Controls NIST CSF — Identify (ID.AM: Asset Management)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Firewall (bloquea tráfico no autorizado) MFA (impide acceso con credencial robada sola) Parches de seguridad (eliminan la vulnerabilidad) Formación del personal (reduce phishing exitoso) Cifrado (inutiliza datos robados)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "SIEM (correlaciona eventos y alerta) IDS/IPS (detecta patrones de ataque en red) Antivirus/EDR (detecta malware en endpoint) Auditoría de logs (revisa actividad sospechosa) Honeypots (señuelos que alertan al ser tocados)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Backup + restauración (recupera datos perdidos) Playbook de incidentes (guía la respuesta) Aislamiento de red (contiene la propagación) Revocación de credenciales (corta el acceso al atacante)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Principio de defensa en profundidad: ningún control solo es suficiente. Se combinan capas: preventivo (firewall) + detectivo (IDS) + correctivo (backup). Si falla uno, el siguiente actúa."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Target tenía FireEye (detectivo) instalado y configurado. El sistema alertó del malware POS que exfiltraba tarjetas de crédito. Pero el equipo SOC ignoró las alertas durante semanas. 40 millones de tarjetas robadas. Coste: $292M. Lección: un control detectivo sin proceso de respuesta es como una alarma sin nadie que la escuche. Los controles técnicos solo funcionan con personas y procesos detrás."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Imagina una ONG con: web, CRM de donantes, email, contabilidad, WiFi oficina Añade 5 activos más propios del contexto (base de beneficiarios, etc.) Para cada activo, puntúa impacto C/I/D como ALTO/MEDIO/BAJO Propón 1 control preventivo + 1 detectivo + 1 correctivo por activo Estima coste relativo de cada control (€/€€/€€€) Prioriza: ¿qué 3 controles implementarías primero con presupuesto limitado? Defiende tu decisión en 5 minutos (simulación oral)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Configurar recolección de logs desde múltiples fuentes en un SIEM Escribir reglas de detección básicas (Sigma/Wazuh) Correlacionar eventos para identificar actividad sospechosa Mantener integridad temporal con NTP y retención legal de logs"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Sistema operativo: autenticaciones (Event ID 4624/4625 en Windows, auth.log en Linux), cambios de privilegios, instalación de software Aplicaciones: accesos, errores, transacciones (access.log, error.log) Red: flujos NetFlow, DNS queries, conexiones firewall Identidad: logins MFA, cambios de contraseña, creación de cuentas Cloud: CloudTrail (AWS), Activity Log (Azure), Audit Log (GCP)"
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "El formato estructurado permite búsqueda, filtrado y correlación automática. Los logs en texto libre son mucho más difíciles de procesar."
+ },
+ {
+  "title": "index",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Sincronización temporal (NTP): Si dos servidores tienen relojes desincronizados 5 minutos, la correlación de eventos se rompe. Configura NTP en TODOS los sistemas:"
+ },
+ {
+  "title": "Configurar NTP",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Retención: RGPD exige finalidad y plazo definido. NIST recomienda mínimo 90 días online + 1 año archivado. PCI-DSS: 1 año, 3 meses online."
+ },
+ {
+  "title": "Configurar NTP",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "NIST SP 800-92 — Guide to Computer Security Log Management Windows Event IDs — 4624 (logon), 4625 (failed logon) MITRE ATT&amp;CK — T1070 (Indicator Removal: Clear Logs)"
+ },
+ {
+  "title": "Configurar NTP",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Un SIEM (Security Information and Event Management) centraliza logs, correlaciona eventos y genera alertas. Wazuh es un SIEM open source completo y gratuito."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Reglas Sigma (formato universal de detección): Sigma es un formato abierto para escribir reglas de detección independientes del SIEM. Se compilan a Wazuh, Splunk, Elastic, etc."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Correlación de eventos — detección por contexto: Un login fallido es ruido. 50 login fallidos desde la misma IP en 5 minutos seguidos de un login exitoso es un brute force que funcionó. El SIEM correlaciona: evento A + evento B + condición temporal = alerta."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "T1110 (Brute Force) → regla: &gt;N fallos + éxito desde misma IP T1078 (Valid Accounts) → regla: login desde geolocalización inusual T1070.001 (Clear Windows Event Logs) → regla: Event ID 1102 T1059 (Command and Scripting) → regla: PowerShell encoded command"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "NotPetya (atribuido a GRU ruso, dirigido contra Ucrania) se propagó vía M.E.Doc (software fiscal ucraniano) usando EternalBlue (MS17-010). Maersk perdió 49.000 endpoints en 7 minutos. Su recuperación dependió de un único controlador de dominio en Ghana que estaba apagado durante el ataque. Lección de telemetría: sin logs centralizados fuera de la red afectada, la reconstrucción del incidente es imposible. Coste total estimado: $10B globalmente."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Instala Wazuh all-in-one en una VM (Ubuntu 22.04, 4GB RAM mínimo) Conecta 1-2 agentes (otra VM Linux + tu máquina Windows si tienes) Genera evento 1: 10 login fallidos con ssh (usuario incorrecto) Genera evento 2: escalada de privilegios con sudo su Genera evento 3: descarga del test EICAR (antimalware test file) Verifica las 3 alertas en el dashboard de Wazuh Exporta las alertas como evidencia (JSON o captura de pantalla) Escribe 1 regla Sigma personalizada para tu entorno"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejecutar las 6 fases del ciclo de respuesta a incidentes NIST 800-61 Desarrollar playbooks para ransomware, phishing y cuenta comprometida Clasificar indicadores de compromiso (IoC) por tipo y fuente Documentar un incidente con cronología y lecciones aprendidas"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "NIST SP 800-61 Rev.3 define 6 fases. Cada fase tiene entregables concretos — un incidente no está cerrado hasta que se documentan las lecciones aprendidas."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Equipo de respuesta (CSIRT) con roles y contactos Kit de herramientas: imagen forense, logs centralizados, canal seguro Playbooks escritos y ensayados para los 3-5 escenarios más probables Contactos legales, comunicación, seguros ciber"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Fuentes: alertas SIEM, reports de usuarios, feeds de inteligencia Triaje: ¿es un incidente real? Clasificar severidad (P1-P4) IoC (Indicators of Compromise): IPs, hashes, dominios, emails, TTPs"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Corto plazo: aislar la máquina (desconectar de red, NO apagar) Largo plazo: parchear la vulnerabilidad explotada, revocar credenciales Decisión crítica: ¿contener inmediatamente o monitorear para entender el alcance?"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Eliminar el malware, cerrar backdoors, eliminar cuentas creadas por el atacante Verificar que la causa raíz está eliminada, no solo los síntomas"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Restaurar desde backup limpio, verificar integridad Monitorización intensiva post-recuperación (el atacante puede volver) Vuelta gradual a producción con validación"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Reunión post-incidente (sin culpables): qué pasó, cronología, qué funcionó, qué no Actualizar playbooks, reglas de detección, controles Informe formal con recomendaciones y dueños de cada acción"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Un playbook es la receta paso a paso para un tipo de incidente. Sin playbook, cada incidente se improvisa — y la improvisación bajo presión produce errores."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "WannaCry (EternalBlue, MS17-010) cifró 200.000 sistemas en 150 países. El NHS británico canceló 19.000 citas médicas. No tenían: parche disponible desde marzo (2 meses), playbook de ransomware, ni backups offline verificados. Un investigador (MalwareTech) encontró el kill switch por accidente registrando un dominio hardcodeado. Lección: las 3 defensas que habrían evitado el impacto son las más básicas — parchear, tener backup probado, tener un playbook ensayado."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Escenario: lunes 08:00, 3 de 10 PCs muestran nota de rescate en el escritorio Asigna roles: analista (tú), coordinador, comunicación Fase 1 — Contención: lista las 5 primeras acciones en orden de prioridad Fase 2 — Análisis: ¿por dónde entró? Lista 3 hipótesis y cómo verificarlas Fase 3 — Erradicación: ¿qué haces si el backup del viernes está cifrado? Fase 4 — Recuperación: plan B de restauración sin backup reciente Fase 5 — Lecciones: escribe 5 mejoras concretas para que no se repita Cronología: construye la timeline del incidente en una tabla"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Aplicar CIS Benchmarks nivel 1 para endurecer un servidor Linux Verificar hardening con checklist de evidencia antes/después Implementar estrategia de backup 3-2-1 con prueba de restauración Diseñar un plan básico de continuidad de negocio"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Hardening es eliminar todo lo que el sistema no necesita para cumplir su función. Cada servicio, puerto o cuenta innecesaria es una puerta que un atacante puede intentar abrir."
+ },
+ {
+  "title": "6. Auditoría: configurar auditd",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "CIS Benchmarks — cisecurity.org/cis-benchmarks NIST SP 800-123 — Server Security Guide T1078 — Valid Accounts (hardening contra uso de cuentas legítimas)"
+ },
+ {
+  "title": "6. Auditoría: configurar auditd",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "3 copias de cada dato (original + 2 copias) 2 medios diferentes (disco local + cloud, o disco + cinta) 1 copia fuera del sitio (offsite o cloud en otra región)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "RTO (Recovery Time Objective): ¿cuánto tiempo sin servicio es aceptable? RPO (Recovery Point Objective): ¿cuántos datos puedes perder? (si RPO=1h, backup cada hora) Procedimiento de failover: ¿a dónde y cómo? Comunicación: ¿quién avisa a quién? Test periódico: simulacro trimestral mínimo"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "NotPetya destruyó la infraestructura completa de Maersk: 49.000 endpoints, 4.000 servidores, Active Directory completo. La reconstrucción fue posible SOLO porque un controlador de dominio en Accra (Ghana) estaba apagado durante el ataque por un corte de luz. Sin esa copia accidental, Maersk habría tardado meses en reconstruir su AD. Coste: $300M. Lección: la regla 3-2-1-1-0 exige una copia offline/inmutable precisamente para este escenario. Maersk tuvo suerte; tú necesitas diseño."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Crea una VM Ubuntu Server 22.04 fresca (sin tocar nada) Documenta estado ANTES: servicios activos, puertos abiertos, config SSH Aplica los 6 controles CIS del material (actualizar, servicios, UFW, SSH, permisos, auditd) Documenta DESPUÉS con el mismo formato Verifica: intenta ssh root@vm → debe fallar Verifica: nmap de la VM → solo los puertos que autorizaste Configura un backup con restic y prueba la restauración Calcula RTO y RPO para tu lab (¿cuánto tardarías en restaurar todo?)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para fundamentos de soc y triaje de alertas."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "El analista N1 vive del triaje: cada alerta se clasifica en segundos con un método fijo — ¿es de un activo que importa? ¿el comportamiento encaja en la línea base? ¿hay correlato en otros sistemas? ¿la severidad del artefacto coincide con el contexto? Las colas maduras separan verdaderos positivos, falsos positivos documentados (que alimentan el tuning) y ruido recurrente (candidato a supresión con justificación). La métrica sana no es 'alertas cerradas' sino tiempo medio de triaje y tasa de escalado con sentido: escalar todo es no escalar nada. El runbook por tipo de alerta (login fallido masivo, imposible travel, EICAR, creación de admin) convierte la intuición del veterano en procedimiento auditable que el nuevo puede ejecutar el primer día."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Simula 10 alertas mezclando verdaderos y falsos positivos (usa las generadas en el lab de Wazuh). Triaje cada una en la plantilla: activo/criticidad, línea base, decisión (cerrar/escalar/suprimir) y justificación de una línea. Calcula tu tiempo medio por alerta."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para ingenieria de deteccion y reglas sigma."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Escribir detecciones traducibles a cualquier SIEM usando Sigma y pensar como ingeniero de detección, no como consumidor de reglas."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Sigma es a la detección lo que SQL a las bases: un YAML declarativo que describe un patrón de log (evento, campos, condición) y se convierte automáticamente a la sintaxis de Splunk, Sentinel, Elastic o Wazuh. Escribir una regla propia obliga a conocer el log: selección (Image endsWith 'whoami.exe' y ParentImage contiene 'winword.exe' huele a macro ofimática ejecutando reconocimiento), filtros que restan falsos positivos legítimos, y nivel/Descripción que expliquen el porqué a quien la herede. La disciplina de detección incluye versionar reglas en git, probarlas contra logs de ataque conocidos (Atomic Red Team genera los eventos) y medir su ruido en 7 días antes de promoverlas a producción."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Escribe una regla Sigma para 'creación de usuario y añadido a administradores en menos de 5 minutos'. Conviértela con sigma-cli a la sintaxis del SIEM de tu lab (o valida el YAML con el convertidor público). Genera el evento en tu VM y demuestra que dispara; genera también el uso legítimo y documenta cómo lo filtrarías."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para respuesta a incidentes (nist 800-61r3)."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "El ciclo moderno (Preparación → Detección y análisis → Contención, erradicación y recuperación → Actividad post-incidente) cambia el énfasis: la contención se decide con una matriz de opciones (aislar host, bloquear cuenta, cortar C2) valoradas por impacto en negocio y velocidad, porque apagar todo es contenerse uno mismo. La evidencia se preserva ANTES de limpiar: memoria y disco del host comprometido, logs del salto previo y posterior, y cadena de custodia con hashes — el forense que llega tarde solo encuentra el incendio extinguido y las huellas barridas. La comunicación es parte del incidente: quién informa a quién, cada cuánto, y qué NO se escribe en canales no privilegiados. El post-incidente no es optional: lecciones, plazos y dueños; sin él el mismo atacante vuelve por el mismo agujero."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Juego de rol cronometrado: ransomware detectado en 3 equipos. Escribe tus primeras 6 decisiones en orden con timestamp, la lista de evidencia a preservar antes de limpiar, y el borrador de post-incidente (causa raíz hipótesis, 3 acciones con dueño y fecha). Contrasta con el caso real de tu elección (hay transparencias públicas de incidentes)."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para inteligencia de amenazas y tip."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "La inteligencia útil responde preguntas de decisión, no colecciona IOCs: estratégica (qué actores atacan mi sector y con qué motivación), táctica (qué TTPs de ATT&amp;CK debo cubrir) y operativa (estos hashes/ IPs/dominalos son malos PARA MÍ ahora). Un TIP mínimo ingesta feeds (AlienVault OTX abierta, MISP autoalojado), deduplica, aplica expiración — un IOC de 2023 bloqueado hoy genera falsos positivos y calma falsa — y sobre todo se enriquece con lo propio: el IP que te escaneó ayer vale más que mil genéricos. Pirámide del dolor: bloquear hash es trivial para el atacante de esquivar; degradar sus TTPs es caro. El ciclo termina midiendo qué IOC disparó detección real y alimentando el tuning: inteligencia sin feedback es decoración cara."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Configura una cuenta OTX y suscríbate a 2 pulses relevantes para tu sector. Exporta 20 IOC, aplícales expiración razonable y clasifícalos en la pirámide del dolor. Diseña en una página tu TIP mínimo: fuentes, deduplicación, expiración, y el informe semanal que justificaría su coste."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para deteccion y respuesta en endpoints (edr)."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Contenido teorico detallado para analisis de trafico de red con zeek/suricata. Incluye frameworks, comandos y referencias."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para analisis de trafico de red con zeek/suricata."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para analisis basico de malware."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para forense digital y manejo de evidencias."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Contenido teorico detallado para gestion del ciclo de vida de vulnerabilidades. Incluye frameworks, comandos y referencias."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para gestion del ciclo de vida de vulnerabilidades."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para hardening y lineas base de configuracion."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para gestion de identidades y acceso (iam)."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para postura de seguridad en cloud (cspm/cwpp)."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para seguridad de aplicaciones y devsecops."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para proteccion de datos y dlp."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para resiliencia: backup, dr y continuidad."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para capstone: ejercicio purple team."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "VM 1 (server): Ubuntu Server 22.04 with 4 GB RAM minimum. Install Wazuh following the official quickstart (all-in-one). VM 2 (agent): install the agent, register it with the manager. Generate event 1: 10 failed SSH attempts ( wrong password in a loop). Generate event 2: create a file with the EICAR string (on Linux: echo &lt;eicar&gt; &gt; /tmp/test.txt ). Generate event 3: create a user and add it to the sudo group (privilege change). In the Wazuh dashboard: locate the 3 alerts, note level, rule and source. Write the timeline of the 3 events as if it were a real incident."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "La evidencia debe permitir que otra persona reproduzca el resultado sin preguntarte nada. Si no es reproducible, no es evidencia (ver rúbrica )."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "12 preguntas tipo test (banco del quiz ampliado) + 2 preguntas cortas de razonamiento. Sin material. Duración estimada: 45 min."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html#1",
+  "text": "Cubre: S1: Fundamentos: triada CIA y controles, S2: Telemetría: logs y detección, S3: Respuesta a incidentes (NIST 800-61), S4: Hardening y continuidad, S5: Fundamentos de SOC y triaje de alertas, S6: Ingenieria de deteccion y reglas Sigma, S7: Respuesta a incidentes (NIST 800-61r3), S8: Inteligencia de amenazas y TIP, S9: Deteccion y respuesta en endpoints (EDR), S10: Analisis de trafico de red con Zeek/Suricata, S11: Analisis basico de malware, S12: Forense digital y manejo de evidencias, S13: Gestion del ciclo de vida de vulnerabilidades, S14: Hardening y lineas base de configuracion, S15: Gestion de identidades y acceso (IAM), S16: Postura de seguridad en cloud (CSPM/CWPP), S17: Seguridad de aplicaciones y DevSecOps, S18: Proteccion de datos y DLP, S19: Resiliencia: backup, DR y continuidad, S20: Capstone: Ejercicio Purple Team."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Evidencia ( evidencia- .md ): Screenshots of the 3 alerts + timeline (who, what, when, source) in evidencia-soc.md . Informe con la estructura de la chuleta : qué, cuánto, cómo, captura, remediación/decisión. Defensa (10 min): demo en vivo respondiendo con el artefacto delante."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Bloque Peso Mínimo Participación + ejercicios 30 % entregar ≥ 70 % de semanas Quizzes formativos 30 % ≥ 60 % de aciertos Examen + proyecto 40 % evidencia presentada y defendida"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Peso global: participación y ejercicios 30 % · quizzes formativos 30 % · proyecto final con evidencia 40 % . Estilo Harvard: se aprueba demostrando."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Aplicar la triada CIA para clasificar activos y controles Configurar recolección de logs y detección básica en un SIEM abierto Ejecutar el ciclo de respuesta a incidentes de NIST 800-61 Endurecer un servidor con matriz de hardening verificable"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Criterio Excelente (100) Suficiente (60) Insuficiente (0) Constancia Todas las semanas con entrega ≥ 70 % de semanas &lt; 70 % Calidad del ejercicio Resuelto y explicado con palabras propias Resuelto sin explicar Copiado o vacío"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Criterio Excelente Suficiente Insuficiente Aciertos acumulados ≥ 85 % 60–84 % &lt; 60 % Uso de la explicación Repasa lo fallado y lo corrige Repasa a veces No repasa"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Criterio Excelente (100) Suficiente (60) Insuficiente (0) Evidencia Artefactos verificables y reproducibles Evidencia parcial Solo afirmaciones Informe Hallazgo + severidad + reproducción + remediación Falta 1 sección Sin estructura Defensa Responde con el artefacto delante Responde con dudas No puede defenderlo Ética/legalidad Alcance respetado en todo momento Duda menor documentada Fuera de alcance"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Término Definición en una línea Tríada CIA Confidentiality, Integrity, Availability: what every control protects. Control preventivo/detectivo/correctivo Stops it from starting / notices it happening / fixes it afterward. Telemetría Set of logs and signals from which detection is built. SIEM Security Information and Event Management: centralizes and correlates logs. Correlación Joining events from different sources into one timeline. EICAR Harmless test file to verify that antivirus detects. NIST 800-61 Incident response lifecycle standard: preparation → lessons learned. Contención Isolate affected machines to stop spread. Erradicación Remove the cause: accounts, malware, entries. Playbook Pre-written script per incident scenario. Hardening Reducing attack surface to the minimum necessary. CIS Benchmark Internationally recognized hardening checklist per system."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html#1",
+  "text": "Backup 3-2-1 3 copies, 2 media, 1 offsite; and tested restoration. RPO/RTO How much data I can lose / how long I can be down. False positive Alert that was not an attack: tuning noise. Lecciones aprendidas Post-incident report; without it the cycle does not close."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[ ] Authentication (success AND failure) [ ] Privilege changes [ ] Firewall/inbound connections [ ] Application errors [ ] Synchronized hour (NTP) — without it there is no correlation [ ] Defined retention (and legal justification)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "1 Preparación → 2 Detección y análisis → 3 Contención → 4 Erradicación → 5 Recuperación → 6 Lecciones aprendidas ← (the one always forgotten)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "ISOLATE machines (unplug network, do not power off) → 2. PRESERVE evidence (memory, logs) NOTIFY (internal + authority if applicable) → 4. RESTORE from tested backup (never pay)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "[ ] Unnecessary services OFF [ ] SSH: no root, no password (key) [ ] MFA on all critical accounts [ ] Automatic updates [ ] Open ports: only the essential ones [ ] Tested backup (restore every quarter)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "OWASP Web Security Testing Guide — guía oficial de pruebas de seguridad web (9.8k★) OWASP Juice Shop — app vulnerable moderna para práctica legal en local (13.8k★) DVWA — web app deliberadamente vulnerable (PHP/MySQL) (13.6k★) Metasploit Framework — framework de explotación — solo en pentests autorizados (39k★) freeCodeCamp — currículo abierto de programación y matemáticas (455k★) public-apis — directorio comunitario de APIs gratuitas (479k★)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Open Library API — catálogo abierto de libros, sin API key Wikipedia API — contenido enciclopédico multilingüe, sin API key arXiv API — papers científicos abiertos, sin API key"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Khan Academy PT — matematicas, ciencias Wikilivros PT — libros abiertos Forvo PT — pronunciacion real Portal Domínio Público — obras libres BR Ciberdúvidas — dudas de portugues"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Khan Academy ES — matematicas, ciencias GCF Global — office, internet, empleo Aula Mentor (MEC) — cursos oficiales gratuitos Google Activate — habilidades digitales MIT OpenCourseWare — universitario abierto OpenStax — libros de texto abiertos INE / datos abiertos — datos publicos"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Harvard Online (CS50) — curso insignia MIT OCW — grado abierto OpenLearn (OU) — cursos gratuitos Project Gutenberg — libros dominio publico"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/index.html",
+  "text": "Todo recurso externo está verificado (existencia y actividad comprobadas el 2026-09-12 vía GitHub API / HTTP) antes de citarse. Nada de contenido con licencia dudosa."
+ },
+ {
+  "title": "Pasos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/laboratorio.md",
+  "text": "1. VM 1 (server): Ubuntu Server 22.04 with 4 GB RAM minimum. 2. Install Wazuh following the official quickstart (all-in-one). 3. VM 2 (agent): install the agent, register it with the manager. 4. Generate event 1: 10 failed SSH attempts ( wrong password in a loop). 5. Generate event 2: create a file with the EICAR string (on Linux: echo /tmp/test.txt ). 6. Generate event 3: create a user and add it to the sudo group (privilege change). 7. In the Wazuh dashboard: locate the 3 alerts, note level, rule and source. 8. Write the timeline of the 3 events as if it were a real incident."
+ },
+ {
+  "title": "Criterio de superación",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/laboratorio.md",
+  "text": "La evidencia debe permitir que otra persona reproduzca el resultado sin preguntarte nada. Si no es reproducible, no es evidencia (ver rúbrica)."
+ },
+ {
+  "title": "Repositorios verificados (GitHub, activos)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/recursos.md",
+  "text": "- OWASP Web Security Testing Guide — guía oficial de pruebas de seguridad web (9.8k★) - OWASP Juice Shop — app vulnerable moderna para práctica legal en local (13.8k★) - DVWA — web app deliberadamente vulnerable (PHP/MySQL) (13.6k★) - Metasploit Framework — framework de explotación — solo en pentests autorizados (39k★) - freeCodeCamp — currículo abierto de programación y matemáticas (455k★) - public-apis — directorio comunitario de APIs gratuitas (479k★)"
+ },
+ {
+  "title": "APIs abiertas verificadas (sin API key)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/recursos.md",
+  "text": "- Open Library API — catálogo abierto de libros, sin API key - Wikipedia API — contenido enciclopédico multilingüe, sin API key - arXiv API — papers científicos abiertos, sin API key"
+ },
+ {
+  "title": "PT",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/recursos.md",
+  "text": "- Khan Academy PT — matematicas, ciencias - Wikilivros PT — libros abiertos - Forvo PT — pronunciacion real - Portal Domínio Público — obras libres BR - Ciberdúvidas — dudas de portugues"
+ },
+ {
+  "title": "ES",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/recursos.md",
+  "text": "- Khan Academy ES — matematicas, ciencias - GCF Global — office, internet, empleo - Aula Mentor (MEC) — cursos oficiales gratuitos - Google Activate — habilidades digitales - MIT OpenCourseWare — universitario abierto - OpenStax — libros de texto abiertos - INE / datos abiertos — datos publicos"
+ },
+ {
+  "title": "EN",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/recursos.md",
+  "text": "- Harvard Online (CS50) — curso insignia - MIT OCW — grado abierto - OpenLearn (OU) — cursos gratuitos - Project Gutenberg — libros dominio publico"
+ },
+ {
+  "title": "Regla de oro",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/recursos.md",
+  "text": "Todo recurso externo está verificado (existencia y actividad comprobadas el 2026-09-12 vía GitHub API / HTTP) antes de citarse. Nada de contenido con licencia dudosa."
+ },
+ {
+  "title": "Rúbrica de evaluación — Ciberseguridad Defensiva: Operar como SOC",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/rubrica.md",
+  "text": "Peso global: participación y ejercicios 30 % · quizzes formativos 30 % · proyecto final con evidencia 40 % . Estilo Harvard: se aprueba demostrando."
+ },
+ {
+  "title": "Objetivos que la rúbrica mide",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/rubrica.md",
+  "text": "- Aplicar la triada CIA para clasificar activos y controles - Configurar recolección de logs y detección básica en un SIEM abierto - Ejecutar el ciclo de respuesta a incidentes de NIST 800-61 - Endurecer un servidor con matriz de hardening verificable"
+ },
+ {
+  "title": "1. Participación y ejercicios semanales (30 %)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/rubrica.md",
+  "text": "Criterio Excelente (100) Suficiente (60) Insuficiente (0) --- --- --- --- Constancia Todas las semanas con entrega ≥ 70 % de semanas < 70 % Calidad del ejercicio Resuelto y explicado con palabras propias Resuelto sin explicar Copiado o vacío"
+ },
+ {
+  "title": "2. Quizzes formativos (30 %)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/rubrica.md",
+  "text": "Criterio Excelente Suficiente Insuficiente --- --- --- --- Aciertos acumulados ≥ 85 % 60–84 % < 60 % Uso de la explicación Repasa lo fallado y lo corrige Repasa a veces No repasa"
+ },
+ {
+  "title": "3. Proyecto final con evidencia (40 %)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/rubrica.md",
+  "text": "Criterio Excelente (100) Suficiente (60) Insuficiente (0) --- --- --- --- Evidencia Artefactos verificables y reproducibles Evidencia parcial Solo afirmaciones Informe Hallazgo + severidad + reproducción + remediación Falta 1 sección Sin estructura Defensa Responde con el artefacto delante Responde con dudas No puede defenderlo Ética/legalidad Alcance respetado en todo momento Duda menor documentada Fuera de alcance"
+ },
+ {
+  "title": "Objetivos de aprendizaje",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "- Explicar la triada CIA y aplicarla a la clasificación de activos - Distinguir controles preventivos, detectivos y correctivos - Clasificar activos por impacto en confidencialidad, integridad y disponibilidad - Mapear controles a las funciones del NIST CSF"
+ },
+ {
+  "title": "La triada CIA: el fundamento de toda decisión de seguridad",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Confidencialidad (C): solo accede quien debe. Controles: cifrado (AES-256 en reposo, TLS 1.3 en tránsito), control de acceso (RBAC, ABAC), clasificación de datos (público/interno/confidencial/restringido)."
+ },
+ {
+  "title": "La triada CIA: el fundamento de toda decisión de seguridad",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Integridad (I): el dato no se altera sin autorización. Controles: hashing (SHA-256), firmas digitales, logs inmutables, checksums en transferencias, control de versiones."
+ },
+ {
+  "title": "La triada CIA: el fundamento de toda decisión de seguridad",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Disponibilidad (D): el servicio responde cuando se necesita. Controles: redundancia (RAID, clustering), backups 3-2-1, CDN, balanceadores, plan de continuidad de negocio (BCP)."
+ },
+ {
+  "title": "La triada CIA: el fundamento de toda decisión de seguridad",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "La clasificación dirige el presupuesto: un activo con impacto ALTO en las tres dimensiones recibe más controles que uno BAJO/BAJO/BAJO. No se protege todo igual — se protege según el riesgo."
+ },
+ {
+  "title": "La triada CIA: el fundamento de toda decisión de seguridad",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Referencias: - NIST SP 800-53 — Security and Privacy Controls - ISO 27001:2022 — Annex A Controls - NIST CSF — Identify (ID.AM: Asset Management)"
+ },
+ {
+  "title": "Taxonomía de controles: preventivo, detectivo, correctivo",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Preventivos — impiden que ocurra: - Firewall (bloquea tráfico no autorizado) - MFA (impide acceso con credencial robada sola) - Parches de seguridad (eliminan la vulnerabilidad) - Formación del personal (reduce phishing exitoso) - Cifrado (inutiliza datos robados)"
+ },
+ {
+  "title": "Taxonomía de controles: preventivo, detectivo, correctivo",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Detectivos — alertan de que algo está pasando: - SIEM (correlaciona eventos y alerta) - IDS/IPS (detecta patrones de ataque en red) - Antivirus/EDR (detecta malware en endpoint) - Auditoría de logs (revisa actividad sospechosa) - Honeypots (señuelos que alertan al ser tocados)"
+ },
+ {
+  "title": "Taxonomía de controles: preventivo, detectivo, correctivo",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Correctivos — mitigan el daño después: - Backup + restauración (recupera datos perdidos) - Playbook de incidentes (guía la respuesta) - Aislamiento de red (contiene la propagación) - Revocación de credenciales (corta el acceso al atacante)"
+ },
+ {
+  "title": "Taxonomía de controles: preventivo, detectivo, correctivo",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Principio de defensa en profundidad: ningún control solo es suficiente. Se combinan capas: preventivo (firewall) + detectivo (IDS) + correctivo (backup). Si falla uno, el siguiente actúa."
+ },
+ {
+  "title": "Taxonomía de controles: preventivo, detectivo, correctivo",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Mapeo a NIST CSF: - Preventivos → función PROTECT (PR) - Detectivos → función DETECT (DE) - Correctivos → funciones RESPOND (RS) + RECOVER (RC)"
+ },
+ {
+  "title": "Caso real: Target 2013: falló la detección, no la prevención",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "Target tenía FireEye (detectivo) instalado y configurado. El sistema alertó del malware POS que exfiltraba tarjetas de crédito. Pero el equipo SOC ignoró las alertas durante semanas. 40 millones de tarjetas robadas. Coste: $292M. Lección: un control detectivo sin proceso de respuesta es como una alarma sin nadie que la escuche. Los controles técnicos solo funcionan con personas y procesos detrás."
+ },
+ {
+  "title": "Ejercicio guiado: Clasifica 10 activos de una ONG ficticia",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-01.md",
+  "text": "1. Imagina una ONG con: web, CRM de donantes, email, contabilidad, WiFi oficina 2. Añade 5 activos más propios del contexto (base de beneficiarios, etc.) 3. Para cada activo, puntúa impacto C/I/D como ALTO/MEDIO/BAJO 4. Propón 1 control preventivo + 1 detectivo + 1 correctivo por activo 5. Estima coste relativo de cada control (€/€€/€€€) 6. Prioriza: ¿qué 3 controles implementarías primero con presupuesto limitado? 7. Defiende tu decisión en 5 minutos (simulación oral)"
+ },
+ {
+  "title": "Objetivos de aprendizaje",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "- Configurar recolección de logs desde múltiples fuentes en un SIEM - Escribir reglas de detección básicas (Sigma/Wazuh) - Correlacionar eventos para identificar actividad sospechosa - Mantener integridad temporal con NTP y retención legal de logs"
+ },
+ {
+  "title": "El log es el testigo: fuentes y formatos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Fuentes de logs críticas: - Sistema operativo: autenticaciones (Event ID 4624/4625 en Windows, auth.log en Linux), cambios de privilegios, instalación de software - Aplicaciones: accesos, errores, transacciones (access.log, error.log) - Red: flujos NetFlow, DNS queries, conexiones firewall - Identidad: logins MFA, cambios de contraseña, creación de cuentas - Cloud: CloudTrail (AWS), Activity Log (Azure), Audit Log (GCP)"
+ },
+ {
+  "title": "El log es el testigo: fuentes y formatos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Formato estructurado (JSON structured logging): El formato estructurado permite búsqueda, filtrado y correlación automática. Los logs en texto libre son mucho más difíciles de procesar."
+ },
+ {
+  "title": "El log es el testigo: fuentes y formatos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Sincronización temporal (NTP): Si dos servidores tienen relojes desincronizados 5 minutos, la correlación de eventos se rompe. Configura NTP en TODOS los sistemas: bash"
+ },
+ {
+  "title": "Configurar NTP",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Retención: RGPD exige finalidad y plazo definido. NIST recomienda mínimo 90 días online + 1 año archivado. PCI-DSS: 1 año, 3 meses online."
+ },
+ {
+  "title": "Configurar NTP",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Referencias: - NIST SP 800-92 — Guide to Computer Security Log Management - Windows Event IDs — 4624 (logon), 4625 (failed logon) - MITRE ATT&CK — T1070 (Indicator Removal: Clear Logs)"
+ },
+ {
+  "title": "SIEM y reglas de detección (Wazuh / Sigma)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Un SIEM (Security Information and Event Management) centraliza logs, correlaciona eventos y genera alertas. Wazuh es un SIEM open source completo y gratuito."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Reglas Sigma (formato universal de detección): Sigma es un formato abierto para escribir reglas de detección independientes del SIEM. Se compilan a Wazuh, Splunk, Elastic, etc."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Correlación de eventos — detección por contexto: Un login fallido es ruido. 50 login fallidos desde la misma IP en 5 minutos seguidos de un login exitoso es un brute force que funcionó. El SIEM correlaciona: evento A + evento B + condición temporal = alerta."
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "ATT&CK y detección: - T1110 (Brute Force) → regla: N fallos + éxito desde misma IP - T1078 (Valid Accounts) → regla: login desde geolocalización inusual - T1070.001 (Clear Windows Event Logs) → regla: Event ID 1102 - T1059 (Command and Scripting) → regla: PowerShell encoded command"
+ },
+ {
+  "title": "Instalar agente en la máquina monitoreada:",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "Referencias: - Wazuh — wazuh.com - Sigma Rules — github.com/SigmaHQ/sigma - T1110 — Brute Force - T1070.001 — Clear Windows Event Logs"
+ },
+ {
+  "title": "Caso real: NotPetya 2017: sin logs, sin cronología, sin recuperación",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "NotPetya (atribuido a GRU ruso, dirigido contra Ucrania) se propagó vía M.E.Doc (software fiscal ucraniano) usando EternalBlue (MS17-010). Maersk perdió 49.000 endpoints en 7 minutos. Su recuperación dependió de un único controlador de dominio en Ghana que estaba apagado durante el ataque. Lección de telemetría: sin logs centralizados fuera de la red afectada, la reconstrucción del incidente es imposible. Coste total estimado: $10B globalmente."
+ },
+ {
+  "title": "Ejercicio guiado: Mini-SOC con Wazuh: detecta 3 eventos de seguridad",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-02.md",
+  "text": "1. Instala Wazuh all-in-one en una VM (Ubuntu 22.04, 4GB RAM mínimo) 2. Conecta 1-2 agentes (otra VM Linux + tu máquina Windows si tienes) 3. Genera evento 1: 10 login fallidos con ssh (usuario incorrecto) 4. Genera evento 2: escalada de privilegios con sudo su 5. Genera evento 3: descarga del test EICAR (antimalware test file) 6. Verifica las 3 alertas en el dashboard de Wazuh 7. Exporta las alertas como evidencia (JSON o captura de pantalla) 8. Escribe 1 regla Sigma personalizada para tu entorno"
+ },
+ {
+  "title": "Objetivos de aprendizaje",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "- Ejecutar las 6 fases del ciclo de respuesta a incidentes NIST 800-61 - Desarrollar playbooks para ransomware, phishing y cuenta comprometida - Clasificar indicadores de compromiso (IoC) por tipo y fuente - Documentar un incidente con cronología y lecciones aprendidas"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "NIST SP 800-61 Rev.3 define 6 fases. Cada fase tiene entregables concretos — un incidente no está cerrado hasta que se documentan las lecciones aprendidas."
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "1. Preparación: - Equipo de respuesta (CSIRT) con roles y contactos - Kit de herramientas: imagen forense, logs centralizados, canal seguro - Playbooks escritos y ensayados para los 3-5 escenarios más probables - Contactos legales, comunicación, seguros ciber"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "2. Detección y análisis: - Fuentes: alertas SIEM, reports de usuarios, feeds de inteligencia - Triaje: ¿es un incidente real? Clasificar severidad (P1-P4) - IoC (Indicators of Compromise): IPs, hashes, dominios, emails, TTPs"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "3. Contención: - Corto plazo: aislar la máquina (desconectar de red, NO apagar) - Largo plazo: parchear la vulnerabilidad explotada, revocar credenciales - Decisión crítica: ¿contener inmediatamente o monitorear para entender el alcance?"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "4. Erradicación: - Eliminar el malware, cerrar backdoors, eliminar cuentas creadas por el atacante - Verificar que la causa raíz está eliminada, no solo los síntomas"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "5. Recuperación: - Restaurar desde backup limpio, verificar integridad - Monitorización intensiva post-recuperación (el atacante puede volver) - Vuelta gradual a producción con validación"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "6. Lecciones aprendidas (Post-Incident Activity): - Reunión post-incidente (sin culpables): qué pasó, cronología, qué funcionó, qué no - Actualizar playbooks, reglas de detección, controles - Informe formal con recomendaciones y dueños de cada acción"
+ },
+ {
+  "title": "NIST 800-61: el ciclo completo de respuesta",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "Referencias: - NIST SP 800-61 Rev.3 — Incident Handling Guide - MITRE ATT&CK — TA0040 Impact - SANS Incident Handler's Handbook"
+ },
+ {
+  "title": "Playbooks: respuesta guiada por escenario",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "Un playbook es la receta paso a paso para un tipo de incidente. Sin playbook, cada incidente se improvisa — y la improvisación bajo presión produce errores."
+ },
+ {
+  "title": "Playbooks: respuesta guiada por escenario",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "Referencias: - T1486 — Data Encrypted for Impact - T1114.003 — Email Forwarding Rule - T1566 — Phishing - CISA Ransomware Guide"
+ },
+ {
+  "title": "Caso real: WannaCry 2017: NHS sin playbook, sin backup, sin parche",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "WannaCry (EternalBlue, MS17-010) cifró 200.000 sistemas en 150 países. El NHS británico canceló 19.000 citas médicas. No tenían: parche disponible desde marzo (2 meses), playbook de ransomware, ni backups offline verificados. Un investigador (MalwareTech) encontró el kill switch por accidente registrando un dominio hardcodeado. Lección: las 3 defensas que habrían evitado el impacto son las más básicas — parchear, tener backup probado, tener un playbook ensayado."
+ },
+ {
+  "title": "Ejercicio guiado: Simulación de incidente: ransomware en la ONG",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-03.md",
+  "text": "1. Escenario: lunes 08:00, 3 de 10 PCs muestran nota de rescate en el escritorio 2. Asigna roles: analista (tú), coordinador, comunicación 3. Fase 1 — Contención: lista las 5 primeras acciones en orden de prioridad 4. Fase 2 — Análisis: ¿por dónde entró? Lista 3 hipótesis y cómo verificarlas 5. Fase 3 — Erradicación: ¿qué haces si el backup del viernes está cifrado? 6. Fase 4 — Recuperación: plan B de restauración sin backup reciente 7. Fase 5 — Lecciones: escribe 5 mejoras concretas para que no se repita 8. Cronología: construye la timeline del incidente en una tabla"
+ },
+ {
+  "title": "Objetivos de aprendizaje",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "- Aplicar CIS Benchmarks nivel 1 para endurecer un servidor Linux - Verificar hardening con checklist de evidencia antes/después - Implementar estrategia de backup 3-2-1 con prueba de restauración - Diseñar un plan básico de continuidad de negocio"
+ },
+ {
+  "title": "Hardening: reducir la superficie de ataque",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "Hardening es eliminar todo lo que el sistema no necesita para cumplir su función. Cada servicio, puerto o cuenta innecesaria es una puerta que un atacante puede intentar abrir."
+ },
+ {
+  "title": "6. Auditoría: configurar auditd",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "Referencias: - CIS Benchmarks — cisecurity.org/cis-benchmarks - NIST SP 800-123 — Server Security Guide - T1078 — Valid Accounts (hardening contra uso de cuentas legítimas)"
+ },
+ {
+  "title": "Backup 3-2-1 y continuidad de negocio",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "Regla 3-2-1: - 3 copias de cada dato (original + 2 copias) - 2 medios diferentes (disco local + cloud, o disco + cinta) - 1 copia fuera del sitio (offsite o cloud en otra región)"
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "restic -r /backup restore latest --target /tmp/test-restore diff -r /datos /tmp/test-restore/datos Un backup que nunca se ha probado restaurar no es un backup — es una esperanza."
+ },
+ {
+  "title": "Test de restauración (en directorio temporal):",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "Plan de continuidad de negocio (BCP) mínimo: 1. RTO (Recovery Time Objective): ¿cuánto tiempo sin servicio es aceptable? 2. RPO (Recovery Point Objective): ¿cuántos datos puedes perder? (si RPO=1h, backup cada hora) 3. Procedimiento de failover: ¿a dónde y cómo? 4. Comunicación: ¿quién avisa a quién? 5. Test periódico: simulacro trimestral mínimo"
+ },
+ {
+  "title": "Caso real: Maersk 2017 (NotPetya): el backup que salvó a la empresa",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "NotPetya destruyó la infraestructura completa de Maersk: 49.000 endpoints, 4.000 servidores, Active Directory completo. La reconstrucción fue posible SOLO porque un controlador de dominio en Accra (Ghana) estaba apagado durante el ataque por un corte de luz. Sin esa copia accidental, Maersk habría tardado meses en reconstruir su AD. Coste: $300M. Lección: la regla 3-2-1-1-0 exige una copia offline/inmutable precisamente para este escenario. Maersk tuvo suerte; tú necesitas diseño."
+ },
+ {
+  "title": "Ejercicio guiado: Auditoría de hardening CIS Level 1 sobre una VM",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-04.md",
+  "text": "1. Crea una VM Ubuntu Server 22.04 fresca (sin tocar nada) 2. Documenta estado ANTES: servicios activos, puertos abiertos, config SSH 3. Aplica los 6 controles CIS del material (actualizar, servicios, UFW, SSH, permisos, auditd) 4. Documenta DESPUÉS con el mismo formato 5. Verifica: intenta ssh root@vm → debe fallar 6. Verifica: nmap de la VM → solo los puertos que autorizaste 7. Configura un backup con restic y prueba la restauración 8. Calcula RTO y RPO para tu lab (¿cuánto tardarías en restaurar todo?)"
+ },
+ {
+  "title": "EJERCICIO: Practica guiada: Fundamentos de SOC y triaje de alertas",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-05.md",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para fundamentos de soc y triaje de alertas."
+ },
+ {
+  "title": "📖 Lectura principal",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-05.md",
+  "text": "El analista N1 vive del triaje: cada alerta se clasifica en segundos con un método fijo — ¿es de un activo que importa? ¿el comportamiento encaja en la línea base? ¿hay correlato en otros sistemas? ¿la severidad del artefacto coincide con el contexto? Las colas maduras separan verdaderos positivos, falsos positivos documentados (que alimentan el tuning) y ruido recurrente (candidato a supresión con justificación). La métrica sana no es 'alertas cerradas' sino tiempo medio de triaje y tasa de escalado con sentido: escalar todo es no escalar nada. El runbook por tipo de alerta (login fallido masivo, imposible travel, EICAR, creación de admin) convierte la intuición del veterano en procedimiento auditable que el nuevo puede ejecutar el primer día."
+ },
+ {
+  "title": "🛠️ Práctica guiada",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-05.md",
+  "text": "Simula 10 alertas mezclando verdaderos y falsos positivos (usa las generadas en el lab de Wazuh). Triaje cada una en la plantilla: activo/criticidad, línea base, decisión (cerrar/escalar/suprimir) y justificación de una línea. Calcula tu tiempo medio por alerta."
+ },
+ {
+  "title": "EJERCICIO: Practica guiada: Ingenieria de deteccion y reglas Sigma",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-06.md",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para ingenieria de deteccion y reglas sigma."
+ },
+ {
+  "title": "🎯 Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-06.md",
+  "text": "Escribir detecciones traducibles a cualquier SIEM usando Sigma y pensar como ingeniero de detección, no como consumidor de reglas."
+ },
+ {
+  "title": "📖 Lectura principal",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-06.md",
+  "text": "Sigma es a la detección lo que SQL a las bases: un YAML declarativo que describe un patrón de log (evento, campos, condición) y se convierte automáticamente a la sintaxis de Splunk, Sentinel, Elastic o Wazuh. Escribir una regla propia obliga a conocer el log: selección (Image endsWith 'whoami.exe' y ParentImage contiene 'winword.exe' huele a macro ofimática ejecutando reconocimiento), filtros que restan falsos positivos legítimos, y nivel/Descripción que expliquen el porqué a quien la herede. La disciplina de detección incluye versionar reglas en git, probarlas contra logs de ataque conocidos (Atomic Red Team genera los eventos) y medir su ruido en 7 días antes de promoverlas a producción."
+ },
+ {
+  "title": "🛠️ Práctica guiada",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-06.md",
+  "text": "Escribe una regla Sigma para 'creación de usuario y añadido a administradores en menos de 5 minutos'. Conviértela con sigma-cli a la sintaxis del SIEM de tu lab (o valida el YAML con el convertidor público). Genera el evento en tu VM y demuestra que dispara; genera también el uso legítimo y documenta cómo lo filtrarías."
+ },
+ {
+  "title": "EJERCICIO: Practica guiada: Respuesta a incidentes (NIST 800-61r3)",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-07.md",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para respuesta a incidentes (nist 800-61r3)."
+ },
+ {
+  "title": "📖 Lectura principal",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-07.md",
+  "text": "El ciclo moderno (Preparación → Detección y análisis → Contención, erradicación y recuperación → Actividad post-incidente) cambia el énfasis: la contención se decide con una matriz de opciones (aislar host, bloquear cuenta, cortar C2) valoradas por impacto en negocio y velocidad, porque apagar todo es contenerse uno mismo. La evidencia se preserva ANTES de limpiar: memoria y disco del host comprometido, logs del salto previo y posterior, y cadena de custodia con hashes — el forense que llega tarde solo encuentra el incendio extinguido y las huellas barridas. La comunicación es parte del incidente: quién informa a quién, cada cuánto, y qué NO se escribe en canales no privilegiados. El post-incidente no es optional: lecciones, plazos y dueños; sin él el mismo atacante vuelve por el mismo agujero."
+ },
+ {
+  "title": "🛠️ Práctica guiada",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-07.md",
+  "text": "Juego de rol cronometrado: ransomware detectado en 3 equipos. Escribe tus primeras 6 decisiones en orden con timestamp, la lista de evidencia a preservar antes de limpiar, y el borrador de post-incidente (causa raíz hipótesis, 3 acciones con dueño y fecha). Contrasta con el caso real de tu elección (hay transparencias públicas de incidentes)."
+ },
+ {
+  "title": "EJERCICIO: Practica guiada: Inteligencia de amenazas y TIP",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-08.md",
+  "text": "Ejercicio paso a paso (8-10 pasos) con comandos exactos, salidas esperadas y troubleshooting para inteligencia de amenazas y tip."
+ },
+ {
+  "title": "📖 Lectura principal",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-08.md",
+  "text": "La inteligencia útil responde preguntas de decisión, no colecciona IOCs: estratégica (qué actores atacan mi sector y con qué motivación), táctica (qué TTPs de ATT&CK debo cubrir) y operativa (estos hashes/ IPs/dominalos son malos PARA MÍ ahora). Un TIP mínimo ingesta feeds (AlienVault OTX abierta, MISP autoalojado), deduplica, aplica expiración — un IOC de 2023 bloqueado hoy genera falsos positivos y calma falsa — y sobre todo se enriquece con lo propio: el IP que te escaneó ayer vale más que mil genéricos. Pirámide del dolor: bloquear hash es trivial para el atacante de esquivar; degradar sus TTPs es caro. El ciclo termina midiendo qué IOC disparó detección real y alimentando el tuning: inteligencia sin feedback es decoración cara."
+ },
+ {
+  "title": "🛠️ Práctica guiada",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-08.md",
+  "text": "Configura una cuenta OTX y suscríbate a 2 pulses relevantes para tu sector. Exporta 20 IOC, aplícales expiración razonable y clasifícalos en la pirámide del dolor. Diseña en una página tu TIP mínimo: fuentes, deduplicación, expiración, y el informe semanal que justificaría su coste."
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Comprender los fundamentos, la arquitectura y las capacidades operativas de las soluciones EDR (Endpoint Detection and Response) dentro de un SOC moderno. El estudiante aprenderá a diferenciar EDR de antivirus tradicionales, aplicar el marco MITRE ATT&CK para mapear telemetría de endpoints, y ejecutar flujos básicos de triaje, hunting y respuesta ante incidentes sobre estaciones de trabajo y servidores comprometidos."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "El EDR es una categoría de solución de seguridad endpoint que combina telemetría continua, análisis de comportamiento, detección basada en firmas y heurísticas, y capacidades de respuesta remota. A diferencia del antivirus tradicional (basado en firmas y escaneos periódicos), el EDR registra eventos a nivel de proceso, hilo, archivo, registro, red y memoria, permitiendo reconstruir cadenas de ejecución completas. Gartner acuñó el término en 2013 y desde entonces evolucionó hacia XDR (Extended Detection and Response) al integrar señales de red, correo, identidad y nube."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Arquitectónicamente, un EDR se compone de: (1) un agente ligero instalado en el endpoint que recolecta telemetría y aplica políticas; (2) un backend en la nube o on-premise que correlaciona eventos, aplica machine learning y mantiene inteligencia de amenazas; (3) una consola de operador para hunting, triaje y respuesta; y (4) módulos de respuesta activa como aislamiento de host, kill de procesos, cuarentena de archivos y recolección forense."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "El marco MITRE ATT&CK es la referencia principal para mapear detecciones EDR. Cada técnica (por ejemplo, T1059 Command and Scripting Interpreter, T1055 Process Injection, T1547 Boot or Logon Autostart Execution) se traduce en eventos observables en el endpoint: creación de procesos con línea de comandos sospechosa, inyección en procesos legítimos como lsass.exe , o persistencia vía claves Run del registro. Los operadores de SOC construyen \"analytics\" o reglas de detección alineadas a estas técnicas, siguiendo el modelo Detection Engineering descrito por frameworks como el MITRE Engenuity ATT&CK Evaluations y el Sigma project (reglas genéricas portables entre SIEM/EDR)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Desde el punto de vista normativo, NIST SP 800-61r2 (Computer Security Incident Handling Guide) define el ciclo de respuesta: preparación, detección y análisis, contención, erradicación, recuperación y lecciones aprendidas; el EDR actúa principalmente en las fases de detección, contención y erradicación. NIST SP 800-137 aporta el enfoque de monitoreo continuo y NIST CSF 2.0 ubica al EDR en las funciones DE.CM (Detection Processes – Continuous Monitoring) y RS.MI (Response – Mitigation). ISO/IEC 27001:2022 en su Anexo A control 8.16 (Monitoring activities) y 5.25 (Assessment and decision on information security events) exige capacidades de monitoreo y evaluación de eventos, donde el EDR es un habilitador técnico."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md#1",
+  "text": "Los CIS Controls v8 abordan el tema en el Control 10 (Malware Defenses) y Control 13 (Network Monitoring and Defense), recomendando EDR con análisis de comportamiento y respuesta automatizada. OWASP publica guías relevantes como el \"Logging Cheat Sheet\" y el \"Application Logging Vocabulary\" que complementan la telemetría de endpoint en aplicaciones web comprometidas."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Los beneficios operativos incluyen: reducción del MTTD (Mean Time To Detect) y MTTR (Mean Time To Respond), visibilidad de amenazas fileless (PowerShell, WMI, macros), threat hunting proactivo con hipótesis basadas en ATT&CK, y capacidad de rollback en ransomware. Los desafíos son el volumen de telemetría (coste de almacenamiento), falsos positivos, la necesidad de personal especializado y los riesgos de privacidad (GDPR, Ley 1581 en Colombia) por la recolección de datos en equipos de empleados."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Objetivo: Configurar un laboratorio EDR open source, generar telemetría de una técnica ATT&CK y validar la detección y respuesta."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Pasos: 1. Instalar Sysmon en la VM Windows con la configuración de SwiftOnSecurity ( sysmonconfig-export.xml ) y verificar en el Visor de Eventos que se registran los Event ID 1 (Process Create), 3 (Network Connect), 11 (File Create) y 13 (Registry Set). 2. Desplegar Wazuh Manager en un contenedor Docker y conectar el agente Windows. Confirmar en el dashboard que llegan eventos de Sysmon. 3. Instalar Atomic Red Team ( Install-AtomicRedTeam ) y ejecutar la prueba T1059.001 - PowerShell y T1547.001 - Registry Run Keys . Documentar el hash del comando ejecutado. 4. En Wazuh, crear una regla personalizada que alerte cuando powershell.exe se ejecute con -EncodedCommand o cuando se cree una clave en HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run . 5."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md#1",
+  "text": "Simular respuesta: aislar el endpoint desconectando la interfaz de red vía regla activa de Wazuh o netsh , y terminar el proceso sospechoso con Stop-Process . 6. Exportar la línea de tiempo de eventos (proceso padre-hijo, conexiones de red, archivos creados) y mapearla a técnicas ATT&CK en una tabla."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Entregable: Documento con capturas del dashboard, reglas Sigma/YARA equivalentes, timeline del incidente simulado y mapeo ATT&CK."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "En 2021, múltiples organizaciones reportaron intrusiones donde el atacante inicial obtiene acceso vía phishing con macro, ejecuta un loader en PowerShell, y despliega Cobalt Strike Beacon en memoria (T1055 Process Injection, T1059.001). El EDR detecta la inyección al observar que rundll32.exe carga una DLL sin firma desde %TEMP% y establece conexión saliente a un dominio recién registrado. Posteriormente, el atacante usa PsExec (T1021.002 SMB/Windows Admin Shares) para moverse lateralmente y desplegar el ransomware con vssadmin delete shadows (T1490 Inhibit System Recovery)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "Análisis SOC: El operador recibe alerta de severidad alta por \"Suspicious Process Injection into lsass.exe\". Aplica triaje: verifica hash en VirusTotal, revisa el árbol de procesos en el EDR, confirma C2 con threat intel. Contiene aislando el host desde la consola EDR (network containment), mata el proceso malicioso, recolecta memoria con WinPmem, y erradica eliminando persistencia (Run keys, tareas programadas). Recupera desde backup inmutable y documenta lecciones aprendidas alineadas a NIST SP 800-61r2. El caso ilustra por qué el antivirus tradicional falló (binario fileless) y cómo el EDR con behavioral analytics y respuesta remota redujo el impacto."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-09.md",
+  "text": "- https://attack.mitre.org/ (MITRE ATT&CK – matriz oficial de tácticas y técnicas) - https://github.com/SigmaHQ/sigma (Reglas Sigma portables para detección EDR/SIEM) - https://documentation.wazuh.com/current/index.html (Documentación oficial de Wazuh, EDR/XDR open source) - https://www.cisecurity.org/controls/v8 (CIS Critical Security Controls v8) - https://csrc.nist.gov/pubs/sp/800/61/r2/final (NIST SP 800-61r2 – Incident Handling Guide)"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "Comprender los fundamentos del análisis de tráfico de red mediante herramientas IDS/NSM como Zeek y Suricata, diferenciando sus enfoques (registro de flujos vs. detección por firmas). El estudiante aprenderá a desplegar sensores, interpretar logs, escribir reglas de detección y correlacionar eventos con tácticas del MITRE ATT&CK para fortalecer la monitorización defensiva en un SOC."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "El análisis de tráfico de red constituye una de las fuentes de telemetría más valiosas para un Centro de Operaciones de Seguridad (SOC), ya que permite observar actividad maliciosa incluso cuando el endpoint no tiene agente o el atacante emplea técnicas living-off-the-land . En este contexto, Zeek (antes Bro) y Suricata son dos pilares complementarios: Zeek es un Network Security Monitor (NSM) que genera logs estructurados de alto nivel (conn.log, dns.log, http.log, ssl.log, files.log, notice.log, entre otros) sin bloquear tráfico, mientras que Suricata es un IDS/IPS multihilo capaz de inspeccionar firmas, hacer protocol parsing , extracción de ficheros y aplicar rulesets compatibles con Snort."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md#1",
+  "text": "Ambos se alinean con la categoría DE.CM-1 (Network Monitoring) del marco NIST CSF 2.0 y con el control CIS Control 13 (Network Monitoring and Defense) , además de ser mencionados explícitamente en las guías NIST SP 800-94 y SP 800-61r2 para respuesta a incidentes."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "Desde la perspectiva del MITRE ATT&CK , el análisis de red permite detectar tácticas como Command and Control (T1071 – Application Layer Protocol, T1573 – Encrypted Channel), Exfiltration (T1041 – Exfiltration Over C2 Channel) y Discovery (T1046 – Network Service Discovery). Por ejemplo, picos anómalos en conn.log con duración larga y bytes asimétricos pueden indicar beaconing ; consultas DNS con dominios generados algorítmicamente (DGA) se reflejan en dns.log y son detectables con el framework Zeek Intelligence Framework o reglas Suricata como sid:2027757 (ET DNS Query to a .top domain)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md#1",
+  "text": "En cuanto a estándares, la ISO/IEC 27001:2022 en su control 8.16 (Monitoring activities) y el Anexo A 8.20 (Networks security) exigen monitorización continua y detección de intrusiones, mientras que OWASP recomienda en su Top 10 (A09:2021 – Security Logging and Monitoring Failures) precisamente este tipo de visibilidad."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "La arquitectura típica de despliegue incluye un sensor con interfaz en modo promiscuo o TAP/SPAN , gestión con ZeekControl o zeekctl y Suricata con suricata-update para reglas ET Open. Los logs de Zeek se envían a un SIEM (Elastic Stack, Splunk, Wazuh) y las alertas de Suricata a eve.json en formato JSON para ingesta directa. Es fundamental aplicar BPF filters para reducir ruido, normalizar timestamps en UTC, y correlacionar uid de Zeek con flow id de Suricata cuando se ejecutan en paralelo sobre el mismo tráfico. La madurez del SOC se mide por su capacidad de convertir estos logs en detecciones accionables, no por el volumen bruto recolectado."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "Objetivo: Desplegar Zeek y Suricata sobre una captura PCAP real, analizar logs y crear una regla de detección personalizada."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "Entorno: Máquina Linux (Ubuntu 22.04 o Debian 12) con al menos 2 GB RAM y 20 GB disco. Usaremos el PCAP público 2019-11-06-traffic-analysis-exercise.pcap de malware-traffic-analysis.net."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "2. Análisis con Zeek: Inspecciona: - cat conn.log zeek-cut id.orig h id.resp h id.resp p proto duration orig bytes resp bytes head -30 - cat dns.log zeek-cut query answers sort uniq -c sort -rn head - cat http.log zeek-cut host uri user agent head -20"
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "4. Crear regla personalizada en /etc/suricata/rules/local.rules : Recarga y reejecuta Suricata; verifica que la alerta aparece en eve.json ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "5. Correlación: Identifica en conn.log la IP del host comprometido y el dominio C2. Documenta el uid de Zeek y el flow id de Suricata para la misma sesión."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "Entregable: Informe markdown con (a) top 5 dominios consultados, (b) IP del C2 identificada, (c) captura de la alerta personalizada, (d) mapeo de la actividad a al menos 2 técnicas MITRE ATT&CK."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "Caso real: Ataque a SolarWinds (2020) y la relevancia del análisis de red. Aunque el vector inicial fue la cadena de suministro en el código de Orion, los equipos de respuesta de FireEye y Microsoft detectaron actividad post-compromiso analizando tráfico de red anómalo: comunicaciones HTTPS hacia dominios avsvmcloud[.]com con patrones de beaconing periódico. En los logs de Zeek, estos flujos aparecían como sesiones ssl.log con JA3 fingerprints poco comunes y duraciones constantes; en Suricata, reglas ET detectaron los certificados TLS con campos inusuales. Los atacantes, atribuidos a APT29 (Cozy Bear), usaron técnicas mapeadas como T1071.001 (Web Protocols) , T1573.002 (Asymmetric Cryptography) y T1027 (Obfuscated Files or Information) ."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md#1",
+  "text": "Este incidente demostró que sin visibilidad de red —incluso con tráfico cifrado— es imposible detectar C2 sofisticado; la combinación de metadatos de Zeek (SNI, JA3, duración, bytes) y firmas Suricata permitió a los analistas pivotar desde una alerta aislada hasta la atribución completa del actor. Aprendizaje clave: los logs de red no son un \"nice to have\", son evidencia forense crítica y deben retenerse según políticas alineadas a NIST SP 800-61r2 y ISO 27037 para preservación de evidencia digital."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-10.md",
+  "text": "- Documentación oficial de Zeek: https://docs.zeek.org/en/current/ - Documentación oficial de Suricata: https://docs.suricata.io/en/latest/ - Reglas Emerging Threats Open (Suricata): https://rules.emergingthreats.net/open/ - PCAPs de entrenamiento de malware-traffic-analysis.net: https://www.malware-traffic-analysis.net/training-exercises.html - MITRE ATT&CK – Tactic Command and Control: https://attack.mitre.org/tactics/TA0011/"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Comprender los fundamentos del análisis de malware desde una perspectiva defensiva, diferenciando entre análisis estático, dinámico e híbrido. El estudiante aprenderá a identificar indicadores de compromiso (IoC), aplicar técnicas de triage seguro en un entorno controlado y mapear comportamientos maliciosos con MITRE ATT&CK para enriquecer la respuesta a incidentes en un SOC."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "El análisis básico de malware es una disciplina central en las operaciones de un Centro de Operaciones de Seguridad (SOC) y en la respuesta a incidentes. Su propósito no es desarrollar exploits ni crear variantes, sino entender el comportamiento de una muestra para detectar, contener y erradicar amenazas. Según el NIST SP 800-83 (Guide to Malware Incident Prevention and Handling), el análisis de malware debe integrarse en un ciclo de vida que abarca preparación, detección, contención, erradicación y recuperación, alineado con NIST SP 800-61 (Computer Security Incident Handling Guide)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "1. Análisis estático : examina el binario sin ejecutarlo. Se usan herramientas como strings , PEStudio , Detect It Easy (DIE) , pefile o YARA . Se extraen hashes (MD5, SHA-1, SHA-256), imports, secciones PE, entropía y firmas. El estándar de facto para reglas de detección es YARA , ampliamente usado por VirusTotal y equipos de threat hunting."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "2. Análisis dinámico : ejecuta la muestra en un entorno aislado (sandbox) como Cuckoo, CAPE, ANY.RUN o REMnux con INetSim. Se observa tráfico de red, llamadas a API, persistencia en registro, creación de procesos hijos, inyección en procesos legítimos (T1055) y comunicación C2."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "El marco MITRE ATT&CK permite mapear cada hallazgo a tácticas y técnicas concretas: por ejemplo, T1547.001 (Registry Run Keys) para persistencia, T1059.001 (PowerShell) para ejecución, o T1071.001 (Web Protocols) para C2. Esto alimenta directamente detecciones en SIEM (Splunk, Elastic, Sentinel) y reglas Sigma."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Desde el punto de vista normativo, ISO/IEC 27001:2022 en sus controles 8.7 (protección contra malware) y 5.7 (inteligencia de amenazas) exige procesos documentados de análisis y gestión. Los CIS Controls v8 abordan el tema en el Control 10 (Malware Defenses) y Control 13 (Network Monitoring and Defense). OWASP complementa con su guía sobre análisis de archivos maliciosos en aplicaciones web (Malicious File Upload)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Buenas prácticas operativas: - Nunca analizar muestras fuera de un entorno aislado (air-gapped o VM sin red). - Documentar cadena de custodia y hashes para trazabilidad forense. - Extraer IoCs en formato STIX/TAXII para compartir vía MISP. - Correlacionar con feeds de threat intelligence (VirusTotal, AlienVault OTX, abuse.ch)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Objetivo : Realizar un triage estático y dinámico de una muestra inofensiva (EICAR o muestra educativa de MalwareBazaar etiquetada como benigna) en un entorno seguro, y generar un reporte con IoCs mapeados a MITRE ATT&CK."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Requisitos previos : - VM aislada (REMnux o Ubuntu con red host-only). - Snapshot previo de la VM. - Herramientas: file , strings , sha256sum , pefile , YARA , PEStudio (Windows) o Detect It Easy , y opcionalmente CAPE o ANY.RUN (sandbox público)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "1. Preparación segura : Configura la VM sin acceso a internet real (host-only) y desactiva carpetas compartidas. Verifica con ip a y ping 8.8.8.8 (debe fallar)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "4. Extracción de strings : Busca URLs, IPs, dominios, rutas de registro ( HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run ), nombres de procesos."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "5. Análisis de cabeceras PE (si aplica): Revisa imports sospechosos: VirtualAlloc , CreateRemoteThread , WriteProcessMemory ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "7. Análisis dinámico : Sube la muestra a any.run o ejecútala en CAPE. Captura: - Procesos creados (árbol de procesos). - Conexiones de red (IP, dominio, puerto). - Claves de registro modificadas. - Archivos creados en %TEMP% o %APPDATA% ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "8. Mapeo MITRE ATT&CK : Con los hallazgos, completa una tabla: Comportamiento Táctica Técnica ID --- --- --- --- Escritura en Run key Persistence Registry Run Keys T1547.001 Conexión HTTP a IP externa C2 Web Protocols T1071.001"
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "9. Reporte final : Genera un documento con hashes, IoCs (formato CSV con columnas tipo,valor,contexto ), capturas del sandbox y conclusiones. Exporta los IoCs a un archivo STIX o CSV para importar en MISP."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "En junio de 2017, una variante de Petya apodada NotPetya afectó a Maersk, Merck, FedEx y otras multinacionales, causando pérdidas superiores a 10.000 millones de USD. Aunque se presentaba como ransomware (pedía rescate en Bitcoin), el análisis reveló que no había mecanismo funcional de descifrado : era un wiper destructivo."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Análisis estático reveló : - Firma de compilación vinculada a la herramienta EternalBlue (exploit SMB, CVE-2017-0144) y EternalRomance . - Uso de PsExec y WMI para movimiento lateral (T1021.002, T1047). - Persistencia mediante tarea programada perfc.dat y reinicio forzado (T1053.005). - Mecanismo de propagación: escaneo SMB interno y robo de credenciales con Mimikatz embebido (T1003.001)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Análisis dinámico : - El binario sobrescribía el MBR (Master Boot Record) con código personalizado que cifraba la tabla de particiones. - Exfiltración previa de credenciales al servidor C2 vía HTTP POST antes del cifrado. - Borrado de logs de eventos (T1070.001)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "Lecciones para el SOC : 1. Los IoCs (hashes de perfc.dat , IPs C2, nombres de tareas) se compartieron rápidamente vía MISP y US-CERT. 2. La detección temprana dependió de reglas Sigma para wevtutil cl y creación de tareas anómalas. 3. CIS Control 10 (Malware Defenses) y el parcheo de SMB (MS17-010) habrían mitigado la propagación. 4. MITRE ATT&CK documenta NotPetya como caso de estudio oficial en su técnica T1485 (Data Destruction)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "El caso demuestra que el análisis básico de malware no es solo técnico: el contexto, la atribución y la velocidad de intercambio de inteligencia determinan el impacto real en una organización."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-11.md",
+  "text": "- https://attack.mitre.org/ — Base de conocimiento MITRE ATT&CK con tácticas y técnicas. - https://bazaar.abuse.ch/ — Repositorio de muestras de malware para análisis educativo. - https://github.com/VirusTotal/yara — Herramienta YARA oficial para reglas de detección. - https://github.com/REMnux/remnux-distro — Distribución Linux especializada en análisis de malware. - https://www.cisa.gov/news-events/alerts — Alertas oficiales de CISA con IoCs de incidentes reales."
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Comprender los fundamentos del forense digital y la cadena de custodia, aplicando metodologías reconocidas (NIST SP 800-86, ISO/IEC 27037) para adquirir, preservar, analizar y presentar evidencia digital de forma admisible. El estudiante será capaz de documentar un incidente, mantener la integridad de las pruebas mediante hashes y elaborar un informe forense básico alineado con estándares de la industria."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "El forense digital es la disciplina que aplica técnicas científicas para identificar, preservar, analizar y presentar evidencia digital con validez legal o corporativa. Su principio rector es el intercambio de Locard : \"todo contacto deja un rastro\". En un sistema comprometido, ese rastro incluye artefactos volátiles (RAM, conexiones de red, procesos) y no volátiles (disco, logs, registro de Windows, journal de ext4)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "El marco de referencia principal es el NIST SP 800-86 \"Guide to Integrating Forensic Techniques into Incident Response\" , que define cuatro fases: recolección, examen, análisis y reporte . Complementariamente, la norma ISO/IEC 27037:2012 establece directrices para el manejo de evidencia digital, y ISO/IEC 27042 cubre el análisis e interpretación. En el ámbito legal, la RFC 3227 ofrece directrices para la recolección y archivado de evidencia, y el SWGDE (Scientific Working Group on Digital Evidence) publica mejores prácticas específicas."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "La cadena de custodia es el registro cronológico e ininterrumpido de quién tuvo la evidencia, cuándo, dónde y para qué. Cualquier ruptura la invalida. Cada pieza debe documentarse con: identificador único, descripción, origen (hostname, IP, MAC, número de serie), hash criptográfico (SHA-256 preferido sobre MD5 por colisiones conocidas), fecha/hora UTC, custodio y propósito. La orden de volatilidad (RFC 3227) dicta qué capturar primero: registros y caché de CPU → RAM → archivos temporales → disco → logs remotos → medios de respaldo → topología de red."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "El modelo de capas forenses incluye: adquisición (imagen bit a bit con dd , dc3dd , FTK Imager , Guymager , LiME para memoria), verificación (hashes), análisis ( Autopsy , Sleuth Kit , Volatility , Eric Zimmerman tools , Velociraptor ) y presentación. En Windows destacan artefactos como $MFT , $UsnJrnl , Prefetch , Amcache , ShimCache , SRUM , Event Logs (EVTX) y Registry hives . En Linux/Unix: auth.log , syslog , bash history , wtmp/btmp , journald . En macOS: Unified Logs , FSEvents , QuarantineEvents ."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "El análisis debe mapearse contra MITRE ATT&CK para vincular artefactos con TTPs (p. ej. T1059 Command and Scripting Interpreter, T1070 Indicator Removal, T1078 Valid Accounts). Los CIS Controls v8 (Control 8: Audit Log Management, Control 13: Network Monitoring and Defense, Control 17: Incident Response Management) y ISO/IEC 27001:2022 Anexo A 5.24-5.28 (gestión de incidentes y recolección de evidencia) refuerzan la necesidad de procesos forenses documentados. El OWASP aporta en forense de aplicaciones web (logs de servidor, access.log , errores de aplicación, WAF logs) y en el análisis post-mortem de brechas."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Un concepto clave es el anti-forense : técnicas para destruir o alterar evidencia (timestomping, wiping, cifrado, rootkits). Detectarlas es parte del análisis. Finalmente, el informe forense debe ser claro, reproducible, con hallazgos, limitaciones, metodología, herramientas y versiones, y anexos con hashes y logs."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Objetivo: Realizar una adquisición forense completa de una imagen de disco y memoria, verificar integridad y extraer artefactos clave."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Escenario: Se te entrega una VM comprometida (puedes usar Metasploitable2 , Windows 10 eval VM o una imagen pública como dfir-samples )."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "1. Preparación del entorno forense: - Trabaja sobre una máquina limpia (SIFT Workstation o REMnux). - Crea carpeta ~/case-2024-001/ con subcarpetas evidence/ , analysis/ , reports/ . - Documenta en chain of custody.txt : analista, fecha UTC, caso, descripción del sistema origen."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "2. Adquisición de memoria (si es VM en ejecución): - En Linux: sudo apt install lime-forensics-dkms y captura con LiME : - En Windows: usa winpmem o DumpIt ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "4. Verificación de integridad: - sha256sum /evidence/disk.dd /evidence/disk.dd.sha256 - Compara con el hash generado durante la adquisición. Documenta en la cadena de custodia."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "5. Análisis con Autopsy/Sleuth Kit: - Crea un caso nuevo, añade la imagen, ejecuta ingest modules (hash lookup, keyword search, web artifacts, EXIF). - Extrae: procesos ejecutados, archivos recientemente modificados, conexiones de red, cuentas de usuario."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "8. Informe: genera report.md con: resumen ejecutivo, metodología, hallazgos, IOCs, hashes, limitaciones y recomendaciones."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Una entidad financiera detectó transferencias no autorizadas por USD 2.3 millones. El equipo SOC identificó que un analista de tesorería abrió un documento malicioso (macro VBA) enviado por spear-phishing. El atacante desplegó un backdoor (similar a Cobalt Strike ) y movió lateralmente usando Pass-the-Hash (T1550.002) hacia un servidor de aplicaciones."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Acciones forenses aplicadas: - Se aisló la red del segmento afectado y se preservó RAM de dos servidores antes de apagarlos. - Se adquirieron imágenes forenses con FTK Imager y se documentó cadena de custodia en formulario firmado por dos testigos. - El análisis de Windows Event Logs (Security ID 4624, 4672, 4688) reveló logons tipo 3 y 10 desde IPs internas anómalas. - Volatility identificó un proceso rundll32.exe con conexión a IP de C2 en el extranjero. - Autopsy recuperó archivos .lnk en la carpeta Recent que probaron la ejecución del documento malicioso. - Se mapearon TTPs a MITRE ATT&CK: T1566.001 (Spearphishing Attachment), T1204.002 (Malicious File), T1055 (Process Injection), T1071.001 (Web Protocols)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "Lecciones aprendidas: - La cadena de custodia permitió que el informe fuera aceptado por auditoría externa y por la aseguradora. - La falta de logs en un servidor Linux (rsyslog sin rotación) limitó el alcance del análisis, evidenciando la necesidad de alinear con CIS Control 8 . - El tiempo de respuesta (MTTR) fue de 72 horas; el objetivo es reducirlo a 24 mediante playbooks automatizados con Velociraptor y TheHive ."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-12.md",
+  "text": "- NIST SP 800-86 – Guide to Integrating Forensic Techniques into Incident Response: https://csrc.nist.gov/pubs/sp/800/86/final - ISO/IEC 27037:2012 – Guidelines for identification, collection, acquisition and preservation of digital evidence: https://www.iso.org/standard/44381.html - RFC 3227 – Guidelines for Evidence Collection and Archiving: https://datatracker.ietf.org/doc/html/rfc3227 - Volatility Foundation (herramienta de análisis de memoria): https://github.com/volatilityfoundation/volatility3 - Autopsy / Sleuth Kit (suite forense open source): https://www.sleuthkit.org/autopsy/ - MITRE ATT&CK – Tácticas y técnicas: https://attack.mitre.org/ - SIFT Workstation (entorno forense de SANS): https://www.sans.org/tools/sift-workstation/ - DFIR Training / AboutDFIR (recursos y muestras): https://aboutdfir.com/"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "Comprender el ciclo de vida completo de la gestión de vulnerabilidades, desde el descubrimiento y priorización hasta la remediación y verificación, aplicando marcos reconocidos como NIST SP 800-40, CVSS, EPSS, CISA KEV y CIS Controls. El estudiante aprenderá a integrar procesos de escaneo, threat intelligence y respuesta coordinada dentro de un SOC moderno, alineando la gestión de vulnerabilidades con MITRE ATT&CK e ISO/IEC 27001."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "La gestión del ciclo de vida de vulnerabilidades (Vulnerability Management Lifecycle, VML) es un proceso continuo e iterativo que permite a las organizaciones identificar, clasificar, priorizar, remediar y verificar debilidades en activos de TI, OT e IoT. A diferencia del simple escaneo periódico, el VML integra gobierno, riesgo, threat intelligence y respuesta a incidentes. El estándar NIST SP 800-40 Rev. 4 define las fases: descubrimiento, priorización, evaluación, remediación y verificación , e introduce el concepto de Enterprise Patch Management como parte del ciclo."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "El descubrimiento se apoya en escáneres como Tenable Nessus, Qualys VMDR, Rapid7 InsightVM, OpenVAS/Greenbone y agentes EDR. Los resultados se normalizan bajo estándares como CVE (Common Vulnerabilities and Exposures) , CWE (Common Weakness Enumeration) y CVSS v3.1/v4.0 . Sin embargo, el CVSS base por sí solo no refleja explotabilidad real: por ello se complementa con EPSS (Exploit Prediction Scoring System) de FIRST.org y con el catálogo CISA KEV (Known Exploited Vulnerabilities) , que lista vulnerabilidades con explotación activa confirmada. La priorización basada en riesgo combina estos indicadores con criticidad del activo (CIS Controls v8, Control 7: Continuous Vulnerability Management) y contexto de negocio."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "La remediación puede ser mediante parches, mitigaciones compensatorias, segmentación, virtual patching (WAF/IPS) o aislamiento. La verificación cierra el ciclo con re-escaneos, validación de configuraciones (CIS Benchmarks) y métricas como MTTP (Mean Time To Patch) y cobertura de remediación . ISO/IEC 27001:2022 en su Anexo A.8.8 exige la gestión técnica de vulnerabilidades, mientras que MITRE ATT&CK ayuda a mapear cómo un CVE explotado habilita tácticas como Initial Access (T1190 – Exploit Public-Facing Application) o Privilege Escalation . El SOC debe integrar el VML con SIEM/SOAR para convertir hallazgos en casos accionables, evitando la \"fatiga de parches\" y priorizando lo explotable, no solo lo crítico en CVSS."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "Objetivo: Construir un flujo de priorización de vulnerabilidades basado en riesgo usando datos reales de CVSS, EPSS y CISA KEV."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "Pasos: 1. Descarga el catálogo CISA KEV en formato JSON: https://www.cisa.gov/sites/default/files/feeds/known exploited vulnerabilities.json 2. Descarga la lista de EPSS scores desde FIRST: https://epss.cyentia.com/epss scores-current.csv.gz 3. Descarga un dataset de CVEs desde NVD : https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz 4. Con Python (pandas + requests), cruza los tres datasets por cveID y genera una tabla con columnas: CVE, CVSS base, EPSS score, ¿en KEV?, descripción. 5. Aplica una fórmula de priorización: - P1 (crítico): en KEV + EPSS 0.5 - P2 (alto): EPSS 0.1 o CVSS ≥ 9.0 - P3 (medio): CVSS 7.0–8.9 sin explotación conocida - P4 (bajo): resto 6. Exporta el resultado a priorizacion vulns.csv y visualiza con matplotlib un gráfico de barras por prioridad. 7."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md#1",
+  "text": "Redacta un breve informe (1 página) explicando por qué priorizar por EPSS+KEV reduce la ventana de exposición frente a priorizar solo por CVSS."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "Caso: WannaCry (2017) y la lección del ciclo de vida incompleto. En mayo de 2017, el ransomware WannaCry afectó a más de 200.000 sistemas en 150 países, incluyendo el NHS británico, Telefónica y FedEx. La vulnerabilidad explotada fue CVE-2017-0144 (MS17-010, EternalBlue) en SMBv1, cuya parche fue publicado por Microsoft dos meses antes (marzo de 2017). El fallo organizacional no fue la falta de parche disponible, sino la ausencia de un ciclo de vida de vulnerabilidades efectivo : no había inventario completo de activos, no se priorizó por exposición (SMB expuesto a Internet), no se aplicó segmentación y muchas organizaciones seguían ejecutando Windows XP/7 sin soporte."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "Desde la perspectiva del SOC, el caso ilustra varias fases del VML fallidas: - Descubrimiento: activos no inventariados (CIS Control 1 y 2). - Priorización: CVSS 9.8 ignorado por falta de contexto de explotabilidad. - Remediación: parches no aplicados en sistemas críticos. - Verificación: sin re-escaneo post-parche."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "Hoy, CVE-2017-0144 figura en CISA KEV , y su explotación mapea a MITRE ATT&CK T1210 (Exploitation of Remote Services) y T1486 (Data Encrypted for Impact) . El aprendizaje: el VML debe ser continuo, medible y alineado con threat intelligence en tiempo real; un parche disponible sin proceso es tan inútil como un antivirus desactualizado."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-13.md",
+  "text": "- https://www.cisa.gov/known-exploited-vulnerabilities-catalog - https://www.first.org/epss/ - https://csrc.nist.gov/pubs/sp/800/40/r4/final - https://attack.mitre.org/techniques/T1190/ - https://www.cisecurity.org/controls/v8"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "Comprender los fundamentos del hardening de sistemas y la definición de líneas base de configuración (baselines) como controles preventivos esenciales en un SOC. El estudiante aprenderá a aplicar estándares reconocidos (CIS Benchmarks, NIST SP 800-53, DISA STIG) para reducir la superficie de ataque, y a traducir esas configuraciones en reglas de detección y verificación continua dentro de un programa de gestión de cumplimiento técnico."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "El hardening es el proceso sistemático de reducir la superficie de ataque de un activo (servidor, endpoint, contenedor, dispositivo de red, servicio cloud) eliminando servicios innecesarios, cerrando puertos, aplicando permisos mínimos, deshabilitando protocolos legacy y forzando configuraciones seguras. Una línea base de configuración (configuration baseline) es el conjunto documentado y versionado de parámetros que representan el estado \"seguro conocido\" de un sistema, contra el cual se compara su estado real mediante herramientas de cumplimiento (SCAP, OpenSCAP, CIS-CAT, Chef InSpec, Ansible, Microsoft Security Compliance Toolkit). Sin baseline no hay hardening sostenible; sin verificación continua, el hardening se degrada en semanas por cambios operativos, parches y drift de configuración."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "- CIS Controls v8 (Center for Internet Security): el Control 4 \"Secure Configuration of Enterprise Assets and Software\" es el núcleo del hardening, con salvaguardas como 4.1 (establecer y mantener procesos de configuración segura), 4.2 (cambiar credenciales por defecto), 4.6 (configuraciones seguras para activos de usuario) y 4.7 (gestionar cuentas por defecto de aplicaciones). Los CIS Benchmarks ofrecen perfiles Level 1 (aplicables en cualquier entorno) y Level 2 (defensa en profundidad, más restrictivos). - NIST SP 800-53 Rev.5 : la familia CM (Configuration Management) cubre CM-2 (Baseline Configuration), CM-3 (Configuration Change Control), CM-6 (Configuration Settings), CM-7 (Least Functionality) y CM-8 (System Component Inventory). Complementa con NIST SP 800-123 (Guide to General Server Security) y NIST SP 800-70 Rev.4 (National Checklist Program)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md#1",
+  "text": "- ISO/IEC 27001:2022 Anexo A: controles 8.9 (Configuration Management), 8.8 (Management of Technical Vulnerabilities) y 5.23 (Cloud Services), exigiendo baselines documentadas y auditables. - MITRE ATT&CK : el hardening mitiga directamente tácticas como TA0001 Initial Access (T1190 Exploit Public-Facing Application, T1078 Valid Accounts con credenciales por defecto) y TA0004 Privilege Escalation (T1548 Abuse Elevation Control, T1068 Exploitation for Privilege Escalation). La técnica T1562 Impair Defenses y T1070 Indicator Removal se ven obstaculizadas por configuraciones inmutables y logging forzado. - OWASP : para aplicaciones web, el OWASP ASVS 4.0.3 (sección V14 Configuration) y la OWASP Secure Headers Project definen baselines HTTP (HSTS, CSP, X-Content-Type-Options, Referrer-Policy). DISA STIGs son baselines prescriptivas usadas en entornos gubernamentales y DoD."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "El ciclo operativo de hardening sigue típicamente: (1) inventario de activos y versiones; (2) selección de baseline (CIS L1/L2, STIG, vendor-hardened); (3) evaluación del estado actual con escaneo autenticado (Nessus, Qualys, OpenSCAP, Lynis); (4) remediación mediante IaC (Ansible, Puppet, DSC) o GPO; (5) verificación continua con agentes de compliance (Wazuh SCA, Chef InSpec, AWS Config, Azure Policy); (6) gestión de excepciones documentadas con riesgo aceptado. El drift de configuración es el enemigo silencioso: un administrador que abre un puerto para una prueba y lo olvida reintroduce vulnerabilidad. Por eso en un SOC moderno el hardening no es un proyecto puntual sino un control continuo monitoreado con alertas ante desviaciones. Las excepciones deben registrarse como riesgos formales (ISO 27005) y revisarse periódicamente."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "Finalmente, el hardening debe alinearse con Zero Trust (NIST SP 800-207): no confiar en la red, verificar explícitamente, asumir breach. Esto implica que incluso sistemas \"internos\" deben mantener baselines estrictas, autenticación fuerte y mínimo privilegio."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "Objetivo: Aplicar un CIS Benchmark a un servidor Linux Ubuntu 22.04 en laboratorio, generar una baseline con OpenSCAP y configurar verificación continua con Wazuh SCA."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "1. Inventario inicial. Ejecuta uname -a , lsb release -a , ss -tulnp y systemctl list-units --type=service --state=running . Documenta servicios activos y puertos en escucha en un archivo inventario.md ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "2. Descarga del CIS Benchmark. Obtén el PDF oficial de CIS Ubuntu Linux 22.04 LTS Benchmark v2.0.0 desde https://www.cisecurity.org/benchmark/ubuntu linux (requiere registro gratuito). Identifica 10 controles del perfil Level 1 de la sección 1 (Filesystem), 2 (Services) y 5 (Access Control)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "4. Escaneo con perfil CIS. Localiza el datastream: Abre el HTML y anota el porcentaje de cumplimiento inicial y las 5 reglas fallidas más críticas."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "5. Remediación manual de 3 hallazgos. Ejemplos típicos: - Deshabilitar cramfs y freevxfs en /etc/modprobe.d/ . - Configurar PermitRootLogin no en /etc/ssh/sshd config . - Establecer umask 027 en /etc/profile y /etc/bash.bashrc . Documenta cada cambio con comando, archivo modificado y justificación."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "6. Verificación con Wazuh SCA. Instala Wazuh Agent en la VM y conecta a un manager (o usa Docker con wazuh/wazuh-manager ). Habilita el módulo SCA en ossec.conf apuntando a una política basada en CIS: Accede al dashboard y revisa el score SCA por política."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "7. Re-escaneo y comparación. Vuelve a ejecutar OpenSCAP y compara el porcentaje. Genera un informe de 1 página con: estado inicial, cambios aplicados, estado final, excepciones justificadas."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "Entregable: Informe PDF/markdown con capturas del dashboard Wazuh SCA, salida de OpenSCAP antes/después y reflexión sobre qué controles son inviables en un entorno productivo y por qué."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "En julio de 2019, Capital One sufrió una brecha que expuso datos de aproximadamente 100 millones de clientes en EE.UU. y 6 millones en Canadá. La atacante, una ex-empleada de AWS, explotó una Server-Side Request Forgery (SSRF) en un WAF mal configurado (ModSecurity en un Application Load Balancer) para obtener credenciales temporales del rol IAM del EC2 metadata service ( http://169.254.169.254/ ). Con esas credenciales, enumeró buckets S3 y exfiltró información."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "- IMDSv1 habilitado : el Instance Metadata Service versión 1 no requería token, permitiendo SSRF. AWS ya recomendaba IMDSv2 (con sesión PUT obligatoria). Esto es un control de baseline de configuración cloud. - Rol IAM con permisos excesivos : violaba el principio de mínimo privilegio (CIS Controls 5 y 6; NIST AC-6). El rol permitía s3:ListBucket y s3:GetObject sobre demasiados recursos. - Falta de cifrado y monitoreo en S3 : los buckets no aplicaban políticas restrictivas ni alertas ante descargas masivas. - Configuración del WAF : reglas ModSecurity desactualizadas y sin bloqueo de SSRF saliente."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "Alineando con MITRE ATT&CK , la cadena fue: T1190 (Exploit Public-Facing Application) → T1552.005 (Unsecured Credentials: Cloud Instance Metadata API) → T1530 (Data from Cloud Storage) → T1567 (Exfiltration Over Web Service) ."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-14.md",
+  "text": "Lecciones de hardening y baseline: 1. Forzar IMDSv2 en todas las instancias EC2 (control CIS AWS Foundations Benchmark 1.x y AWS Config rule ec2-imdsv2-check ). 2. Aplicar SCPs (Service Control Policies) y roles IAM con least privilege, auditados con IAM Access Analyzer. 3. Habilitar AWS Config , GuardDuty , CloudTrail con integridad y alertas SIEM. 4. Definir baselines cloud con CIS AWS Foundations Benchmark v3.0 y verificar continuamente con herramientas como Prowler, ScoutSuite o Steampipe. 5. Implementar defense in depth : aunque el WAF falle, IMDSv2+IAM restringido+monitoreo"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Comprender los fundamentos de la Gestión de Identidades y Accesos (IAM), su rol crítico como control preventivo y detective en un SOC moderno, y cómo los atacantes abusan de identidades comprometidas para moverse lateralmente y persistir. El estudiante aprenderá a diseñar, auditar y monitorear controles IAM alineados con marcos como NIST SP 800-207 (Zero Trust), CIS Controls v8 y MITRE ATT&CK, aplicándolos a la detección de técnicas como T1078 (Valid Accounts) y T1110 (Brute Force)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "La Gestión de Identidades y Accesos (IAM, Identity and Access Management) es el conjunto de políticas, procesos y tecnologías que garantizan que las personas y sistemas adecuados accedan a los recursos correctos, en el momento y contexto apropiados. En ciberseguridad defensiva, IAM deja de ser solo un área de TI administrativa y se convierte en la primera línea de defensa del SOC, ya que la mayoría de las brechas modernas (según Verizon DBIR, más del 80%) involucran credenciales comprometidas, abuso de cuentas privilegiadas o identidades mal gestionadas."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Los cuatro pilares clásicos de IAM son: Identificación (asignar una identidad única a cada sujeto), Autenticación (verificar que esa identidad es quien dice ser), Autorización (definir qué puede hacer) y Auditoría/Accountability (registrar y revisar lo que hizo). A estos se suma hoy la Federación (SAML, OAuth 2.0, OIDC) y la gestión del ciclo de vida (joiner-mover-leaver), que en entornos cloud híbridos es crítica."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "El estándar NIST SP 800-63B define niveles de garantía de autenticación (AAL1–AAL3) y desaconseja el cambio periódico obligatorio de contraseñas, priorizando longitud, verificación contra listas de contraseñas filtradas (HIBP) y autenticación multifactor resistente al phishing (FIDO2/WebAuthn). El NIST SP 800-207 (Zero Trust Architecture) establece que ninguna identidad debe ser confiada por defecto, ni siquiera dentro de la red: cada acceso se evalúa con PDP/PEP (Policy Decision/Enforcement Point) según identidad, dispositivo, contexto y postura."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "El CIS Controls v8 dedica los controles 5 (Account Management) y 6 (Access Control Management) a IAM: inventario de cuentas, desactivación de cuentas huérfanas, principio de mínimo privilegio, separación de funciones administrativas y uso de MFA en todos los accesos administrativos. ISO/IEC 27001:2022 cubre IAM en los controles A.5.15–A.5.18 (control de acceso, gestión de identidades, derechos de acceso privilegiado, autenticación) y A.8.2–A.8.5 (gestión de privilegios, autenticación, MFA)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Desde la óptica del atacante, MITRE ATT&CK modela el abuso de identidades en la táctica Credential Access (TA0006) y Privilege Escalation (TA0004): T1078 (Valid Accounts) es una de las técnicas más usadas en intrusiones cloud, T1110 (Brute Force) incluye Password Spraying, y T1556 (Modify Authentication Process) ataca directamente a los proveedores de identidad. En entornos cloud, ATT&CK for Cloud añade técnicas como T1078.004 (Cloud Accounts) y T1526 (Cloud Service Discovery)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Un IAM defensivo en el SOC requiere: (1) inventario y clasificación de identidades humanas, máquinas y de servicio; (2) MFA phishing-resistant en todos los accesos privilegiados; (3) PAM (Privileged Access Management) con bóvedas de credenciales, sesiones grabadas y just-in-time access; (4) revisión periódica de accesos (access recertification); (5) monitoreo continuo de eventos de autenticación en SIEM (Event ID 4624/4625/4648 en Windows, CloudTrail/Entra ID sign-in logs en cloud) con detección de anomalías (impossible travel, MFA fatigue, token theft); (6) gestión de secretos para cuentas no humanas (HashiCorp Vault, AWS Secrets Manager). Sin IAM robusto, cualquier control perimetral es insuficiente."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Objetivo: Detectar y analizar abuso de identidades en un laboratorio Windows + Entra ID simulado, aplicando reglas Sigma y consultas KQL."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Herramientas: Windows Server con AD, una cuenta de prueba, Sysmon, Splunk Free o Microsoft Sentinel (trial), Atomic Red Team, y reglas Sigma del repositorio SigmaHQ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Pasos: 1. Despliega un dominio AD de laboratorio y habilita auditoría de autenticación ( auditpol /set /subcategory:\"Logon\" /success:enable /failure:enable ). Instala Sysmon con la config de SwiftOnSecurity. 2. Simula la técnica T1110.003 (Password Spraying) con Atomic Red Team: Invoke-AtomicTest T1110.003 . Captura los eventos 4625 en el DC. 3. Simula T1078 (Valid Accounts) autenticándote con una cuenta de servicio y ejecutando net group \"Domain Admins\" /domain para reconocimiento. Captura el 4624 tipo 3 y 10. 4. Ingesta los logs en tu SIEM y aplica la regla Sigma \"Multiple Failed Logons Followed by Success\" (convertida con sigma-cli a tu backend). 5. Escribe una consulta KQL/Splunk que detecte impossible travel : compara SigninLogs de Entra ID (o 4624 con IP) buscando dos inicios de sesión exitosos de la misma cuenta desde geolocalizaciones distintas en <30 minutos. 6."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md#1",
+  "text": "Documenta en una tabla: técnica ATT&CK, evento fuente, campo clave, umbral de detección, y falso positivo esperado. 7. Propón dos controles CIS v8 (5.x y 6.x) que habrían mitigado cada técnica."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "En septiembre de 2023, el grupo Scattered Spider (también tracked como UNC3944, vinculado a ALPHV/BlackCat) comprometió MGM Resorts, Caesars y otros casinos mediante un ataque centrado en identidades, no en exploits. La cadena fue:"
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "1. Reconocimiento en LinkedIn para identificar empleados del help desk de TI. 2. Vishing (voice phishing) suplantando a un empleado, para obtener restablecimiento de MFA (técnica T1621 – Multi-Factor Authentication Request Generation , y T1566.004 – Spearphishing Voice ). 3. Acceso con credenciales válidas (T1078) al proveedor de identidad Okta, obteniendo tokens y accediendo a sistemas internos. 4. Movimiento lateral hacia la infraestructura de virtualización (VMware vCenter/ESXi) y despliegue de ransomware ALPHV."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "El fallo clave fue de IAM: MFA basado en SMS/push vulnerable a MFA fatigue , procesos de help desk sin verificación robusta de identidad, y ausencia de phishing-resistant MFA (FIDO2). Okta publicó posteriormente un informe reconociendo el vector de soporte. MGM sufrió pérdidas estimadas en ~100 M$ y días de interrupción operativa."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "Lecciones defensivas alineadas con marcos: - NIST SP 800-63B AAL3 : MFA resistente a phishing obligatorio para accesos privilegiados. - CIS Control 6.5 : exigir MFA para todas las cuentas administrativas. - MITRE ATT&CK mitigations M1032 (MFA) y M1017 (User Training) . - ISO 27001 A.5.17 : gestión de credenciales de autenticación y verificación de identidad en restablecimientos. - Detección SOC: alertas sobre cambios de método MFA, enrollamientos de dispositivos nuevos, y impossible travel en sign-in logs de Okta/Entra ID."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "El caso demuestra que IAM ya no es un control perimetral, sino el nuevo perímetro mismo: si el atacante se convierte en un usuario legítimo, las herramientas tradicionales fallan y solo el monitoreo de identidad (ITDR, Identity Threat Detection and Response ) permite detectarlo."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-15.md",
+  "text": "- NIST SP 800-63B – Digital Identity Guidelines: https://pages.nist.gov/800-63-3/sp800-63b.html - NIST SP 800-207 – Zero Trust Architecture: https://csrc.nist.gov/publications/detail/sp/800-207/final - MITRE ATT&CK – Credential Access (TA0006): https://attack.mitre.org/tactics/TA0006/ - CIS Controls v8 – Control 5 y 6: https://www.cisecurity.org/controls/cis-controls-list - SigmaHQ – Reglas de detección abiertas: https://github.com/SigmaHQ/sigma - Atomic Red Team – Simulación T1078/T1110: https://github.com/redcanaryco/atomic-red-team"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "Comprender los pilares de la postura de seguridad en entornos cloud mediante las disciplinas CSPM (Cloud Security Posture Management) y CWPP (Cloud Workload Protection Platform). El estudiante aprenderá a identificar malas configuraciones, evaluar riesgos en workloads y aplicar marcos como CIS Benchmarks, NIST CSF y MITRE ATT&CK for Cloud para detectar y remediar exposiciones reales."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "La adopción de infraestructura cloud ha transformado el modelo de responsabilidad compartida: el proveedor (AWS, Azure, GCP) asegura \"la seguridad de la nube\", mientras el cliente asegura \"la seguridad en la nube\". Este último ámbito es donde operan CSPM y CWPP, dos categorías complementarias definidas originalmente por Gartner."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "CSPM (Cloud Security Posture Management) se enfoca en la configuración y cumplimiento continuo de los recursos cloud: buckets S3 públicos, security groups con 0.0.0.0/0, IAM con privilegios excesivos, logging deshabilitado, cifrado ausente. Evalúa el estado del entorno contra baselines como CIS Benchmarks (CIS AWS Foundations, CIS Azure Foundations), NIST SP 800-53 , ISO/IEC 27017 (controles de seguridad cloud) e ISO/IEC 27018 (protección de PII en cloud). Herramientas representativas: AWS Security Hub, Microsoft Defender for Cloud, Prisma Cloud, Wiz, Prowler, ScoutSuite."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "CWPP (Cloud Workload Protection Platform) protege las cargas de trabajo en ejecución: contenedores, VMs, funciones serverless y Kubernetes. Cubre runtime, vulnerabilidades de imágenes, integridad de archivos, segmentación y detección de comportamiento anómalo. Se alinea con MITRE ATT&CK for Containers y MITRE ATT&CK for Cloud , donde destacan tácticas como Initial Access (T1078 Valid Accounts, T1190 Exploit Public-Facing Application), Privilege Escalation (T1548 Abuse Elevation Control), Credential Access (T1552 Unsecured Credentials) y Impact (T1485 Data Destruction, T1486 Data Encrypted for Impact)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "El NIST Cybersecurity Framework (Identify-Protect-Detect-Respond-Recover) y el NIST SP 800-190 (Application Container Security Guide) estructuran la implementación. El OWASP Cloud-Native Application Security Top 10 y el OWASP Kubernetes Top 10 cubren riesgos como misconfiguraciones, secretos expuestos, RBAC débil y supply chain. Los CIS Controls v8 (especialmente Control 3 - Data Protection, Control 4 - Secure Configuration, Control 12 - Network Infrastructure Management) son la base operativa."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "La convergencia actual se denomina CNAPP (Cloud-Native Application Protection Platform) , que unifica CSPM, CWPP, CIEM (Cloud Infrastructure Entitlement Management) y protección de la cadena de suministro en un solo plano. El SOC moderno integra estos hallazgos en SIEM/SOAR: los eventos de CSPM alimentan casos de cumplimiento, mientras CWPP genera telemetría runtime (Falco, Sysdig, eBPF) para detección de amenazas. La clave operativa es el shift-left : integrar escaneo IaC (Terraform, CloudFormation) en CI/CD con herramientas como Checkov, tfsec o KICS, antes del despliegue. Sin esta disciplina, los equipos de seguridad se convierten en cuellos de botella reactivos en lugar de habilitadores proactivos."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "Objetivo: Detectar y remediar malas configuraciones en un entorno AWS de laboratorio usando CSPM open source y validar protección de workload con CWPP."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "1. Despliegue del entorno vulnerable: Crea un bucket S3 sin cifrado ni block public access, un security group con SSH abierto a 0.0.0.0/0 y un usuario IAM con AdministratorAccess . Documenta cada recurso con aws s3api get-bucket-acl , aws ec2 describe-security-groups y aws iam list-attached-user-policies ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "2. Ejecuta Prowler (CSPM): Instala con pip install prowler y ejecuta: Analiza hallazgos clasificados por severidad. Mapea cada FAIL a su control CIS AWS Foundations Benchmark correspondiente (ej: 2.1.4 S3 Block Public Access)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "3. Escaneo IaC shift-left: Crea un archivo main.tf con un security group abierto y ejecuta checkov -f main.tf . Corrige el código y vuelve a ejecutar hasta obtener PASS."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "4. Despliegue workload en Kubernetes: En minikube, aplica un pod con securityContext.privileged: true y un secret en variable de entorno. Instala Falco vía Helm: Ejecuta kubectl exec dentro del pod y observa las alertas runtime de Falco (reglas MITRE ATT&CK for Containers: T1611 Escape to Host, T1552 Unsecured Credentials)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "5. Remediación: Corrige los recursos cloud (habilita cifrado, restringe SG, aplica least privilege al usuario IAM). Re-ejecuta Prowler y verifica reducción de hallazgos críticos. Documenta el antes/después con capturas y el mapeo a NIST CSF (función Protect: PR.AC, PR.DS)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "En julio de 2019, Capital One sufrió una brecha que expuso datos de más de 100 millones de clientes (EE.UU. y Canadá). El vector fue una Server-Side Request Forgery (SSRF) contra un WAF mal configurado en una instancia EC2. El atacante (una ex-empleada de AWS) explotó la vulnerabilidad para consultar el metadata service ( 169.254.169.254 ) y obtener credenciales temporales del rol IAM asociado a la instancia."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "El rol tenía permisos excesivos: podía listar y leer buckets S3. Con esas credenciales, el atacante enumeró buckets, identificó uno con datos sensibles y exfiltró ~100 GB. Además, la organización no tenía cifrado ni monitoreo efectivo de accesos anómalos a S3."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "Mapeo MITRE ATT&CK for Cloud: - T1190 — Exploit Public-Facing Application (SSRF en WAF) - T1552.005 — Unsecured Credentials: Cloud Instance Metadata API - T1078.004 — Valid Accounts: Cloud Accounts - T1530 — Data from Cloud Storage"
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "Fallos de postura (CSPM): - IAM con privilegios excesivos (violación CIS AWS 1.x). - Ausencia de IMDSv2 obligatorio (mitigación clave contra SSRF). - Falta de cifrado y de logging granular en S3. - Sin alertas sobre accesos inusuales (CloudTrail + GuardDuty ausentes o mal afinados)."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "Lecciones CWPP/CSPM: La brecha ilustra por qué CSPM debe validar continuamente IAM, IMDS y cifrado; y por qué CWPP debe detectar comportamiento anómalo en workloads. Capital One fue multada con 80 M USD por el OCC y 190 M USD en acuerdo civil, convirtiéndose en caso de estudio obligatorio para cualquier programa cloud. La remediación moderna incluye: IMDSv2 forzado, permisos IAM con least privilege (validado con IAM Access Analyzer), S3 Block Public Access, cifrado KMS por defecto y detección con GuardDuty + Security Hub."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-16.md",
+  "text": "- https://github.com/prowler-cloud/prowler — Herramienta CSPM open source para AWS, Azure, GCP y Kubernetes. - https://attack.mitre.org/matrices/enterprise/cloud/ — Matriz MITRE ATT&CK for Cloud con tácticas y técnicas específicas. - https://www.cisecurity.org/benchmark/amazon web services — CIS Amazon Web Services Foundations Benchmark oficial. - https://kubernetes.io/docs/concepts/security/ — Guía oficial de seguridad de Kubernetes (base para CWPP). - https://csrc.nist.gov/pubs/sp/800/190/final — NIST SP 800-190, Application Container Security Guide."
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "Comprender los principios de la seguridad de aplicaciones modernas y la integración de prácticas de seguridad dentro del ciclo de vida de desarrollo de software (SDLC) mediante DevSecOps. El estudiante aprenderá a identificar vulnerabilidades comunes según OWASP Top 10 y CWE Top 25, aplicar controles de seguridad en pipelines CI/CD, y utilizar herramientas de análisis estático y dinámico para mitigar riesgos en aplicaciones en producción."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "La seguridad de aplicaciones ha evolucionado desde un enfoque reactivo (parchear después del incidente) hacia un modelo proactivo conocido como DevSecOps, donde la seguridad se integra desde las fases de diseño hasta el despliegue y operación. El estándar de facto para clasificar riesgos en aplicaciones web es el OWASP Top 10 , cuya edición 2021 incluye categorías como A01:2021 – Broken Access Control, A03:2021 – Injection y A06:2021 – Vulnerable and Outdated Components. Complementariamente, el CWE Top 25 de MITRE identifica debilidades de software más peligrosas, como CWE-79 (Cross-site Scripting) y CWE-89 (SQL Injection)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "DevSecOps se apoya en marcos como NIST SP 800-218 (Secure Software Development Framework, SSDF) que define prácticas para productores de software (PO.1 a PO.5, PS.1 a PS.3, PW.1 a PW.9, RV.1 a RV.3). Asimismo, el NIST SP 800-115 guía pruebas de seguridad técnica, y ISO/IEC 27001:2022 en su Anexo A control 8.25-8.31 aborda seguridad en desarrollo y pruebas. Los CIS Controls v8 incluyen el Control 16 (Application Software Security) con salvaguardas como 16.1 (proceso de desarrollo seguro), 16.11 (uso de análisis dinámico) y 16.12 (análisis estático)."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "Un pipeline DevSecOps típico incorpora: SAST (Static Application Security Testing) con herramientas como Semgrep o SonarQube; DAST (Dynamic Application Security Testing) con OWASP ZAP; SCA (Software Composition Analysis) con OWASP Dependency-Check o Trivy; y gestión de secretos con HashiCorp Vault o GitLeaks. La seguridad en la cadena de suministro se rige por SLSA (Supply-chain Levels for Software Artifacts) y el NIST SP 800-204D . El modelado de amenazas (STRIDE, PASTA) y el mapeo a MITRE ATT&CK para tácticas de explotación web (T1190 – Exploit Public-Facing Application) permiten priorizar defensas. La cultura \"shift-left\" implica que los desarrolladores ejecuten pruebas de seguridad en pre-commit hooks y pull requests, reduciendo el costo de remediación."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md#1",
+  "text": "Finalmente, el monitoreo en runtime con RASP (Runtime Application Self-Protection) y WAF (Web Application Firewall) complementa la defensa en profundidad, alineándose con el marco MITRE D3FEND para contramedidas como D3-IA (Input Analysis) y D3-EFA (Executable File Analysis)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "Pasos: 1. Clona un repositorio vulnerable de ejemplo: git clone https://github.com/OWASP/NodeGoat.git (aplicación Node.js con vulnerabilidades intencionales). 2. Crea un archivo .github/workflows/devsecops.yml en la raíz del repositorio con los siguientes jobs: - SAST: Ejecuta semgrep ci --config=auto usando la acción returntocorp/semgrep-action@v1 . - SCA: Ejecuta owasp/dependency-check-action@main con --format SARIF y sube resultados a GitHub Security tab. - Secret Scanning: Usa gitleaks/gitleaks-action@v2 para detectar credenciales hardcodeadas. - DAST (opcional): Levanta la app con docker-compose up -d y ejecuta zaproxy/action-baseline@v0.10.0 apuntando a http://localhost:4000 . 3. Configura el workflow para que se dispare en push a main y en pull request . 4."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md#1",
+  "text": "Ejecuta el pipeline manualmente desde la pestaña Actions y documenta: - Número de hallazgos por severidad (Critical, High, Medium, Low). - Al menos 3 vulnerabilidades específicas con su CWE asociado (ej: CWE-89, CWE-79). - Mapea cada hallazgo a una táctica de MITRE ATT&CK (ej: T1190). 5. Corrige una vulnerabilidad crítica (por ejemplo, inyección NoSQL en app/data/user-dao.js ) y vuelve a ejecutar el pipeline para verificar la remediación. 6. Entrega un informe en Markdown con capturas de pantalla de los resultados antes y después, y una tabla que relacione hallazgo → CWE → control CIS v8 → mitigación."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "Objetivo: Demostrar que el estudiante puede automatizar controles de seguridad en un pipeline real y priorizar remediaciones basadas en estándares."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "En diciembre de 2020 se descubrió que actores APT29 (Cozy Bear, atribuido a Rusia) comprometieron la cadena de suministro de SolarWinds Orion, una plataforma de monitoreo usada por más de 18,000 clientes, incluyendo agencias del gobierno de EE.UU. como el Departamento de Tesoro y CISA. Los atacantes insertaron código malicioso (SUNBURST) en las actualizaciones legítimas del software, que se distribuían firmadas digitalmente. Esto permitió a los atacantes establecer persistencia y movimiento lateral en redes objetivo durante meses sin ser detectados."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "Análisis DevSecOps: - Fallo en SCA y verificación de integridad: Aunque SolarWinds firmaba sus binarios, no había verificación de procedencia (provenance) ni SLSA level 3+. Un pipeline DevSecOps maduro habría incluido atestaciones de build reproducibles y firmas con Sigstore/Cosign. - Ausencia de SAST/DAST en el build: El código malicioso se inyectó en la fase de compilación, evadiendo análisis estático tradicional. Se requería monitoreo de integridad del build server (CIS Control 16.9 – verificación de integridad de artefactos). - Mapeo MITRE ATT&CK: T1195.002 (Compromise Software Supply Chain), T1553.002 (Code Signing), T1071 (Application Layer Protocol) para C2."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md#1",
+  "text": "- Lecciones: Implementar SBOM (Software Bill of Materials) según NIST SP 800-218 RV.1, usar análisis de comportamiento en runtime (RASP) para detectar C2 inusual, y aplicar el principio de menor privilegio en cuentas de servicio. El caso impulsó la Orden Ejecutiva 14028 de EE.UU., que exige SBOM a proveedores federales."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-17.md",
+  "text": "- OWASP Top 10 – https://owasp.org/www-project-top-ten/ - NIST SP 800-218 Secure Software Development Framework – https://csrc.nist.gov/publications/detail/sp/800-218/final - MITRE CWE Top 25 – https://cwe.mitre.org/top25/archive/2023/2023 top25 list.html"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Comprender los principios de clasificación, protección y prevención de fuga de datos (DLP) en entornos empresariales, aplicando marcos como NIST CSF, ISO/IEC 27001:2022, CIS Controls v8 y MITRE ATT&CK (táctica TA0010 Exfiltration). El estudiante aprenderá a diseñar políticas DLP, identificar canales de exfiltración y desplegar controles técnicos con herramientas open source."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "La Protección de Datos y la Prevención de Pérdida de Datos (DLP) constituyen la capa final de defensa frente a la exfiltración de información sensible. Mientras que controles como EDR, firewall o IAM buscan impedir el acceso, DLP asume que un atacante o insider malicioso ya posee el dato y busca sacarlo del perímetro. Según el MITRE ATT&CK , la táctica TA0010 (Exfiltration) agrupa técnicas como T1041 (Exfiltration Over C2 Channel), T1048 (Exfiltration Over Alternative Protocol), T1052 (Exfiltration Over Physical Medium) y T1567 (Exfiltration Over Web Service). Un programa DLP maduro debe mapear detecciones contra estas técnicas."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "El estándar ISO/IEC 27001:2022 incorpora controles específicos en el Anexo A: 5.12 (Clasificación de la información), 5.13 (Etiquetado), 5.14 (Transferencia), 8.12 (DLP) y 8.24 (Uso de criptografía). Por su parte, el NIST SP 800-53 Rev.5 define la familia MP (Media Protection) y SC (System and Communications Protection) , mientras que el NIST Cybersecurity Framework 2.0 ubica DLP dentro de las funciones Protect (PR.DS) y Detect (DE.CM) . Los CIS Controls v8 dedican el Control 3 (Data Protection) con subcontroles 3.1 a 3.13, incluyendo inventario de datos, cifrado en tránsito/reposo, y bloqueo de dispositivos extraíbles."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Arquitectónicamente, DLP se despliega en tres puntos: endpoint (eDLP) , red (nDLP) y cloud (CASB/DLP) . Los motores de inspección usan tres métodos: regex/patrones (tarjetas, IBAN, DNI), fingerprinting (hash de documentos confidenciales) y Machine Learning/clasificación contextual . Las fases operativas son: descubrimiento (data discovery), clasificación (público, interno, confidencial, restringido), monitorización , protección (bloqueo, cifrado, watermarking) y respuesta . El OWASP Top 10 2021 se relaciona vía A01 (Broken Access Control) y A02 (Cryptographic Failures), mientras que OWASP DLP Cheat Sheet y OWASP MASVS guían implementaciones."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Un error común es desplegar DLP en modo bloqueo sin fase de tuning: genera falsos positivos masivos (ej. números de tarjetas en PDFs legítimos) y rechazo del negocio. La metodología recomendada es crawl-walk-run : 30 días en modo monitor, análisis de incidentes, ajuste de reglas, y solo entonces bloqueo progresivo. Las métricas clave son: tasa de falsos positivos (<5%), tiempo medio de detección (MTTD), tiempo medio de respuesta (MTTR) y cobertura de canales monitorizados."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Objetivo: Desplegar un laboratorio DLP funcional capaz de detectar exfiltración de datos sensibles por canales HTTP/S, USB y correo, y mapear las alertas a MITRE ATT&CK."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Herramientas: Ubuntu Server 22.04, Windows 10 (VM), OpenDLP o MyDLP Community , Wazuh 4.x con módulo FIM, Suricata 7 con reglas ET Open, Sysmon en Windows, Zeek ."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Simulación de exfiltración: Ejecuta tres pruebas: (a) curl -X POST -d @tarjetas.txt https://transfer.sh/ , (b) copia de archivo confidencial a USB, (c) envío por SMTP con swaks . Documenta qué alertas se generan. 6. Mapeo ATT&CK: Crea una tabla CSV con columnas: Timestamp, Canal, Técnica ATT&CK, Severidad, Acción . Ejemplo: 2024-XX-XX, HTTP POST, T1567.002, Alta, Bloqueado . 7. Informe: Entrega un PDF de 3-5 páginas con: arquitectura del lab, capturas de las alertas en Wazuh Dashboard, tabla de mapeo ATT&CK, y 5 recomendaciones de mejora (tuning de reglas, cifrado, MFA en cloud, DLP en endpoint, formación)."
+ },
+ {
+  "title": "EJERCICIO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Criterios de éxito: Al menos 3 de 3 pruebas generan alerta con técnica ATT&CK correctamente asignada; el informe incluye referencias a CIS Control 3 y NIST SP 800-53 MP-7."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Caso real: fuga de datos en Tesla (2023). En mayo de 2023, el medio Handelsblatt reveló que un exempleado de Tesla filtró más de 100 GB de datos confidenciales —incluyendo 23.000 archivos internos con información de empleados (nombres, direcciones, salarios, números de Seguridad Social), datos de clientes y secretos de producción del Autopilot—. El insider utilizó credenciales legítimas para exportar los datos a un almacenamiento externo, probablemente mediante servicios cloud y dispositivos USB."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Análisis técnico con marcos: - MITRE ATT&CK: T1078 (Valid Accounts) → T1567.002 (Exfiltration to Cloud Storage) → T1567.001 (Exfiltration to Code Repository). No hubo explotación de vulnerabilidad; el vector fue un insider con accesos legítimos. - Fallo DLP: Tesla carecía de controles eDLP efectivos sobre endpoints con privilegios elevados, no aplicaba least privilege (CIS Control 6.8), y no tenía fingerprinting de documentos internos ni bloqueo de USB para perfiles sensibles. - ISO 27001: Violación de A.5.12 (clasificación), A.8.12 (DLP), A.6.4 (proceso disciplinario) y A.5.15 (control de acceso). - Impacto: Multas potenciales bajo GDPR (datos de empleados europeos), daño reputacional, exposición de IP estratégica (Autopilot) y litigios colectivos."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "Lecciones defensivas: 1. Implementar DLP con fingerprinting sobre repositorios de RRHH e I+D. 2. Aplicar UEBA (User and Entity Behavior Analytics) para detectar descargas anómalas (volumen X GB en horario no laboral). 3. Just-in-time access y revocación automática de privilegios al terminar proyectos. 4. Watermarking dinámico en documentos para trazabilidad forense. 5. Exit interviews con auditoría de accesos y borrado seguro de dispositivos. 6. Correlación SIEM: alerta cuando un usuario accede a 500 archivos en <10 min (regla Sigma proc access win susp file access )."
+ },
+ {
+  "title": "CASO",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "El caso demuestra que DLP sin clasificación previa de datos y sin cultura de seguridad es teatro: el 60% de las fugas según Verizon DBIR 2024 involucran insiders, y el 74% de ellas son accidentales o por negligencia, no malicia."
+ },
+ {
+  "title": "Recursos abiertos",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-18.md",
+  "text": "- NIST SP 800-53 Rev.5 – Familia MP (Media Protection): https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final - CIS Controls v8 – Control 3 Data Protection: https://www.cisecurity.org/controls/data-protection - MITRE ATT&CK – Tactic TA0010 Exfiltration: https://attack.mitre.org/tactics/TA0010/ - OWASP Cheat Sheet Series – Input Validation & Data Protection: https://cheatsheetseries.owasp.org/ - Wazuh Documentation (FIM y reglas DLP): https://documentation.wazuh.com/current/index.html"
+ },
+ {
+  "title": "Objetivo de la semana",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-19.md",
+  "text": "Comprender los principios de resiliencia operativa y recuperación ante desastres dentro de un SOC moderno, diferenciando entre backup, alta disponibilidad, continuidad de negocio (BCP) y recuperación ante desastres (DRP). El estudiante aprenderá a diseñar estrategias de respaldo alineadas a estándares como NIST SP 800-34, ISO 22301 e ISO 27001, aplicando métricas RTO/RPO y validando su efectividad frente a ataques reales como ransomware."
+ },
+ {
+  "title": "LECTURA",
+  "source": "_deploy/public/campus/full/cursos/ciber-defensiva/semana-19.md",
+  "text": "La resiliencia en ciberseguridad no consiste únicamente en prevenir intrusiones, sino en garantizar que la organización pueda resistir, absorber y recuperarse de un incidente con impacto operativo. El estándar NIST SP 800-34 Rev. 1 (\"Contingency Planning Guide for Federal Information Systems\") define cuatro componentes esenciales: Plan de Continuidad de Operaciones (COOP), Plan de Recuperación ante Desastres (DRP), Plan de Respuesta a Incidentes (IRP) y Plan de Contingencia de Sistemas de Información. En paralelo, ISO 22301 establece los requisitos para un Sistema de Gestión de Continuidad de Negocio (BCMS), mientras que ISO/IEC 27001:2022 incluye controles específicos en el Anexo A (5.29, 5.30, 8.13, 8.14) sobre continuidad TIC y redundancia de información."
+ }
+]

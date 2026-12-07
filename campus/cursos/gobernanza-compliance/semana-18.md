@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-18
+titulo: Gestion de crisis y wargaming
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 18: Gestion de crisis y wargaming
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 18 de 20

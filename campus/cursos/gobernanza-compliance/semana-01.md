@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-01
+titulo: Marcos: ISO 27001, NIST CSF, ENS
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Situar ISO 27001, NIST CSF y ENS en su papel real (lenguaje común, no checklist)","Mapear un mismo control en los tres marcos simultáneamente","Distinguir certificación de cumplimiento de implementación real","Explicar las 5 funciones del NIST CSF 2.0 con ejemplos"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 1: Marcos: ISO 27001, NIST CSF, ENS
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 1 de 20

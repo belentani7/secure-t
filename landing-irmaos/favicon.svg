@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Secure-T Irmandade">
+  <rect width="120" height="120" rx="26" fill="#f7f1e6"/>
+  <circle cx="86" cy="34" r="13" fill="#d9624a"/>
+  <path d="M0 96 L34 66 L56 88 L78 52 L104 92 L120 84 L120 120 L0 120 Z" fill="#0e6e5a"/>
+  <text x="60" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#14231f">ST</text>
+</svg>

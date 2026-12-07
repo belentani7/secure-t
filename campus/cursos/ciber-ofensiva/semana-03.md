@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-03
+titulo: Los 10 riesgos web (OWASP Top 10)
+year: 3
+semester: 5
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Explicar los 10 riesgos web OWASP Top 10 (2021) con ejemplos reales","Reproducir una inyección SQL y un XSS en entorno de laboratorio legal","Mapear vulnerabilidades web a CWE y técnicas ATT&CK","Proponer remediaciones concretas para cada riesgo demostrado"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 3: Los 10 riesgos web (OWASP Top 10)
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 3 de 20

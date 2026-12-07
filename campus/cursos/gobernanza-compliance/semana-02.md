@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-02
+titulo: Datos personales y minimización extrema
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Aplicar los principios del RGPD: base legal, finalidad, minimización","Diseñar un sistema sin PII (usuario como token anónimo)","Evaluar cuándo es necesaria una DPIA (evaluación de impacto)","Conocer derechos ARCO-POL y el rol del DPO"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 2: Datos personales y minimización extrema
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 2 de 20

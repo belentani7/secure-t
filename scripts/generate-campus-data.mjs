@@ -53,6 +53,56 @@ function markdownLinks(text) {
   return links;
 }
 
+function parseFrontMatter(text) {
+  const errors = [];
+  let body = text;
+  const front = {};
+  const fmMatch = text.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n/);
+  if (fmMatch) {
+    body = text.slice(fmMatch[0].length);
+    const block = fmMatch[1];
+    for (const line of block.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+      const sep = trimmed.indexOf(":");
+      if (sep === -1) continue;
+      const key = trimmed.slice(0, sep).trim();
+      let value = trimmed.slice(sep + 1).trim();
+      if (value.startsWith("[") && value.endsWith("]")) {
+        try {
+          value = JSON.parse(value);
+          if (!Array.isArray(value)) value = [value];
+        } catch {
+          const inner = value.slice(1, -1).trim();
+          value = inner
+            ? inner.split(",").map((v) => v.trim().replace(/^"|"$/, "")).filter(Boolean)
+            : [];
+        }
+      } else if (value === "true" || value === "false") {
+        value = value === "true";
+      } else if (!isNaN(Number(value)) && value !== "") {
+        value = Number(value);
+      } else if (
+        (value.startsWith('"') && value.endsWith('"')) ||
+        (value.startsWith("'") && value.endsWith("'"))
+      ) {
+        value = value.slice(1, -1);
+      }
+      front[key] = value;
+    }
+  }
+  if (!front.id) errors.push("id es obligatorio");
+  if (!front.titulo) errors.push("titulo es obligatorio");
+  if (front.year == null || front.year < 1 || front.year > 5)
+    errors.push("year fuera de rango (1-5)");
+  if (front.semester == null || front.semester < 1 || front.semester > 10)
+    errors.push("semester fuera de rango (1-10)");
+  if (!front.module) errors.push("module es obligatorio");
+  if (!Array.isArray(front.objectives) || front.objectives.length === 0)
+    errors.push("objectives vacío");
+  return { front, body, errors };
+}
+
 function readCourse(slug) {
   const dir = path.join(coursesRoot, slug);
   const syllabus = readFileSync(path.join(dir, "syllabus.md"), "utf8");
@@ -70,6 +120,7 @@ function readCourse(slug) {
   const weeks = weekFiles.map(file => {
     const number = Number(file.match(/semana-(\d+)/)?.[1] ?? 0);
     const text = readFileSync(path.join(dir, file), "utf8");
+    const fm = parseFrontMatter(text);
     const rawTitle = text.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? file;
     const weekTitle = rawTitle.replace(/^Semana\s+\d+\s*[:Â·-]\s*/i, "").trim();
     const learning = bullets(section(text, "Objetivos de aprendizaje"));
@@ -83,6 +134,7 @@ function readCourse(slug) {
       title: weekTitle,
       objective,
       href: `campus/full/cursos/${slug}/${file}`,
+      schema: { ...fm.front, errors: fm.errors },
     };
   });
 
@@ -143,6 +195,7 @@ export type CampusWeek = {
   title: string;
   objective: string;
   href: string;
+  schema?: Record<string, unknown>;
 };
 
 export type CampusResource = { label: string; url: string };
@@ -179,5 +232,18 @@ const weeks = programs.reduce((total, program) => total + program.weeks.length, 
 console.log(
   `campus.generated.ts: ${programs.length} programs, ${weeks} weeks, ` +
     `${programs.reduce((total, program) => total + program.resources.length, 0)} resources`,
+);
+const withSchema = programs.reduce(
+  (t, p) => t + p.weeks.filter((w) => w.schema && w.schema.id).length,
+  0,
+);
+const validSchema = programs.reduce(
+  (t, p) =>
+    t +
+    p.weeks.filter((w) => w.schema && w.schema.errors && w.schema.errors.length === 0).length,
+  0,
+);
+console.log(
+  `schema v43: ${withSchema}/${weeks} semanas con front-matter, ${validSchema} válidas`,
 );
 

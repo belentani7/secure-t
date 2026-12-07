@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-09
+titulo: Deteccion y respuesta en endpoints (EDR)
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 9: Deteccion y respuesta en endpoints (EDR)
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 9 de 20

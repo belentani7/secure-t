@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-08
+titulo: Ingenieria de privacidad (RGPD, LGPD)
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 8: Ingenieria de privacidad (RGPD, LGPD)
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 8 de 20

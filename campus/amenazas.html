@@ -126,11 +126,12 @@ tr:hover td{background:var(--bg-surface)}
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 
-  <link rel="canonical" href="https://github.com/belentani7/secure-t/campus/amenazas.html" />
-<meta property="og:url" content="https://github.com/belentani7/secure-t/campus/amenazas.html" />
+  <link rel="canonical" href="https://secure-t-nu2mj0.freebuff.site/campus/amenazas.html" />
+<meta property="og:url" content="https://secure-t-nu2mj0.freebuff.site/campus/amenazas.html" />
 <meta name="twitter:description" content="Visor de datos históricos fechados de vulnerabilidades CISA KEV y NVD, con aviso de antigüedad y fuentes primarias." />
 </head>
 <body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
 <div class="env">
   <nav class="nav" aria-label="Principal">
     <a href="../index.html">secure T</a>
@@ -140,6 +141,7 @@ tr:hover td{background:var(--bg-surface)}
     <span>Centro de Amenazas</span>
   </nav>
 
+  <main id="main">
   <header class="page-header">
     <p class="eyebrow">Threat Intelligence · Dataset fechado</p>
     <h1>Centro de Amenazas</h1>
@@ -165,7 +167,7 @@ tr:hover td{background:var(--bg-surface)}
   <!-- KEV tab -->
   <div id="tab-kev">
     <div class="search-bar">
-      <input type="search" id="kev-search" placeholder="Buscar CVE, vendor, producto…" autocomplete="off">
+      <input aria-label="Buscar CVE, vendor o producto" type="search" id="kev-search" placeholder="Buscar CVE, vendor, producto…" autocomplete="off">
       <button class="filter-btn active" data-filter="all" type="button">Todas</button>
       <button class="filter-btn" data-filter="ransomware" type="button">Solo ransomware</button>
     </div>
@@ -206,6 +208,7 @@ tr:hover td{background:var(--bg-surface)}
     </div>
   </div>
 </div>
+</main>
 
 <script>
 const DATA_URL = './data/threat-intel.json';

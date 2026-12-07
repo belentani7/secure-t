@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-03
+titulo: Gestión de riesgo con dueño y evidencia
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Construir una matriz de riesgo con probabilidad, impacto y tratamiento","Asignar dueño y fecha de revisión a cada riesgo","Aplicar los 4 tratamientos: mitigar, transferir, aceptar, eliminar","Distinguir riesgo inherente de riesgo residual"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 3: Gestión de riesgo con dueño y evidencia
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 3 de 20

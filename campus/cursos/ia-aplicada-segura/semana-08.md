@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-08
+titulo: Extraccion de modelo y proteccion de PI
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 8: Extraccion de modelo y proteccion de PI
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 8 de 20

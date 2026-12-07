@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-10
+titulo: Marco de politicas y jerarquia documental
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 10: Marco de politicas y jerarquia documental
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 10 de 20

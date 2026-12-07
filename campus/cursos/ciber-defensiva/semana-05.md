@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-05
+titulo: Fundamentos de SOC y triaje de alertas
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 5: Fundamentos de SOC y triaje de alertas
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 5 de 20

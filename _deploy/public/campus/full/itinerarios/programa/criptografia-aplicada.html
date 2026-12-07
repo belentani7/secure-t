@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Criptografía aplicada · SECURE T</title>
+<meta name="description" content="Qué garantiza cada primitiva, cómo se rompe en la práctica y cómo se elige bien.">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://secure-t-nu2mj0.freebuff.site/campus/itinerarios/programa/criptografia-aplicada.html">
+<meta property="og:title" content="Criptografía aplicada · SECURE T"><meta property="og:description" content="Qué garantiza cada primitiva, cómo se rompe en la práctica y cómo se elige bien.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://secure-t-nu2mj0.freebuff.site/campus/itinerarios/programa/criptografia-aplicada.html">
+<link rel="stylesheet" href="../programa.css">
+</head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="bar"><div class="bar-in"><a class="wordmark" href="../../index.html">✳ SECURE T</a>
+<nav aria-label="Principal"><a href="../programa.html">Programa 5 años</a><a href="../cursos-completos.html">Cursos</a><a href="../../">Campus</a></nav></div></header>
+<main id="main">
+<p class="kicker">Año 3 · Semestre 6 · Asignatura</p>
+<h1>Criptografía aplicada</h1>
+<p class="lead">Qué garantiza cada primitiva, cómo se rompe en la práctica y cómo se elige bien.</p>
+<p class="meta-line"><span>12 semanas</span><span>120 horas</span>
+<span>Prerrequisitos: redes-y-sistemas</span></p>
+<h2>Resultados de aprendizaje</h2><ul class='clean'>
+<li>Elegir primitivas y modos adecuados para un caso concreto.</li>
+<li>Detectar errores de uso: nonce repetido, padding oracle, secretos en reposo.</li>
+<li>Verificar una implementación con vectores de prueba y revisión de código.</li>
+</ul>
+<h2>Programa semana a semana</h2><div class="wrap"><table>
+<caption>12 semanas · foco, práctica y evidencia de cada unidad</caption>
+<thead><tr><th scope="col">Semana</th><th scope="col">Unidad</th><th scope="col">Foco</th><th scope="col">Práctica</th><th scope="col">Evidencia</th></tr></thead><tbody>
+<tr><td>1</td><td><strong>Modelos de amenaza y garantías</strong></td><td>Distinguir confidencialidad, integridad y autenticidad sin confundirlas.</td><td>Escribir el modelo de amenaza de un servicio pequeño.</td><td>Modelo con supuestos y límites.</td></tr>
+<tr><td>2</td><td><strong>Cifrado simétrico y modos</strong></td><td>Entender por qué GCM exige nonce único.</td><td>Cifrar con AES-GCM y provocar un fallo de nonce en laboratorio.</td><td>Demostración del fallo y su mitigación.</td></tr>
+<tr><td>3</td><td><strong>Hashes, MAC y comparación segura</strong></td><td>Evitar colisiones de uso y comparaciones no constantes.</td><td>Implementar verificación en tiempo constante.</td><td>Código revisado y prueba de temporización.</td></tr>
+<tr><td>4</td><td><strong>RSA, ECC y elección de curvas</strong></td><td>Elegir tamaño y curva con criterio, no por costumbre.</td><td>Comparar coste y seguridad de RSA-3072 frente a P-256.</td><td>Tabla razonada con fuentes.</td></tr>
+<tr><td>5</td><td><strong>TLS 1.3 paso a paso</strong></td><td>Explicar el handshake y qué protege cada fase.</td><td>Capturar un handshake propio y etiquetar mensajes.</td><td>Traza anotada.</td></tr>
+<tr><td>6</td><td><strong>PKI y ciclo de vida de certificados</strong></td><td>Gestionar emisión, revocación y rotación.</td><td>Montar una CA de laboratorio y revocar un certificado.</td><td>Cadena y revocación verificadas.</td></tr>
+<tr><td>7</td><td><strong>Firmas digitales y integridad de artefactos</strong></td><td>Firmar releases y verificar antes de ejecutar.</td><td>Firmar un artefacto y verificar la firma en otro equipo.</td><td>Pipeline de verificación reproducible.</td></tr>
+<tr><td>8</td><td><strong>Gestión de secretos y KMS</strong></td><td>Separar secreto de configuración y de código.</td><td>Rotar un secreto sin downtime en local.</td><td>Registro de rotación y pruebas.</td></tr>
+<tr><td>9</td><td><strong>Criptografía post-cuántica</strong></td><td>Entender ML-KEM y la migración híbrida.</td><td>Probar un intercambio híbrido con una librería estándar.</td><td>Informe de interoperabilidad.</td></tr>
+<tr><td>10</td><td><strong>Fallos reales: padding oracle y otros</strong></td><td>Reconocer patrones de error que rompen sistemas.</td><td>Analizar un caso documentado y su parche.</td><td>Análisis causa-raíz.</td></tr>
+<tr><td>11</td><td><strong>Contraseñas: Argon2id y política</strong></td><td>Elegir parámetros y medir coste real.</td><td>Ajustar Argon2id a un objetivo de tiempo en tu hardware.</td><td>Benchmark y justificación.</td></tr>
+<tr><td>12</td><td><strong>Proyecto: diseño criptográfico auditado</strong></td><td>Integrar decisiones y justificar cada una.</td><td>Diseñar el cifrado y la gestión de claves de un servicio.</td><td>Diseño + revisión por pares.</td></tr>
+</tbody></table></div>
+<h2>Evaluación</h2><ul class="clean">
+<li>Ejercicios con vectores oficiales (30 %).</li>
+<li>Auditoría de una implementación con fallos (40 %).</li>
+<li>Diseño criptográfico de un servicio (30 %).</li>
+</ul>
+<h2>Fuentes de referencia</h2><ul class="clean">
+<li>NIST SP 800-38D</li>
+<li>RFC 8446</li>
+<li>FIPS 203</li>
+</ul>
+<div class="note" role="note">Laboratorios solo en equipos propios o con autorización escrita. Si no puedes completar una práctica, decláralo: el progreso se mide por evidencia, no por asistencia.</div>
+</main>
+<footer class="foot"><div class="in"><span><strong>SECURE T · FORMACIÓN RESPONSABLE</strong> · Entornos autorizados · Sin certificación oficial</span>
+<a href="../programa.html">Programa</a></div></footer></body></html>

@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-06
+titulo: Ingenieria de deteccion y reglas Sigma
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 6: Ingenieria de deteccion y reglas Sigma
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 6 de 20

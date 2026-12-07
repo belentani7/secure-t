@@ -1,3 +1,22 @@
+---
+id: ofensiva-01
+titulo: Ética, legalidad y alcance del test
+year: 1
+semester: 1
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Distinguir hacking ético de actividad delictiva con base legal concreta", "Redactar un documento de alcance (rules of engagement) válido", "Situar PTES, OWASP WSTG y MITRE ATT&CK en el flujo de un pentest", "Identificar las fases de un test de intrusión profesional"]
+nice_roles: []
+cis_controls: ["CIS Control 14: Security Awareness and Skills Training"]
+attack_techniques: ["TA0043", "TA0003", "TA0004", "T1190"]
+owasp_items: ["OWASP WSTG"]
+nist_csf: ["PR.AT-1", "ID.AM-1"]
+lab: null
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
+
 # Semana 1: Ética, legalidad y alcance del test
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 1 de 20

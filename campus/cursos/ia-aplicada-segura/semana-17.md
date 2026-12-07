@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-17
+titulo: Monitoreo y deteccion de deriva
+year: 5
+semester: 10
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 17: Monitoreo y deteccion de deriva
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 17 de 20

@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-12
+titulo: Mecanismos de persistencia
+year: 3
+semester: 6
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 12: Mecanismos de persistencia
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 12 de 20

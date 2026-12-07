@@ -73,3 +73,20 @@
 #soc-result[data-correct="true"]{color:var(--success)}
 @media(max-width:850px){.lab-editor-grid,.soc-grid{grid-template-columns:1fr}.lab-preview iframe{height:290px}}
 @media(max-width:580px){.lab-panel{padding:15px}.lab-panel-head .student-data-actions{width:100%}.lab-switch button{flex:1}}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0;
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

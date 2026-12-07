@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seguridad web y AppSec · SECURE T</title>
+<meta name="description" content="Diseñar, revisar y romper aplicaciones propias con método y evidencia.">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://secure-t-nu2mj0.freebuff.site/campus/itinerarios/programa/seguridad-web.html">
+<meta property="og:title" content="Seguridad web y AppSec · SECURE T"><meta property="og:description" content="Diseñar, revisar y romper aplicaciones propias con método y evidencia.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://secure-t-nu2mj0.freebuff.site/campus/itinerarios/programa/seguridad-web.html">
+<link rel="stylesheet" href="../programa.css">
+</head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="bar"><div class="bar-in"><a class="wordmark" href="../../index.html">✳ SECURE T</a>
+<nav aria-label="Principal"><a href="../programa.html">Programa 5 años</a><a href="../cursos-completos.html">Cursos</a><a href="../../">Campus</a></nav></div></header>
+<main id="main">
+<p class="kicker">Año 4 · Semestre 7 · Asignatura</p>
+<h1>Seguridad web y AppSec</h1>
+<p class="lead">Diseñar, revisar y romper aplicaciones propias con método y evidencia.</p>
+<p class="meta-line"><span>12 semanas</span><span>120 horas</span>
+<span>Prerrequisitos: ciber-ofensiva, redes-y-sistemas</span></p>
+<h2>Resultados de aprendizaje</h2><ul class='clean'>
+<li>Modelar amenazas de una aplicación antes de escribir código.</li>
+<li>Detectar y explotar en laboratorio las clases de fallo de OWASP Top 10.</li>
+<li>Integrar controles y pruebas en el ciclo de desarrollo.</li>
+</ul>
+<h2>Programa semana a semana</h2><div class="wrap"><table>
+<caption>12 semanas · foco, práctica y evidencia de cada unidad</caption>
+<thead><tr><th scope="col">Semana</th><th scope="col">Unidad</th><th scope="col">Foco</th><th scope="col">Práctica</th><th scope="col">Evidencia</th></tr></thead><tbody>
+<tr><td>1</td><td><strong>Threat modeling antes del código</strong></td><td>Identificar activos, fronteras y casos de abuso.</td><td>Modelar una app propia con STRIDE.</td><td>Diagrama y tabla de riesgos.</td></tr>
+<tr><td>2</td><td><strong>Autenticación y gestión de sesión</strong></td><td>Evitar fijación, robo y elevación de sesión.</td><td>Revisar cookies, rotación y logout en una app de prueba.</td><td>Checklist ASVS aplicado.</td></tr>
+<tr><td>3</td><td><strong>Autorización, IDOR y multi-tenant</strong></td><td>Comprobar que el servidor decide, no el cliente.</td><td>Intentar acceder a recursos de otro usuario en laboratorio.</td><td>Prueba de aislamiento entre cuentas.</td></tr>
+<tr><td>4</td><td><strong>Inyección SQL y parametrización</strong></td><td>Entender por qué concatenar destruye la garantía.</td><td>Reproducir y corregir una inyección en app propia.</td><td>Antes/después con consultas parametrizadas.</td></tr>
+<tr><td>5</td><td><strong>XSS, CSP y sanitización</strong></td><td>Distinguir contexto HTML, atributo, URL y JS.</td><td>Explotar un XSS almacenado y cerrarlo con CSP estricta.</td><td>Política CSP y prueba de bloqueo.</td></tr>
+<tr><td>6</td><td><strong>CSRF, SameSite y tokens</strong></td><td>Proteger acciones con estado.</td><td>Provocar y bloquear un CSRF en laboratorio.</td><td>Registro de intento y defensa.</td></tr>
+<tr><td>7</td><td><strong>SSRF y acceso a metadatos</strong></td><td>Limitar destinos y credenciales alcanzables.</td><td>Probar una URL fetcher contra un servicio simulado.</td><td>Allowlist y pruebas negativas.</td></tr>
+<tr><td>8</td><td><strong>Deserialización y dependencias</strong></td><td>Gestionar riesgo de terceros y formatos inseguros.</td><td>Auditar el árbol de dependencias y fijar versiones.</td><td>SBOM y plan de actualización.</td></tr>
+<tr><td>9</td><td><strong>APIs: autenticación, cuotas y abuso</strong></td><td>Diseñar APIs que resistan automatización hostil.</td><td>Añadir límites por identidad y medir el efecto.</td><td>Pruebas de carga y cuota.</td></tr>
+<tr><td>10</td><td><strong>SDLC seguro y revisiones</strong></td><td>Mover la seguridad a la revisión de código.</td><td>Revisar un PR con checklist de seguridad.</td><td>Revisión con hallazgos priorizados.</td></tr>
+<tr><td>11</td><td><strong>SAST, DAST y triaje</strong></td><td>Separar señal de ruido en herramientas automáticas.</td><td>Ejecutar análisis y clasificar 20 resultados.</td><td>Informe de triaje con criterios.</td></tr>
+<tr><td>12</td><td><strong>Proyecto: auditoría de una app completa</strong></td><td>Cerrar el ciclo con remediación verificada.</td><td>Auditar, corregir y volver a probar una app propia.</td><td>Informe + pruebas de regresión.</td></tr>
+</tbody></table></div>
+<h2>Evaluación</h2><ul class="clean">
+<li>Threat model y casos de abuso (25 %).</li>
+<li>Laboratorio de explotación autorizada (40 %).</li>
+<li>Auditoría final con remediación verificada (35 %).</li>
+</ul>
+<h2>Fuentes de referencia</h2><ul class="clean">
+<li>OWASP Top 10:2021</li>
+<li>OWASP ASVS 5.0</li>
+<li>NIST SSDF</li>
+</ul>
+<div class="note" role="note">Laboratorios solo en equipos propios o con autorización escrita. Si no puedes completar una práctica, decláralo: el progreso se mide por evidencia, no por asistencia.</div>
+</main>
+<footer class="foot"><div class="in"><span><strong>SECURE T · FORMACIÓN RESPONSABLE</strong> · Entornos autorizados · Sin certificación oficial</span>
+<a href="../programa.html">Programa</a></div></footer></body></html>

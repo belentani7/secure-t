@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-04
+titulo: Proyecto: asistente educativo con salvaguardas
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Diseñar un asistente educativo con grounding y salvaguardas documentadas","Implementar RAG básico (Retrieval-Augmented Generation) con fuentes citadas","Aplicar checklist de IA responsable antes de desplegar","Defender el proyecto: demostrar 3 usos válidos y 2 abusos contenidos"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 4: Proyecto: asistente educativo con salvaguardas
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 4 de 20

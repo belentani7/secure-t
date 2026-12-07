@@ -43,3 +43,8 @@ __pycache__/
 htmlcov/
 playwright-report/
 test-results/
+out/
+.vercel
+target/
+*.class
+.claude/

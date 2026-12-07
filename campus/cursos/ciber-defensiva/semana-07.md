@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-07
+titulo: Respuesta a incidentes (NIST 800-61r3)
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 7: Respuesta a incidentes (NIST 800-61r3)
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 7 de 20

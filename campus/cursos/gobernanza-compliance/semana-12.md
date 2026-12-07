@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-12
+titulo: Panorama regulatorio sectorial
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 12: Panorama regulatorio sectorial
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 12 de 20

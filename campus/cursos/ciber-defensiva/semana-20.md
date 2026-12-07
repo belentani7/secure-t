@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-20
+titulo: Capstone: Ejercicio Purple Team
+year: 4
+semester: 8
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 20: Capstone: Ejercicio Purple Team
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 20 de 20

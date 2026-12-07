@@ -103,6 +103,13 @@ def tutor_issue() -> None:
         f"Pregunta de un estudiante (responde como tutor del campus, "
         f"en el mismo idioma de la pregunta, con un ejemplo concreto):\n\n{cuerpo}")
     if not resp:
+        # Banco local entrenado con los documentos del campus (knowledge.json).
+        try:
+            from conocimiento import respuesta_local
+            resp = respuesta_local(cuerpo)
+        except Exception:
+            resp = None
+    if not resp:
         resp = ("(Respuesta del banco didactico local — modo offline)\n\n"
                 "No he podido conectar con un modelo externo, pero tu "
                 "pregunta queda registrada. Revisa `campus/cursos/` para "

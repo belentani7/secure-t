@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-07
+titulo: Envenenamiento de datos y supply chain
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 7: Envenenamiento de datos y supply chain
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 7 de 20

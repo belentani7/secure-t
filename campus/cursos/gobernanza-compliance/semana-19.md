@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-19
+titulo: Regulaciones emergentes: AI Act, CRA, DSA
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 19: Regulaciones emergentes: AI Act, CRA, DSA
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 19 de 20

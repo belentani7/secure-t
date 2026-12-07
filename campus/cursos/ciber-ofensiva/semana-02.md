@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-02
+titulo: Reconocimiento pasivo y OSINT
+year: 3
+semester: 5
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Ejecutar reconocimiento pasivo sin enviar un solo paquete al objetivo","Usar Google dorks, crt.sh, Wayback Machine y Shodan para recopilar inteligencia","Enumerar subdominios, tecnologías y emails expuestos de un dominio autorizado","Documentar hallazgos OSINT en formato reproducible"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 2: Reconocimiento pasivo y OSINT
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 2 de 20

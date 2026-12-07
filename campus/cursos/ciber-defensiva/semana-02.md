@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-02
+titulo: Telemetría: logs y detección
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Configurar recolección de logs desde múltiples fuentes en un SIEM","Escribir reglas de detección básicas (Sigma/Wazuh)","Correlacionar eventos para identificar actividad sospechosa","Mantener integridad temporal con NTP y retención legal de logs"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 2: Telemetría: logs y detección
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 2 de 20

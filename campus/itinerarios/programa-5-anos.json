@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "titulo": "Grado técnico en Ciberseguridad Aplicada — itinerario de 5 años",
+  "subtitulo": "Formación progresiva, verificable y responsable. No es una titulación oficial.",
+  "descripcion": "Itinerario de 5 años y 10 semestres que va de los fundamentos de defensa a la investigación aplicada y el capstone. Cada asignatura combina lectura, laboratorio autorizado, evaluación y evidencia. El ritmo es flexible; la secuencia sí importa.",
+  "horas": {
+    "asignaturas": 1200,
+    "talleres": 400,
+    "capstone": 300,
+    "total": 1900
+  },
+  "principios": [
+    "Solo se practica en sistemas propios o con autorización escrita.",
+    "Cada afirmación técnica se apoya en una fuente verificable (NIST, OWASP, CIS, RFC).",
+    "La evaluación mide evidencia producida, no tiempo de pantalla.",
+    "El tutor cita la lección concreta y reconoce cuando no sabe.",
+    "No se promete certificación oficial ni empleo."
+  ],
+  "anios": [
+    {
+      "anio": 1,
+      "titulo": "Defender primero",
+      "focus": "Entender qué se protege, cómo se detecta y cómo se responde.",
+      "semestres": [
+        {
+          "semestre": 1,
+          "asignaturas": [
+            {
+              "slug": "ciber-defensiva",
+              "titulo": "Ciberseguridad defensiva: operar como SOC",
+              "estado": "publicado",
+              "semanas": 20,
+              "horas": 150,
+              "descripcion": "Análisis de alertas, evidencia, investigación y respuesta responsable.",
+              "previos": [],
+              "resultados": [
+                "Clasificar activos por impacto en confidencialidad, integridad y disponibilidad.",
+                "Triar alertas con criterios explícitos y descartar falsos positivos con evidencia.",
+                "Documentar un incidente con línea temporal y decisiones justificadas."
+              ],
+              "evaluacion": [
+                "Cuestionarios por semana con explicación (20 %).",
+                "Laboratorios de triaje sobre datos sintéticos (40 %).",
+                "Informe de incidente con línea temporal (40 %)."
+              ],
+              "fuentes": ["NIST SP 800-61r3", "NIST CSF 2.0", "MITRE ATT&CK"],
+              "ruta": "../cursos/ciber-defensiva/index.html"
+            }
+          ]
+        },
+        {
+          "semestre": 2,
+          "asignaturas": [
+            {
+              "slug": "gobernanza-compliance",
+              "titulo": "Gobernanza y compliance digital",
+              "estado": "publicado",
+              "semanas": 20,
+              "horas": 150,
+              "descripcion": "Políticas, responsabilidades, auditoría y evidencias de cumplimiento.",
+              "previos": ["ciber-defensiva"],
+              "resultados": [
+                "Traducir requisitos de ISO 27001 y RGPD a controles operativos.",
+                "Construir un registro de riesgos con propietario y tratamiento.",
+                "Preparar un expediente de evidencias defendible en auditoría."
+              ],
+              "evaluacion": [
+                "Análisis de casos normativos (30 %).",
+                "Registro de riesgos y matriz de controles (40 %).",
+                "Simulación de auditoría con hallazgos (30 %)."
+              ],
+              "fuentes": ["ISO/IEC 27001:2022", "RGPD (UE) 2016/679", "NIST RMF"],
+              "ruta": "../cursos/gobernanza-compliance/index.html"
+            },
+            {
+              "slug": "taller-soc",
+              "titulo": "Taller 1: mini-SOC sobre datos sintéticos",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Montar un flujo alerta → triaje → evidencia → cierre con un conjunto de logs sintéticos y un playbook propio.",
+              "entregable": "Playbook versionado + informe de 3 alertas resueltas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anio": 2,
+      "titulo": "Pensar como atacante, construir como defensor",
+      "focus": "Riesgos reales, pruebas autorizadas y sistemas de IA con salvaguardas.",
+      "semestres": [
+        {
+          "semestre": 3,
+          "asignaturas": [
+            {
+              "slug": "ciber-ofensiva",
+              "titulo": "Seguridad ofensiva autorizada",
+              "estado": "publicado",
+              "semanas": 20,
+              "horas": 150,
+              "descripcion": "Estudio ético de riesgos, pruebas en alcance definido y documentación.",
+              "previos": ["ciber-defensiva", "gobernanza-compliance"],
+              "resultados": [
+                "Redactar un alcance de prueba con límites, contacto y criterios de parada.",
+                "Enumerar superficie de ataque sin explotar sistemas ajenos.",
+                "Priorizar hallazgos por impacto real y calidad de evidencia."
+              ],
+              "evaluacion": [
+                "Alcance y reglas de enfrentamiento firmadas (20 %).",
+                "Tres hallazgos documentados y reproducibles (50 %).",
+                "Informe ejecutivo y plan de remediación (30 %)."
+              ],
+              "fuentes": ["PTES", "OWASP WSTG", "MITRE ATT&CK"],
+              "ruta": "../cursos/ciber-ofensiva/index.html"
+            },
+            {
+              "slug": "taller-vulnerabilidades",
+              "titulo": "Taller 2: laboratorio propio y hallazgos éticos",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Máquinas vulnerables locales, alcance firmado y triaje de hallazgos con severidad justificada.",
+              "entregable": "3 hallazgos con reproducción, impacto y remediación."
+            }
+          ]
+        },
+        {
+          "semestre": 4,
+          "asignaturas": [
+            {
+              "slug": "ia-aplicada-segura",
+              "titulo": "Inteligencia artificial aplicada y segura",
+              "estado": "publicado",
+              "semanas": 20,
+              "horas": 150,
+              "descripcion": "Evaluación de riesgos de IA, diseño de controles y toma de decisiones.",
+              "previos": ["ciber-defensiva"],
+              "resultados": [
+                "Identificar riesgos de un sistema de IA con el AI RMF.",
+                "Diseñar salvaguardas y evaluaciones para un asistente educativo.",
+                "Documentar límites, sesgos y fallos conocidos del sistema."
+              ],
+              "evaluacion": [
+                "Evaluación de riesgos AI RMF (30 %).",
+                "Arnés de evaluación con casos límite (40 %).",
+                "Defensa del diseño y sus límites (30 %)."
+              ],
+              "fuentes": ["NIST AI RMF 1.0", "OWASP LLM Top 10", "ISO/IEC 42001"],
+              "ruta": "../cursos/ia-aplicada-segura/index.html"
+            },
+            {
+              "slug": "taller-tutor-seguro",
+              "titulo": "Taller 3: tutor con salvaguardas y evaluación",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Construir un tutor que cite fuentes, rechace peticiones dañinas y admita desconocimiento.",
+              "entregable": "Tutor desplegado en local + informe de 20 casos de evaluación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anio": 3,
+      "titulo": "Sistemas, redes y criptografía",
+      "focus": "La base técnica que separa una opinión de un diagnóstico.",
+      "semestres": [
+        {
+          "semestre": 5,
+          "asignaturas": [
+            {
+              "slug": "redes-y-sistemas",
+              "titulo": "Redes y sistemas para seguridad",
+              "estado": "nuevo",
+              "semanas": 12,
+              "horas": 120,
+              "descripcion": "TCP/IP, DNS, TLS, Linux y Windows/AD desde la perspectiva de quien detecta y contiene.",
+              "previos": ["ciber-defensiva"],
+              "resultados": [
+                "Leer una captura y reconstruir una conexión extremo a extremo.",
+                "Endurecer Linux y Windows con benchmarks CIS y verificar el cambio.",
+                "Diseñar segmentación y control de acceso con criterios de Zero Trust."
+              ],
+              "evaluacion": [
+                "Análisis de capturas y logs (30 %).",
+                "Hardening reproducible con evidencia antes/después (40 %).",
+                "Diseño de red segmentada defendido (30 %)."
+              ],
+              "fuentes": ["RFC 9293 (TCP)", "CIS Benchmarks", "NIST SP 800-207"],
+              "unidades": [
+                {"s": 1, "titulo": "Modelo TCP/IP y flujo de una conexión", "foco": "Seguir un flujo desde SYN hasta cierre y ubicar dónde se puede observar.", "practica": "Analizar una captura propia con tcpdump y anotar cada estado.", "evidencia": "Diagrama de secuencia anotado."},
+                {"s": 2, "titulo": "Direccionamiento, NAT y segmentación", "foco": "Explicar por qué una red plana amplía el impacto de un compromiso.", "practica": "Dividir un rango en VLANs y documentar reglas mínimas.", "evidencia": "Tabla de subredes y matriz de flujos."},
+                {"s": 3, "titulo": "DNS, correo y sus superficies de abuso", "foco": "Reconocer spoofing, envenenamiento y abuso de registros.", "practica": "Configurar SPF, DKIM y DMARC en un dominio de prueba.", "evidencia": "Informe de entrega y cabeceras verificadas."},
+                {"s": 4, "titulo": "TLS y PKI en producción", "foco": "Verificar cadena, revocación y configuración mínima.", "practica": "Auditar un TLS propio y corregir protocolos y cifrados.", "evidencia": "Antes/después con evidencia de handshake."},
+                {"s": 5, "titulo": "Linux: permisos, procesos y systemd", "foco": "Localizar persistencia y escalada en un host Linux.", "practica": "Revisar unidades, cron y capabilities en una VM propia.", "evidencia": "Inventario de persistencia con hallazgos."},
+                {"s": 6, "titulo": "Windows y Active Directory", "foco": "Entender identidad, GPO y delegación como superficie.", "practica": "Auditar cuentas privilegiadas y políticas en un laboratorio.", "evidencia": "Matriz de privilegios y riesgos."},
+                {"s": 7, "titulo": "Contenedores y aislamiento", "foco": "Distinguir aislamiento real de compartir kernel.", "practica": "Revisar namespaces, capabilities y montajes de un contenedor.", "evidencia": "Checklist de endurecimiento aplicado."},
+                {"s": 8, "titulo": "Detección de red: IDS, Zeek y NetFlow", "foco": "Elegir la fuente de datos adecuada para cada pregunta.", "practica": "Generar tráfico de laboratorio y comparar firmas con flujos.", "evidencia": "Comparativa de detección y falsos positivos."},
+                {"s": 9, "titulo": "Acceso remoto y VPN", "foco": "Evaluar MFA, split tunneling y exposición.", "practica": "Configurar acceso con MFA y registrar intentos fallidos.", "evidencia": "Registro de pruebas y configuración segura."},
+                {"s": 10, "titulo": "Hardening con benchmarks CIS", "foco": "Aplicar cambios medibles sin romper el servicio.", "practica": "Puntuar un host, aplicar 10 controles y volver a puntuar.", "evidencia": "Informe de puntuación antes/después."},
+                {"s": 11, "titulo": "Zero Trust aplicado a un caso real", "foco": "Pasar de perímetro a verificación continua.", "practica": "Definir políticas por identidad y dispositivo para un servicio.", "evidencia": "Documento de políticas y riesgos residuales."},
+                {"s": 12, "titulo": "Proyecto: red segmentada documentada", "foco": "Integrar todo en un diseño defendible.", "practica": "Construir el diseño, las reglas y el plan de verificación.", "evidencia": "Diseño + pruebas + límites declarados."}
+              ]
+            },
+            {
+              "slug": "taller-red",
+              "titulo": "Taller 4: captura, hardening y verificación",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Ciclo completo sobre dos VM propias: medir, endurecer, verificar y documentar.",
+              "entregable": "Host endurecido + captura interpretada + informe de regresión."
+            }
+          ]
+        },
+        {
+          "semestre": 6,
+          "asignaturas": [
+            {
+              "slug": "criptografia-aplicada",
+              "titulo": "Criptografía aplicada",
+              "estado": "nuevo",
+              "semanas": 12,
+              "horas": 120,
+              "descripcion": "Qué garantiza cada primitiva, cómo se rompe en la práctica y cómo se elige bien.",
+              "previos": ["redes-y-sistemas"],
+              "resultados": [
+                "Elegir primitivas y modos adecuados para un caso concreto.",
+                "Detectar errores de uso: nonce repetido, padding oracle, secretos en reposo.",
+                "Verificar una implementación con vectores de prueba y revisión de código."
+              ],
+              "evaluacion": [
+                "Ejercicios con vectores oficiales (30 %).",
+                "Auditoría de una implementación con fallos (40 %).",
+                "Diseño criptográfico de un servicio (30 %)."
+              ],
+              "fuentes": ["NIST SP 800-38D", "RFC 8446", "FIPS 203"],
+              "unidades": [
+                {"s": 1, "titulo": "Modelos de amenaza y garantías", "foco": "Distinguir confidencialidad, integridad y autenticidad sin confundirlas.", "practica": "Escribir el modelo de amenaza de un servicio pequeño.", "evidencia": "Modelo con supuestos y límites."},
+                {"s": 2, "titulo": "Cifrado simétrico y modos", "foco": "Entender por qué GCM exige nonce único.", "practica": "Cifrar con AES-GCM y provocar un fallo de nonce en laboratorio.", "evidencia": "Demostración del fallo y su mitigación."},
+                {"s": 3, "titulo": "Hashes, MAC y comparación segura", "foco": "Evitar colisiones de uso y comparaciones no constantes.", "practica": "Implementar verificación en tiempo constante.", "evidencia": "Código revisado y prueba de temporización."},
+                {"s": 4, "titulo": "RSA, ECC y elección de curvas", "foco": "Elegir tamaño y curva con criterio, no por costumbre.", "practica": "Comparar coste y seguridad de RSA-3072 frente a P-256.", "evidencia": "Tabla razonada con fuentes."},
+                {"s": 5, "titulo": "TLS 1.3 paso a paso", "foco": "Explicar el handshake y qué protege cada fase.", "practica": "Capturar un handshake propio y etiquetar mensajes.", "evidencia": "Traza anotada."},
+                {"s": 6, "titulo": "PKI y ciclo de vida de certificados", "foco": "Gestionar emisión, revocación y rotación.", "practica": "Montar una CA de laboratorio y revocar un certificado.", "evidencia": "Cadena y revocación verificadas."},
+                {"s": 7, "titulo": "Firmas digitales y integridad de artefactos", "foco": "Firmar releases y verificar antes de ejecutar.", "practica": "Firmar un artefacto y verificar la firma en otro equipo.", "evidencia": "Pipeline de verificación reproducible."},
+                {"s": 8, "titulo": "Gestión de secretos y KMS", "foco": "Separar secreto de configuración y de código.", "practica": "Rotar un secreto sin downtime en local.", "evidencia": "Registro de rotación y pruebas."},
+                {"s": 9, "titulo": "Criptografía post-cuántica", "foco": "Entender ML-KEM y la migración híbrida.", "practica": "Probar un intercambio híbrido con una librería estándar.", "evidencia": "Informe de interoperabilidad."},
+                {"s": 10, "titulo": "Fallos reales: padding oracle y otros", "foco": "Reconocer patrones de error que rompen sistemas.", "practica": "Analizar un caso documentado y su parche.", "evidencia": "Análisis causa-raíz."},
+                {"s": 11, "titulo": "Contraseñas: Argon2id y política", "foco": "Elegir parámetros y medir coste real.", "practica": "Ajustar Argon2id a un objetivo de tiempo en tu hardware.", "evidencia": "Benchmark y justificación."},
+                {"s": 12, "titulo": "Proyecto: diseño criptográfico auditado", "foco": "Integrar decisiones y justificar cada una.", "practica": "Diseñar el cifrado y la gestión de claves de un servicio.", "evidencia": "Diseño + revisión por pares."}
+              ]
+            },
+            {
+              "slug": "taller-cripto",
+              "titulo": "Taller 5: auditoría de una implementación",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Revisar código real con fallos sembrados y producir hallazgos con severidad.",
+              "entregable": "Informe de auditoría con 5 hallazgos y parches propuestos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anio": 4,
+      "titulo": "Aplicaciones y nube",
+      "focus": "Donde vive el negocio: software, APIs, contenedores y proveedores.",
+      "semestres": [
+        {
+          "semestre": 7,
+          "asignaturas": [
+            {
+              "slug": "seguridad-web",
+              "titulo": "Seguridad web y AppSec",
+              "estado": "nuevo",
+              "semanas": 12,
+              "horas": 120,
+              "descripcion": "Diseñar, revisar y romper aplicaciones propias con método y evidencia.",
+              "previos": ["ciber-ofensiva", "redes-y-sistemas"],
+              "resultados": [
+                "Modelar amenazas de una aplicación antes de escribir código.",
+                "Detectar y explotar en laboratorio las clases de fallo de OWASP Top 10.",
+                "Integrar controles y pruebas en el ciclo de desarrollo."
+              ],
+              "evaluacion": [
+                "Threat model y casos de abuso (25 %).",
+                "Laboratorio de explotación autorizada (40 %).",
+                "Auditoría final con remediación verificada (35 %)."
+              ],
+              "fuentes": ["OWASP Top 10:2021", "OWASP ASVS 5.0", "NIST SSDF"],
+              "unidades": [
+                {"s": 1, "titulo": "Threat modeling antes del código", "foco": "Identificar activos, fronteras y casos de abuso.", "practica": "Modelar una app propia con STRIDE.", "evidencia": "Diagrama y tabla de riesgos."},
+                {"s": 2, "titulo": "Autenticación y gestión de sesión", "foco": "Evitar fijación, robo y elevación de sesión.", "practica": "Revisar cookies, rotación y logout en una app de prueba.", "evidencia": "Checklist ASVS aplicado."},
+                {"s": 3, "titulo": "Autorización, IDOR y multi-tenant", "foco": "Comprobar que el servidor decide, no el cliente.", "practica": "Intentar acceder a recursos de otro usuario en laboratorio.", "evidencia": "Prueba de aislamiento entre cuentas."},
+                {"s": 4, "titulo": "Inyección SQL y parametrización", "foco": "Entender por qué concatenar destruye la garantía.", "practica": "Reproducir y corregir una inyección en app propia.", "evidencia": "Antes/después con consultas parametrizadas."},
+                {"s": 5, "titulo": "XSS, CSP y sanitización", "foco": "Distinguir contexto HTML, atributo, URL y JS.", "practica": "Explotar un XSS almacenado y cerrarlo con CSP estricta.", "evidencia": "Política CSP y prueba de bloqueo."},
+                {"s": 6, "titulo": "CSRF, SameSite y tokens", "foco": "Proteger acciones con estado.", "practica": "Provocar y bloquear un CSRF en laboratorio.", "evidencia": "Registro de intento y defensa."},
+                {"s": 7, "titulo": "SSRF y acceso a metadatos", "foco": "Limitar destinos y credenciales alcanzables.", "practica": "Probar una URL fetcher contra un servicio simulado.", "evidencia": "Allowlist y pruebas negativas."},
+                {"s": 8, "titulo": "Deserialización y dependencias", "foco": "Gestionar riesgo de terceros y formatos inseguros.", "practica": "Auditar el árbol de dependencias y fijar versiones.", "evidencia": "SBOM y plan de actualización."},
+                {"s": 9, "titulo": "APIs: autenticación, cuotas y abuso", "foco": "Diseñar APIs que resistan automatización hostil.", "practica": "Añadir límites por identidad y medir el efecto.", "evidencia": "Pruebas de carga y cuota."},
+                {"s": 10, "titulo": "SDLC seguro y revisiones", "foco": "Mover la seguridad a la revisión de código.", "practica": "Revisar un PR con checklist de seguridad.", "evidencia": "Revisión con hallazgos priorizados."},
+                {"s": 11, "titulo": "SAST, DAST y triaje", "foco": "Separar señal de ruido en herramientas automáticas.", "practica": "Ejecutar análisis y clasificar 20 resultados.", "evidencia": "Informe de triaje con criterios."},
+                {"s": 12, "titulo": "Proyecto: auditoría de una app completa", "foco": "Cerrar el ciclo con remediación verificada.", "practica": "Auditar, corregir y volver a probar una app propia.", "evidencia": "Informe + pruebas de regresión."}
+              ]
+            },
+            {
+              "slug": "taller-appsec",
+              "titulo": "Taller 6: pipeline de seguridad en CI",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Añadir controles automáticos sin bloquear al equipo por ruido.",
+              "entregable": "Pipeline con SAST, dependencias y política de fallo justificada."
+            }
+          ]
+        },
+        {
+          "semestre": 8,
+          "asignaturas": [
+            {
+              "slug": "cloud-y-contenedores",
+              "titulo": "Seguridad cloud y contenedores",
+              "estado": "nuevo",
+              "semanas": 12,
+              "horas": 120,
+              "descripcion": "Identidad, red, imágenes y detección en entornos gestionados.",
+              "previos": ["redes-y-sistemas", "ciber-defensiva"],
+              "resultados": [
+                "Aplicar mínimo privilegio a identidades cloud y Kubernetes.",
+                "Asegurar la cadena de suministro de imágenes y despliegues.",
+                "Detectar y contener un incidente cloud con evidencia de logs."
+              ],
+              "evaluacion": [
+                "Laboratorios de IAM y red (35 %).",
+                "Cadena de suministro firmada y verificada (30 %).",
+                "Simulación de incidente y respuesta (35 %)."
+              ],
+              "fuentes": ["NIST SP 800-190", "CIS Kubernetes Benchmark", "AWS Well-Architected Security Pillar"],
+              "unidades": [
+                {"s": 1, "titulo": "Responsabilidad compartida", "foco": "Delimitar qué controla el proveedor y qué el cliente.", "practica": "Mapear 10 controles a responsable real en un servicio.", "evidencia": "Matriz de responsabilidad."},
+                {"s": 2, "titulo": "IAM: roles, políticas y confusión de delegado", "foco": "Evitar privilegios excesivos y cruces de confianza.", "practica": "Reducir una política comodín a permisos mínimos.", "evidencia": "Política antes/después y prueba de acceso."},
+                {"s": 3, "titulo": "Red cloud: VPC, grupos y endpoints", "foco": "Limitar rutas y exposición pública.", "practica": "Cerrar un servicio expuesto y verificar desde fuera.", "evidencia": "Prueba externa negativa."},
+                {"s": 4, "titulo": "Almacenamiento, cifrado y claves", "foco": "Proteger datos en reposo y su ciclo de vida.", "practica": "Configurar cifrado con clave gestionada y rotación.", "evidencia": "Configuración y verificación."},
+                {"s": 5, "titulo": "Contenedores: namespaces y escapes", "foco": "Conocer el límite real del aislamiento.", "practica": "Revisar capabilities y montajes peligrosos.", "evidencia": "Checklist y correcciones."},
+                {"s": 6, "titulo": "Kubernetes: RBAC y network policies", "foco": "Aplicar mínimo privilegio y segmentación interna.", "practica": "Restringir un namespace y probar el bloqueo.", "evidencia": "Pruebas de denegación."},
+                {"s": 7, "titulo": "Cadena de suministro y firma de imágenes", "foco": "Impedir que un artefacto no verificado llegue a producción.", "practica": "Firmar y verificar una imagen en un pipeline local.", "evidencia": "Pipeline reproducible."},
+                {"s": 8, "titulo": "Serverless y secretos", "foco": "Gestionar identidad efímera y configuración sensible.", "practica": "Conectar una función a un secreto sin hardcodearlo.", "evidencia": "Configuración y prueba de rotación."},
+                {"s": 9, "titulo": "Telemetría cloud y detección", "foco": "Saber qué registra el proveedor y qué falta.", "practica": "Correlacionar CloudTrail/audit logs con un evento simulado.", "evidencia": "Línea temporal del evento."},
+                {"s": 10, "titulo": "IaC y policy as code", "foco": "Bloquear configuraciones inseguras antes del despliegue.", "practica": "Escribir una política que rechace un bucket público.", "evidencia": "Prueba de rechazo."},
+                {"s": 11, "titulo": "Respuesta a incidentes en cloud", "foco": "Contener sin destruir evidencia.", "practica": "Aislar una instancia comprometida y preservar logs.", "evidencia": "Runbook y evidencias."},
+                {"s": 12, "titulo": "Proyecto: entorno cloud endurecido", "foco": "Integrar identidad, red, imágenes y detección.", "practica": "Desplegar el entorno y ejecutar la batería de pruebas.", "evidencia": "Informe con límites y riesgos residuales."}
+              ]
+            },
+            {
+              "slug": "taller-cloud",
+              "titulo": "Taller 7: incidente cloud simulado",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Detectar, contener y documentar un compromiso simulado en un entorno de laboratorio.",
+              "entregable": "Runbook ejecutado + informe con evidencias y lecciones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anio": 5,
+      "titulo": "Investigación, forense y capstone",
+      "focus": "Producir conocimiento propio y demostrarlo con un proyecto defendible.",
+      "semestres": [
+        {
+          "semestre": 9,
+          "asignaturas": [
+            {
+              "slug": "forense-digital",
+              "titulo": "Forense digital y respuesta a incidentes",
+              "estado": "nuevo",
+              "semanas": 12,
+              "horas": 120,
+              "descripcion": "Adquirir, preservar y explicar evidencia sin contaminarla.",
+              "previos": ["redes-y-sistemas", "cloud-y-contenedores"],
+              "resultados": [
+                "Aplicar cadena de custodia y documentar cada acceso.",
+                "Reconstruir una línea temporal con artefactos de disco, memoria y red.",
+                "Redactar un informe pericial comprensible y limitado a la evidencia."
+              ],
+              "evaluacion": [
+                "Adquisición y custodia documentada (25 %).",
+                "Análisis de artefactos y línea temporal (45 %).",
+                "Informe pericial y defensa (30 %)."
+              ],
+              "fuentes": ["NIST SP 800-86", "RFC 3227", "SWGDE Best Practices"],
+              "unidades": [
+                {"s": 1, "titulo": "Principios y marco legal", "foco": "Delimitar qué se puede hacer y con qué autorización.", "practica": "Redactar la autorización y el alcance de un caso simulado.", "evidencia": "Documento firmado y límites."},
+                {"s": 2, "titulo": "Cadena de custodia", "foco": "Demostrar integridad de la evidencia en todo momento.", "practica": "Registrar hash y transferencias de una imagen propia.", "evidencia": "Formulario de custodia completo."},
+                {"s": 3, "titulo": "Adquisición de disco", "foco": "Elegir método y verificar la copia.", "practica": "Crear una imagen de una VM y comparar hashes.", "evidencia": "Imagen + verificación."},
+                {"s": 4, "titulo": "Memoria volátil", "foco": "Capturar lo que desaparece al apagar.", "practica": "Adquirir memoria de una VM y listar procesos.", "evidencia": "Volcado y análisis inicial."},
+                {"s": 5, "titulo": "Artefactos Windows", "foco": "Reconstruir ejecución y persistencia.", "practica": "Analizar Prefetch, eventos y servicios en un caso.", "evidencia": "Tabla de artefactos con interpretación."},
+                {"s": 6, "titulo": "Artefactos Linux", "foco": "Leer logs, unidades y rastros de acceso.", "practica": "Correlacionar auth.log, systemd y bash history.", "evidencia": "Cronología del host."},
+                {"s": 7, "titulo": "Red y logs centralizados", "foco": "Usar la red como fuente de verdad temporal.", "practica": "Cruzar NetFlow con logs de aplicación.", "evidencia": "Diagrama temporal de la conexión."},
+                {"s": 8, "titulo": "Malware: triaje sin ejecución", "foco": "Obtener indicadores con riesgo controlado.", "practica": "Analizar estáticamente una muestra de laboratorio.", "evidencia": "IOC y justificación."},
+                {"s": 9, "titulo": "Respuesta según NIST 800-61", "foco": "Ordenar detección, contención, erradicación y lecciones.", "practica": "Ejecutar un runbook sobre un incidente simulado.", "evidencia": "Registro de fases y decisiones."},
+                {"s": 10, "titulo": "Contención y erradicación", "foco": "Actuar sin destruir evidencia ni ampliar el daño.", "practica": "Aislar el host y preservar artefactos.", "evidencia": "Pruebas de aislamiento."},
+                {"s": 11, "titulo": "Informe pericial", "foco": "Separar hechos, inferencias y opiniones.", "practica": "Redactar conclusiones trazables a evidencia.", "evidencia": "Informe con anexos."},
+                {"s": 12, "titulo": "Proyecto: caso completo", "foco": "Integrar adquisición, análisis y defensa.", "practica": "Resolver un caso simulado de principio a fin.", "evidencia": "Expediente y presentación."}
+              ]
+            },
+            {
+              "slug": "taller-forense",
+              "titulo": "Taller 8: caso forense integral",
+              "tipo": "taller",
+              "semanas": 4,
+              "horas": 40,
+              "descripcion": "Caso con artefactos sembrados, cadena de custodia y defensa oral.",
+              "entregable": "Expediente pericial + defensa de 10 minutos."
+            }
+          ]
+        },
+        {
+          "semestre": 10,
+          "asignaturas": [
+            {
+              "slug": "investigacion-y-capstone",
+              "titulo": "Investigación aplicada y capstone",
+              "estado": "nuevo",
+              "semanas": 12,
+              "horas": 180,
+              "descripcion": "Método, ética y ejecución de un proyecto propio con resultados verificables.",
+              "previos": ["todos los anteriores"],
+              "resultados": [
+                "Formular una pregunta de investigación acotada y medible.",
+                "Diseñar un experimento reproducible con criterios de validez.",
+                "Defender resultados, límites y trabajo futuro ante pares."
+              ],
+              "evaluacion": [
+                "Propuesta y revisión de literatura (20 %).",
+                "Ejecución y reproducibilidad (40 %).",
+                "Memoria, defensa y artefacto público (40 %)."
+              ],
+              "fuentes": ["NIST SP 800-160v1", "ACM Code of Ethics", "The Craft of Research"],
+              "unidades": [
+                {"s": 1, "titulo": "De la intuición a la pregunta", "foco": "Convertir una inquietud en algo comprobable.", "practica": "Escribir pregunta, hipótesis y criterio de falsación.", "evidencia": "Propuesta de una página."},
+                {"s": 2, "titulo": "Revisión de literatura", "foco": "Situar el trabajo sin repetir lo ya resuelto.", "practica": "Revisar 15 fuentes primarias y sintetizar.", "evidencia": "Matriz de literatura."},
+                {"s": 3, "titulo": "Diseño experimental", "foco": "Controlar variables y evitar conclusiones infladas.", "practica": "Definir condiciones, métricas y línea base.", "evidencia": "Protocolo reproducible."},
+                {"s": 4, "titulo": "Métricas y estadística honesta", "foco": "Elegir medidas que no favorezcan el resultado deseado.", "practica": "Calcular intervalos y tamaño de muestra.", "evidencia": "Análisis con supuestos declarados."},
+                {"s": 5, "titulo": "Ética, consentimiento y datos", "foco": "Minimizar datos y proteger a las personas.", "practica": "Aplicar un protocolo de anonimización a un dataset propio.", "evidencia": "Evaluación de riesgo ético."},
+                {"s": 6, "titulo": "Reproducibilidad", "foco": "Permitir que otra persona obtenga lo mismo.", "practica": "Empaquetar entorno, datos y comandos.", "evidencia": "Reproducción en limpio."},
+                {"s": 7, "titulo": "Redacción técnica", "foco": "Escribir para que se pueda verificar.", "practica": "Redactar método y resultados con trazabilidad.", "evidencia": "Borrador revisado."},
+                {"s": 8, "titulo": "Amenazas a la validez", "foco": "Reconocer qué no permite afirmar el estudio.", "practica": "Listar sesgos y límites del propio trabajo.", "evidencia": "Sección de limitaciones."},
+                {"s": 9, "titulo": "Capstone: alcance y plan", "foco": "Comprometer un entregable realista.", "practica": "Definir hitos, riesgos y criterios de éxito.", "evidencia": "Plan aprobado."},
+                {"s": 10, "titulo": "Capstone: ejecución", "foco": "Producir el artefacto y medir.", "practica": "Construir, medir y registrar decisiones.", "evidencia": "Repositorio y bitácora."},
+                {"s": 11, "titulo": "Defensa y revisión por pares", "foco": "Sostener el trabajo ante preguntas difíciles.", "practica": "Presentar 15 minutos y responder objeciones.", "evidencia": "Grabación y acta de revisión."},
+                {"s": 12, "titulo": "Publicación y portafolio", "foco": "Dejar el trabajo utilizable por otros.", "practica": "Publicar memoria, código y límites.", "evidencia": "Enlace público verificado."}
+              ]
+            },
+            {
+              "slug": "capstone",
+              "titulo": "Capstone final: proyecto y defensa pública",
+              "tipo": "capstone",
+              "semanas": 6,
+              "horas": 180,
+              "descripcion": "Proyecto integrador con alcance firmado, métricas, artefacto funcional y defensa.",
+              "entregable": "Producto desplegado + memoria + defensa + límites declarados."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

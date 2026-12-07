@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-17
+titulo: Seguridad de aplicaciones y DevSecOps
+year: 4
+semester: 8
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 17: Seguridad de aplicaciones y DevSecOps
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 17 de 20

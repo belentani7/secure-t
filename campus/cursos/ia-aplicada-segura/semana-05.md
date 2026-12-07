@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-05
+titulo: Pipeline MLOps seguro
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Diseñar un pipeline MLOps donde la seguridad es un requisito del ciclo de vida","Versionar datos, código y modelo con firma criptográfica","Implementar gates de promoción con validación automática","Registrar el linaje de predicciones para auditoría responsable"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 5: Pipeline MLOps seguro
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 5 de 20

@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-06
+titulo: Analisis de impacto en el negocio y BCP
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 6: Analisis de impacto en el negocio y BCP
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 6 de 20

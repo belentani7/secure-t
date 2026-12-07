@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-04
+titulo: Laboratorio final: máquina vulnerable + informe
+year: 3
+semester: 5
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Ejecutar un pentest completo de recon a reporte sobre una máquina vulnerable","Usar nmap, nikto y herramientas de explotación en entorno local autorizado","Puntuar hallazgos con CVSS 3.1 y mapearlos a ATT&CK","Escribir un informe con resumen ejecutivo y detalle técnico reproducible"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 4: Laboratorio final: máquina vulnerable + informe
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 4 de 20

@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-16
+titulo: Despliegue seguro: on-prem y cloud
+year: 5
+semester: 10
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 16: Despliegue seguro: on-prem y cloud
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 16 de 20

@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-13
+titulo: Herramientas GRC y automatizacion
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 13: Herramientas GRC y automatizacion
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 13 de 20

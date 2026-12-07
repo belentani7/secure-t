@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-06
+titulo: Modelado de amenazas y arboles de ataque
+year: 3
+semester: 5
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 6: Modelado de amenazas y arboles de ataque
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 6 de 20

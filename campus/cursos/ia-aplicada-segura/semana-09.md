@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-09
+titulo: ML que preserva privacidad
+year: 5
+semester: 9
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 9: ML que preserva privacidad
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 9 de 20

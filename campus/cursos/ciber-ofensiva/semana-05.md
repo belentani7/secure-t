@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-05
+titulo: Reconocimiento avanzado y OSINT
+year: 3
+semester: 5
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 5: Reconocimiento avanzado y OSINT
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 5 de 20

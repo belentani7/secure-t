@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-01
+titulo: Fundamentos: triada CIA y controles
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Explicar la triada CIA y aplicarla a la clasificación de activos","Distinguir controles preventivos, detectivos y correctivos","Clasificar activos por impacto en confidencialidad, integridad y disponibilidad","Mapear controles a las funciones del NIST CSF"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 1: Fundamentos: triada CIA y controles
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 1 de 20

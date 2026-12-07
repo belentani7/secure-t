@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-15
+titulo: Gestion de identidades y acceso (IAM)
+year: 4
+semester: 8
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 15: Gestion de identidades y acceso (IAM)
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 15 de 20

@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-18
+titulo: Respuesta a incidentes en sistemas de IA
+year: 5
+semester: 10
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 18: Respuesta a incidentes en sistemas de IA
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 18 de 20

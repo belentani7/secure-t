@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-14
+titulo: Notificacion de incidentes y reporte regulatorio
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 14: Notificacion de incidentes y reporte regulatorio
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 14 de 20

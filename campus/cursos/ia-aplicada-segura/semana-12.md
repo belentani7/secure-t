@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-12
+titulo: Seguridad de RAG y hardening de recuperacion
+year: 5
+semester: 10
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 12: Seguridad de RAG y hardening de recuperacion
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 12 de 20

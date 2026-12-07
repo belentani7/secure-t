@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-04
+titulo: El expediente de compliance
+year: 4
+semester: 7
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Producir un expediente de compliance con evidencia verificable por artefacto","Construir la cadena afirmación → artefacto → verificación","Preparar una auditoría interna con checklist y hallazgos documentados","Presentar y defender el expediente como evaluación final del curso"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 4: El expediente de compliance
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 4 de 20

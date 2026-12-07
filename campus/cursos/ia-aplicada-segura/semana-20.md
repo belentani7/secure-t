@@ -1,3 +1,20 @@
+---
+id: ia-aplicada-segura-20
+titulo: Capstone: Sistema ML seguro end-to-end
+year: 5
+semester: 10
+module: ia-aplicada-segura
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 20: Capstone: Sistema ML seguro end-to-end
 
 Curso: [Inteligencia Artificial Aplicada y Segura](../syllabus.md) · Semana 20 de 20

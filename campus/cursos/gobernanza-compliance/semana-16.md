@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-16
+titulo: Compliance en cloud y responsabilidad compartida
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 16: Compliance en cloud y responsabilidad compartida
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 16 de 20

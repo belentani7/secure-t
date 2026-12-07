@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-10
+titulo: Analisis de trafico de red con Zeek/Suricata
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 10: Analisis de trafico de red con Zeek/Suricata
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 10 de 20

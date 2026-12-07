@@ -1,3 +1,20 @@
+---
+id: gobernanza-compliance-17
+titulo: Metricas y reporte al consejo
+year: 4
+semester: 8
+module: gobernanza-compliance
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 17: Metricas y reporte al consejo
 
 Curso: [Gobernanza y Compliance Digital](../syllabus.md) · Semana 17 de 20

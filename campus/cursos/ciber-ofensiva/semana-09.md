@@ -1,3 +1,20 @@
+---
+id: ciber-ofensiva-09
+titulo: Explotacion de red y servicios
+year: 3
+semester: 5
+module: ciber-ofensiva
+prerequisites: []
+objectives: ["Contenido de la semana (ver material completa)"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 9: Explotacion de red y servicios
 
 Curso: [Ciberseguridad Ofensiva: Pensar como Atacante](../syllabus.md) · Semana 9 de 20

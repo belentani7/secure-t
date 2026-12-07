@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-04
+titulo: Hardening y continuidad
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Aplicar CIS Benchmarks nivel 1 para endurecer un servidor Linux","Verificar hardening con checklist de evidencia antes/después","Implementar estrategia de backup 3-2-1 con prueba de restauración","Diseñar un plan básico de continuidad de negocio"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 4: Hardening y continuidad
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 4 de 20

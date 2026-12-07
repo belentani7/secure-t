@@ -1,3 +1,20 @@
+---
+id: ciber-defensiva-03
+titulo: Respuesta a incidentes (NIST 800-61)
+year: 4
+semester: 7
+module: ciber-defensiva
+prerequisites: []
+objectives: ["Ejecutar las 6 fases del ciclo de respuesta a incidentes NIST 800-61","Desarrollar playbooks para ransomware, phishing y cuenta comprometida","Clasificar indicadores de compromiso (IoC) por tipo y fuente","Documentar un incidente con cronología y lecciones aprendidas"]
+nice_roles: []
+cis_controls: []
+attack_techniques: []
+owasp_items: []
+nist_csf: []
+quiz_count: 0
+estado: published
+idiomas: ["es"]
+---
 # Semana 3: Respuesta a incidentes (NIST 800-61)
 
 Curso: [Ciberseguridad Defensiva: Operar como SOC](../syllabus.md) · Semana 3 de 20

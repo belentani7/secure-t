@@ -1,0 +1,33 @@
+{
+  "platform": "secure-t",
+  "cursos": [
+    {
+      "id": "ciber-defensiva",
+      "titulo": "Ciberseguridad Defensiva: Operar como SOC",
+      "nivel": "universitario",
+      "horas": 60,
+      "url": "campus/full/itinerarios/cursos/ciber-defensiva/index.html"
+    },
+    {
+      "id": "ciber-ofensiva",
+      "titulo": "Ciberseguridad Ofensiva: Pensar como Atacante",
+      "nivel": "universitario",
+      "horas": 60,
+      "url": "campus/full/itinerarios/cursos/ciber-ofensiva/index.html"
+    },
+    {
+      "id": "ia-aplicada-segura",
+      "titulo": "Inteligencia Artificial Aplicada y Segura",
+      "nivel": "universitario",
+      "horas": 48,
+      "url": "campus/full/itinerarios/cursos/ia-aplicada-segura/index.html"
+    },
+    {
+      "id": "gobernanza-compliance",
+      "titulo": "Gobernanza y Compliance Digital",
+      "nivel": "universitario",
+      "horas": 40,
+      "url": "campus/full/itinerarios/cursos/gobernanza-compliance/index.html"
+    }
+  ]
+}
