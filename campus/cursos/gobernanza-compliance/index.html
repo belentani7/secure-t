@@ -94,7 +94,9 @@
 
     .sem-nav a:hover { text-decoration: underline; }
 
-  </style>
+  @media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}</style>
   <link rel="stylesheet" href="../../../ui/experience.css">
 
 <meta name="theme-color" content="#0b0b0f">

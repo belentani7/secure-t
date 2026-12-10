@@ -23,7 +23,9 @@
   .url a { color: #0e6e5a; text-decoration: none; }
   .url a:hover { text-decoration: underline; }
   a { color: #0e6e5a; }
-</style>
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}</style>
 </head>
 <body>
 <div class="container">
