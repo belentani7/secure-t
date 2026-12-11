@@ -71,7 +71,20 @@ function normalize(value) {
   return Object.fromEntries(Object.entries(value).filter(([id, done]) => VALID_IDS.has(id) && done === true));
 }
 function parseState(raw) { try { return normalize(JSON.parse(raw || "{}")); } catch (_) { return {}; } }
+const MAX_IMPORT_BYTES = 256 * 1024;
+function parseImportedProgress(raw) {
+  if (new TextEncoder().encode(raw).byteLength > MAX_IMPORT_BYTES) throw new Error("size");
+  let value = JSON.parse(raw);
+  if (value && typeof value === "object" && !Array.isArray(value) && Object.hasOwn(value, "estado")) {
+    if (value.version !== 1 || Object.keys(value).some(key => !["version", "estado", "token"].includes(key))) throw new Error("version");
+    value = value.estado;
+  }
+  if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("schema");
+  if (Object.entries(value).some(([id, done]) => !VALID_IDS.has(id) || typeof done !== "boolean")) throw new Error("values");
+  return normalize(value);
+}
 let estado = parseState(read(KEY, "{}"));
+let importRevision = 0;
 
 // Token anónimo local (nunca se envía a ningún sitio); no bloquea el uso sin almacenamiento.
 let token = read("stt-token", "");
@@ -133,35 +146,40 @@ function pintar() {
 pintar();
 
 document.getElementById("exportar").onclick = () => {
-  const blob = new Blob([JSON.stringify({version: 1, token, estado}, null, 2)], {type: "application/json"});
+  const blob = new Blob([JSON.stringify({version: 1, estado}, null, 2)], {type: "application/json"});
   const url = URL.createObjectURL(blob);
   const a = Object.assign(document.createElement("a"), {href: url, download: "progreso-secure-t.json"});
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 0);
-  announce("Progreso exportado: solo avance y token anónimo.");
+  announce("Progreso exportado: solo avance, sin identificador del navegador.");
 };
 document.getElementById("importar").onclick = () => {
+  const revision = ++importRevision;
   const inp = Object.assign(document.createElement("input"), {type: "file", accept: ".json"});
   inp.onchange = async () => {
     const file = inp.files && inp.files[0];
-    if (!file || file.size > 1024 * 1024) { announce("Archivo no válido o demasiado grande (máximo 1 MiB).", true); return; }
+    if (!file || revision !== importRevision) return;
+    if (file.size > MAX_IMPORT_BYTES) { announce("Archivo demasiado grande (máximo 256 KiB).", true); return; }
     try {
-      const d = JSON.parse(await file.text());
-      if (!d || typeof d !== "object" || (d.version !== undefined && d.version !== 1) || !d.estado || typeof d.estado !== "object" || Array.isArray(d.estado)) throw new Error("schema");
-      const imported = normalize(d.estado);
-      if (Object.keys(d.estado).some(id => !VALID_IDS.has(id) || d.estado[id] !== true)) throw new Error("values");
-      estado = imported;
-      if (typeof d.token === "string" && /^(?:anon-[a-z0-9-]{8,}|[0-9a-f]{8}-[0-9a-f-]{27,})$/i.test(d.token)) {
-        token = d.token; write("stt-token", token);
-        document.getElementById("token").textContent = "token anónimo: " + token;
-      }
-      guardar("Progreso importado y validado.");
-    } catch (_) { announce("No se pudo importar: usa un JSON de progreso válido.", true); }
+      const raw = await file.text();
+      if (revision !== importRevision) return;
+      const imported = parseImportedProgress(raw);
+      estado = {...estado, ...imported};
+      guardar("Progreso importado sin eliminar avances existentes.");
+    } catch (_) {
+      if (revision === importRevision) announce("No se pudo importar: usa un JSON de progreso válido.", true);
+    }
   };
   inp.click();
 };
+window.addEventListener("storage", event => {
+  if (event.key === KEY || event.key === null) {
+    estado = parseState(event.newValue);
+    pintar();
+  }
+});
 document.getElementById("reset").onclick = () => {
-  if (confirm("¿Borrar todo el progreso de este navegador?")) { estado = {}; guardar("Progreso reiniciado."); }
+  if (confirm("¿Borrar todo el progreso de este navegador?")) { ++importRevision; estado = {}; guardar("Progreso reiniciado."); }
 };
 </script>
 </body>
