@@ -1,8 +1,10 @@
 {
   "name": "secure-t",
-  "version": "0.2.0",
+  "version": "2.0.0",
   "private": false,
   "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.0",
   "scripts": {
     "dev": "node scripts/generate-campus-data.mjs && node scripts/sync-campus.mjs && vite",
     "campus:data": "node scripts/generate-campus-data.mjs",
@@ -10,8 +12,21 @@
     "build": "node scripts/generate-campus-data.mjs && node scripts/sync-campus.mjs && vite build",
     "start": "tsx index.ts",
     "test": "node scripts/generate-campus-data.mjs && vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
     "typecheck": "node scripts/generate-campus-data.mjs && tsc --noEmit",
-    "quality:check": "npm run typecheck && node --test tests/*.test.mjs && npm test && npm run build && node scripts/verify-bundle.mjs"
+    "lint": "eslint . --ext ts,tsx",
+    "lint:fix": "eslint . --ext ts,tsx --fix",
+    "quality:check": "pnpm run typecheck && pnpm run lint && pnpm run test && pnpm run build && node scripts/verify-bundle.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:push": "echo 'Using SQLite - no push needed'",
+    "db:generate": "echo 'Using SQLite - no generate needed'",
+    "db:migrate": "echo 'Using SQLite - no migrate needed'",
+    "prepare": "husky install",
+    "precommit": "lint-staged"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.20",
@@ -48,9 +63,9 @@
     "input-otp": "^1.5.0",
     "lucide-react": "^1.49.0",
     "next-themes": "^0.4.6",
-    "react": "^19.3.0",
+    "react": "^19.0.0",
     "react-day-picker": "^9.14.0",
-    "react-dom": "^19.3.0",
+    "react-dom": "^19.0.0",
     "react-hook-form": "^7.89.0",
     "react-resizable-panels": "^3.0.6",
     "recharts": "^2.15.4",
@@ -60,24 +75,65 @@
     "vaul": "^1.1.2",
     "wouter": "^3.12.0"
   },
-  "packageManager": "pnpm@11.25.0",
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
     "@types/express": "^4.17.21",
     "@types/google.maps": "^3.66.4",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.1.1",
+    "eslint": "^9.10.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.0",
+    "husky": "^9.1.0",
+    "lint-staged": "^15.2.0",
+    "prettier": "^3.3.0",
+    "prettier-plugin-tailwindcss": "^0.6.0",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
-    "typescript": "^5.6.3",
+    "typescript": "^5.6.0",
     "vite": "^8.3.3",
-    "vitest": "^5.0.3"
+    "vitest": "^2.1.0",
+    "@vitest/coverage-v8": "^2.1.0",
+    "@playwright/test": "^1.47.0",
+    "jsdom": "^25.0.0"
   },
-  "homepage": "https://secure-t.vercel.app",
-  "license": "MIT",
+  "pnpm": {
+    "overrides": {
+      "react": "^19.0.0",
+      "react-dom": "^19.0.0",
+      "@types/react": "^19.0.0",
+      "@types/react-dom": "^19.0.0"
+    }
+  },
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
-  }
+    "node": ">=22.0.0"
+  },
+  "author": "Pedro Marcos Santos Belentani (BELENTANI)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/belentani/secure-t"
+  },
+  "bugs": {
+    "url": "https://github.com/belentani/secure-t/issues"
+  },
+  "homepage": "https://secure-t.belentani.dev",
+  "description": "SECURE-T — Cybersecurity education platform & campus. React 19 + Vite 8 + TypeScript + Tailwind CSS 4 + Express + SQLite. 4 programs, 80 weeks, 32 resources. Defensive security triage, credentials, progress tracking.",
+  "keywords": [
+    "cybersecurity",
+    "education",
+    "defensive-security",
+    "triage",
+    "campus",
+    "learning-platform",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "express",
+    "sqlite",
+    "belentani",
+    "noiacore"
+  ]
 }
