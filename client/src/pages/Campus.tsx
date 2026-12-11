@@ -88,12 +88,22 @@ const DECISION_CASES = [
   { title: "Datos de laboratorio", context: "Un alumno quiere usar datos reales de clientes para practicar un ejercicio de análisis de registros.", options: ["Publicar los registros sin cambios", "Compartirlos mediante una cuenta personal", "Usar datos sintéticos o un conjunto autorizado y minimizado"], correct: 2, explanation: "Minimiza datos y trabaja con conjuntos sintéticos o explícitamente autorizados. La formación no justifica exponer datos personales." },
 ] as const;
 
+
+const DECISION_TRANSLATIONS = {"pt":[["E-mail de identidade duvidosa","Uma mensagem simulada pede a uma funcionária que valide a conta por um link fora do domínio da organização.",["Abrir o link para confirmar","Reportar a mensagem e verificar por um canal independente","Reencaminhar o link para toda a equipe"],"Verifique por um canal conhecido e informe a equipe responsável. Não visite nem distribua links suspeitos."],["Acesso incomum","Um registro sintético mostra acesso de um dispositivo desconhecido após várias tentativas malsucedidas.",["Preservar os registros, verificar com o usuário e escalar conforme o procedimento","Apagar os registros","Ignorar o evento porque o acesso foi bem-sucedido"],"Preserve as evidências, valide o contexto e acione o procedimento de resposta. Um acesso bem-sucedido não comprova legitimidade."],["Arquivo compartilhado","Um documento interno fictício está acessível a qualquer pessoa com o link, embora devesse estar restrito a uma equipe.",["Divulgar o link para descobrir quem o abriu","Apagar todos os documentos da equipe","Restringir o acesso ao grupo autorizado e revisar o alcance da exposição"],"Aplique o menor privilégio, preserve os registros disponíveis e comunique a possível exposição ao responsável."],["Atualização de segurança","Uma aplicação interna de demonstração tem uma correção disponível, um ambiente de testes e um procedimento de reversão.",["Testar a atualização, verificar o resultado e implantar conforme o procedimento","Desativar permanentemente as atualizações","Atualizar sem backup ou possibilidade de recuperação"],"Valide a correção em ambiente controlado e implante com medidas de recuperação. Priorize conforme o risco."],["Backup","Existe uma cópia de dados sintéticos, mas ninguém verificou se ela pode ser restaurada.",["Considerar a recuperação garantida","Restaurar uma cópia em ambiente isolado e verificar a integridade","Apagar a cópia anterior antes de verificar"],"Um backup demonstra sua utilidade quando pode ser restaurado e sua integridade verificada."],["Dados de laboratório","Um estudante quer usar dados reais de clientes em um exercício de análise de registros.",["Publicar os registros sem alterações","Compartilhá-los por uma conta pessoal","Usar dados sintéticos ou um conjunto autorizado e minimizado"],"Minimize dados e use conjuntos sintéticos ou expressamente autorizados. A formação não justifica expor dados pessoais."]],"en":[["Suspicious identity email","A simulated message asks an employee to validate their account through a link outside the organization's domain.",["Open the link to confirm","Report the message and verify through an independent channel","Forward the link to the entire staff"],"Verify through a known channel and report to the responsible team. Do not visit or distribute suspicious links."],["Unusual access","A synthetic log shows access from an unknown device after several failed attempts.",["Preserve logs, verify with the user and escalate according to procedure","Delete the logs","Ignore the event because access succeeded"],"Preserve evidence, validate context and activate the response procedure. Successful access does not prove legitimacy."],["Shared file","A fictional internal document is accessible to anyone with the link, although only one team should see it.",["Distribute the link to find out who opened it","Delete every team document","Restrict access to the authorized group and review the scope of exposure"],"Apply least privilege, preserve available access logs and report potential exposure to the responsible party."],["Security update","A demonstration application has a security fix, a test environment and a rollback procedure.",["Test the update, verify the result and deploy according to procedure","Permanently disable updates","Update without a backup or recovery option"],"Validate the patch in a controlled environment and deploy with recovery measures. Prioritize based on risk."],["Backup","A backup of synthetic data exists, but nobody has checked whether it can be restored.",["Assume recovery is guaranteed","Restore a copy in an isolated environment and verify integrity","Delete the older backup before verification"],"A backup proves useful when restoration and data integrity can be verified."],["Lab data","A student wants to use real customer data for a log analysis exercise.",["Publish the logs unchanged","Share them through a personal account","Use synthetic data or an authorized, minimized dataset"],"Minimize data and use synthetic or explicitly authorized datasets. Training does not justify exposing personal data."]]} as const;
+const DECISION_LABELS = {"es":["Laboratorio de decisiones","Decisiones de defensa digital","Seis situaciones ficticias de seguridad. Practica decisiones de contención, privacidad y recuperación sin acceder a sistemas reales.","Casos respondidos","Aciertos","Resultado","Evaluación de práctica, no certificación. Tu resultado se conserva durante esta sesión.","Repetir laboratorio","CASO","¿Qué acción es más adecuada?","respuesta recomendada","revisar","Correcto.","Revisa esta decisión.","Ver resultado","Siguiente caso"],"pt":["Laboratório de decisões","Decisões de defesa digital","Seis situações fictícias de segurança. Pratique contenção, privacidade e recuperação sem acessar sistemas reais.","Casos respondidos","Acertos","Resultado","Avaliação de prática, não certificação. Seu resultado permanece nesta sessão.","Repetir laboratório","CASO","Qual ação é mais adequada?","resposta recomendada","revisar","Correto.","Revise esta decisão.","Ver resultado","Próximo caso"],"en":["Decision laboratory","Digital defense decisions","Six fictional security situations. Practice containment, privacy and recovery without accessing real systems.","Cases answered","Correct answers","Result","Practice assessment, not certification. Your result remains available during this session.","Repeat laboratory","CASE","Which action is most appropriate?","recommended answer","review","Correct.","Review this decision.","View result","Next case"]} as const;
 function DecisionLab() {
+  const { lang } = useTranslation();
+  const [selectedLanguage, setSelectedLanguage] = useState<"es" | "pt" | "en" | null>(null);
+  const language = selectedLanguage ?? (lang === "pt" || lang === "en" ? lang : "es");
+  const copy = DECISION_LABELS[language];
   const [step, setStep] = useState(0);
   const [choice, setChoice] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   const finished = step >= DECISION_CASES.length;
-  const scenario = DECISION_CASES[Math.min(step, DECISION_CASES.length - 1)];
+  const idx = Math.min(step, DECISION_CASES.length - 1);
+  const original = DECISION_CASES[idx];
+  const translated = language === "es" ? null : DECISION_TRANSLATIONS[language][idx];
+  const scenario = translated ? { title: translated[0], context: translated[1], options: translated[2], explanation: translated[3], correct: original.correct } : original;
   function answer(value: number) {
     if (choice !== null || finished) return;
     setChoice(value);
@@ -101,31 +111,32 @@ function DecisionLab() {
   }
   function restart() { setStep(0); setChoice(null); setScore(0); }
   return (
-    <section id="decision-lab" lang="es" aria-labelledby="decision-lab-title" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-16 lg:px-8">
+    <section id="decision-lab" lang={language} aria-labelledby="decision-lab-title" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-16 lg:px-8">
       <div className="overflow-hidden rounded-[28px] border border-[#b8f36b]/25 bg-gradient-to-br from-[#172d30] to-[#071016] p-5 shadow-xl sm:p-10">
-        <p className="font-mono text-xs uppercase tracking-widest text-[#b8f36b]">Secure T / Decision laboratory</p>
-        <h2 id="decision-lab-title" className="mt-3 font-display text-3xl font-bold sm:text-5xl">Decisiones de defensa digital</h2>
-        <p className="mt-4 max-w-2xl text-white/75">Seis situaciones ficticias de seguridad. Practica decisiones de contención, privacidad y recuperación sin acceder a sistemas reales.</p>
+        <p className="font-mono text-xs uppercase tracking-widest text-[#b8f36b]">Secure T / {copy[0]}</p>
+        <h2 id="decision-lab-title" className="mt-3 font-display text-3xl font-bold sm:text-5xl">{copy[1]}</h2>
+        <p className="mt-4 max-w-2xl text-white/75">{copy[2]}</p>
+        <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Português / Español / English">{(["pt", "es", "en"] as const).map(value => <button key={value} type="button" lang={value} aria-pressed={language === value} onClick={() => setSelectedLanguage(value)} className={"rounded-lg border px-3 py-2 text-sm " + (language === value ? "border-[#b8f36b] text-[#b8f36b]" : "border-white/20")}>{({pt:"Português",es:"Español",en:"English"})[value]}</button>)}</div>
         <div className="mt-7 flex flex-wrap items-center justify-between gap-3 text-sm text-white/80">
-          <span>Casos respondidos: {finished ? DECISION_CASES.length : step + Number(choice !== null)} / {DECISION_CASES.length}</span>
-          <span>Aciertos: {score}</span>
+          <span>{copy[3]}: {finished ? DECISION_CASES.length : step + Number(choice !== null)} / {DECISION_CASES.length}</span>
+          <span>{copy[4]}: {score}</span>
         </div>
-        <progress aria-label="Casos respondidos" max={DECISION_CASES.length} value={finished ? DECISION_CASES.length : step + Number(choice !== null)} className="mt-2 h-2 w-full accent-[#b8f36b]" />
+        <progress aria-label={copy[3]} max={DECISION_CASES.length} value={finished ? DECISION_CASES.length : step + Number(choice !== null)} className="mt-2 h-2 w-full accent-[#b8f36b]" />
         {finished ? <div className="mt-8 rounded-2xl border border-white/15 bg-black/20 p-6">
-          <h3 className="text-2xl font-bold">Resultado: {score} / {DECISION_CASES.length}</h3>
-          <p className="mt-3 text-white/75">Evaluación de práctica, no certificación. Tu resultado se conserva durante esta sesión.</p>
-          <button type="button" onClick={restart} className="mt-5 min-h-12 rounded-xl bg-[#b8f36b] px-5 py-3 font-bold text-[#071016]">Repetir laboratorio</button>
+          <h3 className="text-2xl font-bold">{copy[5]}: {score} / {DECISION_CASES.length}</h3>
+          <p className="mt-3 text-white/75">{copy[6]}</p>
+          <button type="button" onClick={restart} className="mt-5 min-h-12 rounded-xl bg-[#b8f36b] px-5 py-3 font-bold text-[#071016]">{copy[7]}</button>
         </div> : <div className="mt-8 grid gap-6 lg:grid-cols-[.85fr_1.15fr]">
           <article className="rounded-2xl border border-white/15 bg-black/20 p-5">
-            <p className="font-mono text-xs text-[#b8f36b]">CASO {String(step + 1).padStart(2, "0")}</p>
+            <p className="font-mono text-xs text-[#b8f36b]">{copy[8]} {String(step + 1).padStart(2, "0")}</p>
             <h3 className="mt-3 text-2xl font-semibold">{scenario.title}</h3>
             <p className="mt-3 leading-relaxed text-white/80">{scenario.context}</p>
           </article>
           <div className="grid gap-3">
-            <p className="font-semibold">¿Qué acción es más adecuada?</p>
-            {scenario.options.map((option, i) => <button key={option} type="button" disabled={choice !== null} onClick={() => answer(i)} className={"min-h-12 rounded-xl border p-4 text-left " + (choice !== null && i === scenario.correct ? "border-[#b8f36b] bg-[#b8f36b]/10" : choice === i ? "border-red-400 bg-red-500/10" : "border-white/20 bg-white/5 hover:border-white/50")}>{option}{choice !== null && i === scenario.correct ? " — respuesta recomendada" : choice === i ? " — revisar" : ""}</button>)}
-            {choice !== null && <div role="status" className="rounded-xl border border-white/15 bg-black/20 p-4"><strong>{choice === scenario.correct ? "Correcto." : "Revisa esta decisión."}</strong><p className="mt-2 text-white/80">{scenario.explanation}</p></div>}
-            {choice !== null && <button type="button" onClick={() => {setStep(s => s + 1);setChoice(null);}} className="min-h-12 rounded-xl bg-[#b8f36b] px-5 py-3 font-bold text-[#071016]">{step === DECISION_CASES.length - 1 ? "Ver resultado" : "Siguiente caso"}</button>}
+            <p className="font-semibold">{copy[9]}</p>
+            {scenario.options.map((option, i) => <button key={option} type="button" disabled={choice !== null} onClick={() => answer(i)} className={"min-h-12 rounded-xl border p-4 text-left " + (choice !== null && i === scenario.correct ? "border-[#b8f36b] bg-[#b8f36b]/10" : choice === i ? "border-red-400 bg-red-500/10" : "border-white/20 bg-white/5 hover:border-white/50")}>{option}{choice !== null && i === scenario.correct ? ` — ${copy[10]}` : choice === i ? ` — ${copy[11]}` : ""}</button>)}
+            {choice !== null && <div role="status" className="rounded-xl border border-white/15 bg-black/20 p-4"><strong>{choice === scenario.correct ? copy[12] : copy[13]}</strong><p className="mt-2 text-white/80">{scenario.explanation}</p></div>}
+            {choice !== null && <button type="button" onClick={() => {setStep(s => s + 1);setChoice(null);}} className="min-h-12 rounded-xl bg-[#b8f36b] px-5 py-3 font-bold text-[#071016]">{step === DECISION_CASES.length - 1 ? copy[14] : copy[15]}</button>}
           </div>
         </div>}
       </div>
