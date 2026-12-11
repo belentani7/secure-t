@@ -28,3 +28,12 @@ regexes = [
   '''^belentani-cv-studio:cv:v[0-9]+$''',
   '''^manosabiertas\.ruta\.v1$'''
 ]
+
+# Histórico: exportação de chat removida do HEAD (commit d54fd99); a chave
+# Google embutida segue pendente de rotação (AGENTS.md §14.2). Fingerprints
+# exatos para não mascarar novos vazamentos no mesmo caminho.
+[[allowlists]]
+description = "JWT histórico em exportação de chat já removida do HEAD (chave pendente de rotação)"
+commits = [
+  '''d54fd9996565e007251796176029d293f6d4bb7d'''
+]

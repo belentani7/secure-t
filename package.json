@@ -17,15 +17,15 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "typecheck": "node scripts/generate-campus-data.mjs && tsc --noEmit",
-    "lint": "eslint . --ext ts,tsx",
-    "lint:fix": "eslint . --ext ts,tsx --fix",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "quality:check": "pnpm run typecheck && pnpm run lint && pnpm run test && pnpm run build && node scripts/verify-bundle.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "db:push": "echo 'Using SQLite - no push needed'",
     "db:generate": "echo 'Using SQLite - no generate needed'",
     "db:migrate": "echo 'Using SQLite - no migrate needed'",
-    "prepare": "husky install",
+    "prepare": "husky",
     "precommit": "lint-staged"
   },
   "dependencies": {
@@ -76,6 +76,8 @@
     "wouter": "^3.12.0"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.47.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/express": "^4.17.21",
     "@types/google.maps": "^3.66.4",
@@ -83,21 +85,22 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.1.1",
+    "@vitest/coverage-v8": "^2.1.0",
     "eslint": "^9.10.0",
     "eslint-plugin-react-hooks": "^5.0.0",
     "eslint-plugin-react-refresh": "^0.4.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.0",
+    "jsdom": "^25.0.0",
     "lint-staged": "^15.2.0",
     "prettier": "^3.3.0",
     "prettier-plugin-tailwindcss": "^0.6.0",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5.6.0",
+    "typescript-eslint": "^8.75.0",
     "vite": "^8.3.3",
-    "vitest": "^2.1.0",
-    "@vitest/coverage-v8": "^2.1.0",
-    "@playwright/test": "^1.47.0",
-    "jsdom": "^25.0.0"
+    "vitest": "^2.1.0"
   },
   "pnpm": {
     "overrides": {

@@ -115,7 +115,7 @@ class SonicLock {
 
   private async initAudioContext() {
     try {
-      this.audioContext = new (window.AudioContext || (window as any).webkitAudioContext)();
+      this.audioContext = new (window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext)();
       this.masterGain = this.audioContext.createGain();
       this.masterGain.gain.value = 0.3;
       this.masterGain.connect(this.audioContext.destination);
@@ -187,7 +187,7 @@ class SonicLock {
     if (!this.audioContext || !this.masterGain) return;
 
     const now = this.audioContext.currentTime;
-    const oscillators = frequencies.map(freq => {
+    frequencies.forEach(freq => {
       const osc = this.audioContext!.createOscillator();
       const gain = this.audioContext!.createGain();
       osc.type = 'sine';

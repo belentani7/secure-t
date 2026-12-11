@@ -1,6 +1,8 @@
 import { useRef } from "react";
 
-type noop = (...args: any[]) => any;
+// `never[]` accepts any concrete parameter list (contravariant position),
+// so handlers stay typed without `any`.
+type noop = (...args: never[]) => unknown;
 
 /**
  * usePersistFn instead of useCallback to reduce cognitive load

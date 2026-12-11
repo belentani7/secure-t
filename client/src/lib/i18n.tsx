@@ -20,7 +20,7 @@ const loadLang = (): Lang => {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored && isLang(stored)) return stored;
-  } catch {}
+  } catch { /* Storage unavailable (blocked/full): fall back to the default language. */ }
   return DEFAULT_LANG;
 };
 
@@ -37,7 +37,7 @@ export const createI18n = (locales: Record<Lang, LocaleMap>) => {
     useEffect(() => {
       try {
         localStorage.setItem(STORAGE_KEY, lang);
-      } catch {}
+      } catch { /* Storage unavailable: lang stays in memory for this session. */ }
       // Sync document.documentElement.lang for SEO and accessibility
       if (typeof document !== "undefined") {
         document.documentElement.lang = lang;

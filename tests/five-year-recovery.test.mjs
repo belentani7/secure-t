@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { resolve, dirname } from "node:path";
+import { resolve } from "node:path";
 const root = resolve("campus/itinerarios");
 test("recovered five-year pathway has real linked materials and consistent hours", () => {
   const d=JSON.parse(readFileSync(resolve(root,"programa-5-anos.json"),"utf8"));
