@@ -413,5 +413,6 @@
   "header.services": "Diensten",
   "verify.unavailable": "De verificatiedienst is niet beschikbaar. De code is niet gecontroleerd.",
   "verify.scope": "Dit overzicht bevestigt activiteiten die de leerling als voltooid heeft gemarkeerd. Het certificeert geen getoetste vaardigheden en is geen officieel diploma.",
-  "campus.five_year_program": "Vijfjarig leertraject"
+  "campus.five_year_program": "Vijfjarig leertraject",
+  "mentor.curriculum_guide": "Curriculumgids (zonder generatieve AI)"
 }

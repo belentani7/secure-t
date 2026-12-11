@@ -480,5 +480,6 @@
   "progress.syncing": "Sincronizando con tu cuenta…",
   "verify.unavailable": "El servicio de verificación no está disponible. No se ha comprobado el código.",
   "verify.scope": "Este registro acredita actividades marcadas como completadas por el alumno. No certifica competencias evaluadas ni es un título oficial.",
-  "campus.five_year_program": "Itinerario de cinco años"
+  "campus.five_year_program": "Itinerario de cinco años",
+  "mentor.curriculum_guide": "Guía del currículo (sin IA generativa)"
 }

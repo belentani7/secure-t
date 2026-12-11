@@ -1,4 +1,4 @@
-import { timingSafeEqual } from "node:crypto";
+
 import { existsSync } from "node:fs";
 import { createServer } from "node:http";
 import path from "node:path";
@@ -6,6 +6,7 @@ import express from "express";
 import { createApi } from "./api.ts";
 import { createUser, findUserByEmail } from "./auth.ts";
 import { defaultDbPath, openDb, type Db } from "./db.ts";
+import { createTutor } from "./tutor.ts";
 
 const SPA_CSP = [
   "default-src 'self'",
@@ -83,61 +84,9 @@ export function createApp(options: AppOptions = {}) {
     next();
   });
 
+  // Specific tutor route must precede the general API router's 404.
+  app.post("/api/tutor", createTutor(db));
   app.use("/api", createApi(db));
-
-  // Local tutor. It is protected by SECURE_T_TUTOR_API_KEY in production.
-  app.post("/api/tutor", async (req, res) => {
-    const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
-    const context = typeof req.body?.context === "string" ? req.body.context.slice(0, 80) : "cybersecurity";
-    if (!message || message.length > 2000) {
-      return res.status(400).json({ error: "Message must have 1 to 2000 characters" });
-    }
-
-    const secret = process.env.SECURE_T_TUTOR_API_KEY;
-    if (process.env.NODE_ENV === "production" && !secret) {
-      return res.status(503).json({ error: "Tutor is not configured for public access" });
-    }
-    if (secret) {
-      const presented = req.get("x-secure-t-key") || "";
-      const actual = Buffer.from(secret);
-      const candidate = Buffer.from(presented);
-      if (candidate.length !== actual.length || !timingSafeEqual(candidate, actual)) {
-        return res.status(401).json({ error: "Unauthorized" });
-      }
-    }
-
-    const ollamaUrl = process.env.OLLAMA_URL || "http://127.0.0.1:11434";
-    const model = process.env.OLLAMA_MODEL || "llama3.2:3b";
-    const system = `You are Astra, the secure T academic mentor. Teach ${context} using Socratic questioning, evidence, safe lab boundaries, and precise feedback. Never fabricate grades, credentials, accreditation, or source citations. Escalate safety, mental-health, legal, or personal-data issues to a human faculty member.`;
-
-    try {
-      const response = await fetch(`${ollamaUrl}/api/chat`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model,
-          stream: false,
-          messages: [
-            { role: "system", content: system },
-            { role: "user", content: message },
-          ],
-        }),
-        signal: AbortSignal.timeout(12000),
-      });
-      if (!response.ok) throw new Error(`Ollama ${response.status}`);
-      const data = (await response.json()) as { message?: { content?: string } };
-      return res.json({
-        reply: data.message?.content || "Vamos a convertir esa intuición en una hipótesis comprobable.",
-        engine: "ollama-local",
-      });
-    } catch {
-      return res.json({
-        reply:
-          "Buena pregunta. Separa la evidencia de la hipótesis y decide qué dato validarías primero. Puedes pedir una pista o abrir el laboratorio asociado.",
-        engine: "safe-fallback",
-      });
-    }
-  });
 
   if (existsSync(staticPath)) {
     app.use(

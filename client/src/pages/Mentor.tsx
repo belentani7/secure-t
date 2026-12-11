@@ -12,6 +12,7 @@ type ChatMessage = {
   role: "user" | "mentor";
   text: string;
   engine?: Engine;
+  source?: {title:string; href:string};
 };
 
 const CONTEXTS = [
@@ -31,7 +32,7 @@ const SUGGESTIONS = [
 let nextId = 1;
 
 export default function Mentor() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const [context, setContext] = useState<(typeof CONTEXTS)[number]["value"]>(
     "cybersecurity",
   );
@@ -61,12 +62,13 @@ export default function Mentor() {
       const response = await fetch("/api/tutor", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ message, context }),
+        body: JSON.stringify({ message, context, lang }),
       });
       const data = (await response.json().catch(() => ({}))) as {
         reply?: string;
         engine?: Engine;
         error?: string;
+        source?: {title:string; href:string};
       };
 
       if (!response.ok) {
@@ -82,6 +84,7 @@ export default function Mentor() {
         );
       }
 
+      if (typeof data.reply !== "string" || !data.reply.trim()) throw new Error(t("mentor.error_no_reply"));
       setMessages(prev => [
         ...prev,
         {
@@ -90,6 +93,7 @@ export default function Mentor() {
           text:
             data.reply || t("mentor.error_no_reply"),
           engine: data.engine,
+          source: data.source && /^\/campus\/full\/cursos\/[a-z0-9-]+\/semana-\d+\.md$/.test(data.source.href) ? data.source : undefined,
         },
       ]);
     } catch (cause) {
@@ -182,7 +186,7 @@ export default function Mentor() {
               <div>
                 <p className="text-sm font-semibold">Astra</p>
                 <p className="text-xs text-white/60">
-                  {busy ? t("mentor.thinking") : t("mentor.demo")}
+                  {busy ? t("mentor.thinking") : t("mentor.curriculum_guide")}
                 </p>
               </div>
             </div>
@@ -232,13 +236,16 @@ export default function Mentor() {
                   }`}
                 >
                   <p className="whitespace-pre-wrap">{message.text}</p>
+                  {message.source && (
+                    <a href={message.source.href} className="mt-2 block text-sm underline" target="_blank" rel="noopener noreferrer">{message.source.title}</a>
+                  )}
                   {message.role === "mentor" && message.engine && (
                     <p className="mt-2 text-[10px] uppercase tracking-[.14em] text-white/30">
                       {message.engine === "ollama-local"
                         ? "Modelo local"
                         : message.engine === "safe-fallback"
                           ? "Fallback de seguridad"
-                          : message.engine}
+                          : message.engine === "curriculum-guide" ? t("mentor.curriculum_guide") : message.engine}
                     </p>
                   )}
                 </div>

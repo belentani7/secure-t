@@ -413,5 +413,6 @@
   "header.services": "Servi?os",
   "verify.unavailable": "O serviço de verificação está indisponível. O código não foi verificado.",
   "verify.scope": "Este registro comprova atividades marcadas como concluídas pelo aluno. Não certifica competências avaliadas nem constitui um diploma oficial.",
-  "campus.five_year_program": "Percurso de cinco anos"
+  "campus.five_year_program": "Percurso de cinco anos",
+  "mentor.curriculum_guide": "Guia do currículo (sem IA generativa)"
 }

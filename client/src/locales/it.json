@@ -413,5 +413,6 @@
   "header.services": "Servizi",
   "verify.unavailable": "Il servizio di verifica non è disponibile. Il codice non è stato verificato.",
   "verify.scope": "Questo registro attesta le attività dichiarate completate dallo studente. Non certifica competenze valutate e non costituisce un titolo ufficiale.",
-  "campus.five_year_program": "Percorso quinquennale"
+  "campus.five_year_program": "Percorso quinquennale",
+  "mentor.curriculum_guide": "Guida del programma (senza IA generativa)"
 }

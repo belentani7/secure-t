@@ -57,3 +57,7 @@ El desarrollo y las pruebas regeneran el currículo antes de cargar React; de es
 ### Integridad de progreso y credenciales — V22
 
 El servidor valida el lote completo de progreso contra el catálogo canónico de cuatro programas antes de iniciar una transacción SQLite. Los requisitos y el título de una credencial se determinan en el servidor, no en el navegador. Las credenciales previas no se revocan automáticamente. La verificación distingue códigos desconocidos de indisponibilidad de la API. El progreso sigue siendo autodeclarado: la evaluación acreditada de competencias requiere un flujo de revisión separado.
+
+### Tutor basado en currículo
+
+El endpoint POST /api/tutor ofrece una guía determinista de las lecciones existentes, con enlaces a las fuentes y sin enviar preguntas a un modelo por defecto. Los mensajes de guía están disponibles en ES, EN y PT; el contenido citado sigue en español. La inferencia Ollama es opcional: SECURE_T_TUTOR_ENABLE_OLLAMA=1, sesión autenticada o clave del servidor, y endpoint HTTP loopback. Cuando no hay modelo disponible se devuelve la guía identificada como tal, sin simular inferencia.

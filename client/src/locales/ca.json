@@ -413,5 +413,6 @@
   "header.services": "Serveis",
   "verify.unavailable": "El servei de verificació no està disponible. El codi no s’ha comprovat.",
   "verify.scope": "Aquest registre acredita activitats marcades com a completades per l’alumne. No certifica competències avaluades ni és un títol oficial.",
-  "campus.five_year_program": "Itinerari de cinc anys"
+  "campus.five_year_program": "Itinerari de cinc anys",
+  "mentor.curriculum_guide": "Guia del currículum (sense IA generativa)"
 }

@@ -413,5 +413,6 @@
   "header.services": "Services",
   "verify.unavailable": "Le service de vérification est indisponible. Le code n’a pas été vérifié.",
   "verify.scope": "Ce document atteste les activités déclarées terminées par l’apprenant. Il ne certifie pas des compétences évaluées et ne constitue pas un diplôme officiel.",
-  "campus.five_year_program": "Parcours sur cinq ans"
+  "campus.five_year_program": "Parcours sur cinq ans",
+  "mentor.curriculum_guide": "Guide du programme (sans IA générative)"
 }

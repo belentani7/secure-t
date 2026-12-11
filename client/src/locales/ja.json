@@ -413,5 +413,6 @@
   "header.services": "????",
   "verify.unavailable": "確認サービスを利用できません。コードは確認されていません。",
   "verify.scope": "この記録は学習者が完了と申告した活動を示します。評価済みの技能や公的な資格を証明するものではありません。",
-  "campus.five_year_program": "5年間の学習課程"
+  "campus.five_year_program": "5年間の学習課程",
+  "mentor.curriculum_guide": "カリキュラムガイド（生成AIなし）"
 }

@@ -413,5 +413,6 @@
   "header.services": "Leistungen",
   "verify.unavailable": "Der Prüfdienst ist nicht verfügbar. Der Code wurde nicht geprüft.",
   "verify.scope": "Dieser Nachweis bestätigt vom Lernenden als abgeschlossen markierte Aktivitäten. Er bescheinigt keine geprüften Kompetenzen und ist kein offizieller Abschluss.",
-  "campus.five_year_program": "Fünfjähriger Lernpfad"
+  "campus.five_year_program": "Fünfjähriger Lernpfad",
+  "mentor.curriculum_guide": "Lehrplan-Hilfe (ohne generative KI)"
 }
