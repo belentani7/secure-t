@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Award, BookOpen, ChevronLeft, Download, FileSearch, Languages, LockKeyhole, Search, Settings2, ShieldCheck } from "lucide-react";
 import { CAMPUS_PROGRAMS } from "../data/campus.generated";
 import { useCampusProgress } from "../hooks/useCampusProgress";
-import { realLearningRecord, searchCampusCatalog } from "../lib/portal-data";
+import { realLearningRecord, searchCampusCatalog, campusUrl } from "../lib/portal-data";
 import { useTranslation, type Lang } from "@/lib/i18n";
 
 type PortalSection = "record" | "credentials" | "research" | "faculty" | "admin" | "settings";
@@ -50,6 +50,29 @@ export default function Portal({ section }: { section: PortalSection }) {
     privacy: "Tus marcas de progreso se almacenan localmente. Puedes exportarlas o borrarlas desde Progreso.",
     progress: "Gestionar progreso y privacidad",
     searchKinds: { program: "Programa", week: "Semana", source: "Fuente" },
+  } : lang === "pt" ? {
+    source: "Dados reais do currículo e do progresso salvo neste navegador.",
+    unverified: "O progresso é autodeclarado. Não equivale a uma avaliação ou certificação emitida.",
+    download: "Exportar histórico pessoal de aprendizagem (JSON)",
+    resume: "Continuar aprendendo",
+    empty: "Ainda não há atividades marcadas como concluídas.",
+    credential: "O SECURE T ainda não emitiu credenciais verificadas.",
+    achievement: "Programa concluído segundo o registro local",
+    course: "Abrir curso",
+    weeks: "Semanas concluídas",
+    searchLabel: "Buscar conteúdo educativo",
+    searchPlaceholder: "Buscar cursos, semanas e fontes.",
+    searchHelp: "A busca consulta o currículo disponível, não um mecanismo externo.",
+    none: "Nenhum conteúdo encontrado.",
+    start: "Digite um termo para buscar.",
+    restricted: "Área institucional indisponível publicamente",
+    restrictedHelp: "Esta seção exige autenticação, permissões e serviços reais. Não são exibidas avaliações ou métricas de estudantes inventadas.",
+    settings: "Preferências da sessão",
+    language: "Idioma da interface",
+    notifications: "Configurar notificações do navegador",
+    privacy: "Seu progresso fica salvo localmente. Exporte ou apague os dados na página Progresso.",
+    progress: "Gerenciar progresso e privacidade",
+    searchKinds: { program: "Programa", week: "Semana", source: "Fonte" },
   } : {
     source: "Real curriculum and progress saved in this browser.",
     unverified: "Progress is self-reported. It is not an assessed or issued certification.",
@@ -120,7 +143,7 @@ export default function Portal({ section }: { section: PortalSection }) {
               <button type="button" onClick={exportRecord} className="inline-flex items-center gap-2 rounded-xl bg-[#b8f36b] px-4 py-3 text-sm font-bold text-[#071016]">
                 <Download aria-hidden="true" className="size-4" />{copy.download}
               </button>
-              <a href="/progress" className="rounded-xl border border-white/20 px-4 py-3 text-sm hover:border-white/60">{copy.resume}</a>
+              <a href={campusUrl("progress")} className="rounded-xl border border-white/20 px-4 py-3 text-sm hover:border-white/60">{copy.resume}</a>
             </div>
             <div className="grid gap-4 md:grid-cols-2">
               {records.map(item => (
@@ -154,7 +177,7 @@ export default function Portal({ section }: { section: PortalSection }) {
               </article>
             ))}
             {completed.length === 0 && <p className="text-white/60">{copy.empty}</p>}
-            <a href="/progress" className="inline-flex font-semibold text-[#b8f36b] hover:underline">{copy.resume}</a>
+            <a href={campusUrl("progress")} className="inline-flex font-semibold text-[#b8f36b] hover:underline">{copy.resume}</a>
           </section>
         )}
 
@@ -168,7 +191,7 @@ export default function Portal({ section }: { section: PortalSection }) {
             </div>
             <p className="mt-2 text-sm text-white/60">{copy.searchHelp}</p>
             <p role="status" aria-live="polite" className="mt-6 text-sm text-white/60">
-              {!query.trim() ? copy.start : results.length ? String(results.length) + " resultados / results" : copy.none}
+              {!query.trim() ? copy.start : results.length ? String(results.length) + (lang === "en" ? " results" : " resultados") : copy.none}
             </p>
             <ul className="mt-5 grid gap-3 md:grid-cols-2">
               {results.map((result, index) => (
@@ -207,11 +230,11 @@ export default function Portal({ section }: { section: PortalSection }) {
             <button type="button" onClick={exportRecord} className="flex items-center gap-2 rounded-xl border border-white/20 px-4 py-3 text-sm hover:border-white/60">
               <Download aria-hidden="true" className="size-4" />{copy.download}
             </button>
-            <a href="/progress" className="block font-semibold text-[#b8f36b] hover:underline">{copy.progress}</a>
-            <a href="/notifications" className="block font-semibold text-[#b8f36b] hover:underline">{copy.notifications}</a>
+            <a href={campusUrl("progress")} className="block font-semibold text-[#b8f36b] hover:underline">{copy.progress}</a>
+            <a href={campusUrl("notifications")} className="block font-semibold text-[#b8f36b] hover:underline">{copy.notifications}</a>
           </section>
         )}
-        <a href="/campus" className="mt-10 inline-flex items-center gap-2 text-sm font-bold text-[#b8f36b] hover:underline">
+        <a href={campusUrl("campus")} className="mt-10 inline-flex items-center gap-2 text-sm font-bold text-[#b8f36b] hover:underline">
           <ChevronLeft aria-hidden="true" className="size-4" />{t("portal.back_to_campus")}
         </a>
       </div>
