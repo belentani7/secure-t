@@ -7,8 +7,9 @@
 ## Stack real
 
 - React 19.3 + Vite 8 + TypeScript 5.6 + Tailwind CSS 4 (`client/`, alias `@` → `client/src`, `@shared` → `shared`)
-- Vitest 5 para tests unitarios; `node --test` para tests de integridad en `tests/`
-- Despliegue: Vercel (`vercel.json`, salida `dist/public`, rewrites SPA para las 11 rutas)
+- API Express 4 en `server/` con SQLite (`node:sqlite`), sesiones con cookie HttpOnly y contraseñas con `scrypt`
+- Vitest 5 para tests unitarios; `node --test` para integridad y API en `tests/`
+- Despliegue: Vercel (`vercel.json`, salida `dist/public`, rewrites SPA para las 11 rutas). La API necesita un host Node (`npm start`)
 
 ## Cómo ejecutar
 
@@ -19,6 +20,8 @@ npm run build        # ídem + vite build -> dist/public
 npm run typecheck    # tsc --noEmit (regenera el currículo antes)
 npm test             # vitest run
 npm run quality:check  # typecheck + tests node + vitest + build + verify-bundle (puerta completa)
+npm start              # API + cliente compilado en http://localhost:3000
+bash scripts/e2e-check.sh  # registro, progreso, credencial y verificación reales
 ```
 
 `npm run dev`/`build`/`test`/`typecheck` regeneran siempre `client/src/data/campus.generated.ts` desde `campus/` vía `scripts/generate-campus-data.mjs`; no editar ese archivo a mano.
@@ -26,6 +29,8 @@ npm run quality:check  # typecheck + tests node + vitest + build + verify-bundle
 ## Estructura
 
 - `client/src/` — aplicación (páginas, i18n en `locales/`, datos generados)
+- `server/` — `db.ts` (esquema SQLite), `auth.ts` (scrypt, sesiones), `api.ts` (rutas), `app.ts` (Express + estáticos)
+- `data/secure-t.db` — base de datos local, ignorada por Git
 - `campus/`, `conceptos/`, `academic/`, `education/`, `ui/` — material formativo; `scripts/sync-campus.mjs` lo publica en `client/public`
 - `scripts/verify-bundle.mjs` — verifica bundle React real, assets existentes y rutas del campus en `dist/public`
 - `tests/*.test.mjs` — integridad de despliegue, entrada React y reproducibilidad (20261121)

@@ -19,9 +19,25 @@ npm run build
 node scripts/verify-bundle.mjs
 npm run dev
 # O bien: npm run quality:check para ejecutar todas las pruebas y el build
+
+npm start            # servidor con API y cliente compilado
+bash scripts/e2e-check.sh   # comprobación de extremo a extremo
 ```
 
 `npm run build` produce `dist/public` (sitio estático). El verificador comprueba que existe un **bundle React real**, que el HTML apunta a recursos JavaScript/CSS existentes y que el campus publicado contiene sus rutas y estilos. Las rutas del router requieren fallback a `index.html` en el proveedor de hosting.
+
+## Cuentas, progreso y credenciales (servidor)
+
+`npm start` levanta el servidor Express con la API y el cliente compilado.
+
+- **Base de datos:** SQLite en `data/secure-t.db`. Usa `node:sqlite`, incluido en Node 22 o superior. No hace falta instalar un servicio.
+- **Cuentas:** registro y acceso con `scrypt` y cookie de sesión HttpOnly. La contraseña nunca se devuelve al navegador.
+- **Progreso:** se guarda en la cuenta y se fusiona con el progreso local del navegador.
+- **Credenciales:** se emiten al completar un programa y se verifican en `/verify/<código>`.
+- **Notificaciones y administración:** roles `student`, `faculty` y `admin`.
+- **Administrador inicial:** define `SECURE_T_ADMIN_EMAIL` y `SECURE_T_ADMIN_PASSWORD` antes del primer arranque.
+
+El despliegue estático de Vercel sirve solo el cliente. La API necesita un host Node (`npm start`).
 
 ## Limitaciones explícitas
 

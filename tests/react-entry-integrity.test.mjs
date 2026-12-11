@@ -9,7 +9,9 @@ test('Vite mounts the real React campus rather than a decorative canvas',()=>{
  assert.ok(existsSync(new URL('../client/src/main.tsx',import.meta.url)));
 });
 test('translation provider contains all translation hooks',()=>{
- assert.match(app, /return <I18nProvider><AppContent \/><\/I18nProvider>/);
+ // The translation provider must stay outermost so every hook, including the
+ // session provider, runs below it.
+ assert.match(app, /<I18nProvider>[\s\S]*<AppContent \/>[\s\S]*<\/I18nProvider>/);
  assert.ok(app.indexOf('function AppContent()') < app.indexOf('function App()'));
  assert.match(app, /const \{ t \} = useTranslation\(\)/);
 });

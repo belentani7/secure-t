@@ -25,6 +25,9 @@ client/src/data/campus.generated.ts
 *.pfx
 *.sqlite
 *.db
+*.db-wal
+*.db-shm
+data/
 .vercel/
 .next/
 .vscode/

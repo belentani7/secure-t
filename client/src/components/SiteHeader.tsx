@@ -1,5 +1,6 @@
 import { Shield } from "lucide-react";
 import { Link, useLocation } from "wouter";
+import { useAuth } from "@/contexts/AuthContext";
 import { useTranslation, type Lang } from "@/lib/i18n";
 
 const LINKS = [
@@ -12,6 +13,7 @@ const LINKS = [
 export default function SiteHeader() {
   const [location] = useLocation();
   const { t, lang, setLang, langs } = useTranslation();
+  const { user, logout } = useAuth();
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-[#071016]/90 backdrop-blur-xl">
@@ -63,12 +65,30 @@ export default function SiteHeader() {
               </option>
             ))}
           </select>
-          <Link
-            href="/record"
-            className="rounded-xl border border-white/15 px-4 py-2 text-sm font-semibold text-white/75 transition hover:border-white/30 hover:text-white"
-          >
-            {t("header.student_portal")}
-          </Link>
+          {user ? (
+            <div className="flex items-center gap-2">
+              <Link
+                href="/record"
+                className="max-w-[10rem] truncate rounded-xl border border-[#b8f36b]/30 bg-[#b8f36b]/10 px-4 py-2 text-sm font-semibold text-[#b8f36b] transition hover:border-[#b8f36b]/60"
+              >
+                {user.name}
+              </Link>
+              <button
+                type="button"
+                onClick={() => void logout()}
+                className="rounded-xl border border-white/15 px-3 py-2 text-sm font-semibold text-white/60 transition hover:border-white/30 hover:text-white"
+              >
+                {t("auth.logout")}
+              </button>
+            </div>
+          ) : (
+            <Link
+              href="/login"
+              className="rounded-xl border border-white/15 px-4 py-2 text-sm font-semibold text-white/75 transition hover:border-white/30 hover:text-white"
+            >
+              {t("auth.login")}
+            </Link>
+          )}
         </div>
       </div>
     </header>

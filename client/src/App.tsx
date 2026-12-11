@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
+import { AuthProvider } from "./contexts/AuthContext";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import { I18nProvider } from "./lib/i18n";
@@ -14,6 +15,8 @@ const Campus = lazy(() => import("./pages/Campus"));
 const ProgressPage = lazy(() => import("./pages/Progress"));
 const Mentor = lazy(() => import("./pages/Mentor"));
 const Services = lazy(() => import("./pages/Services"));
+const Login = lazy(() => import("./pages/Login"));
+const Verify = lazy(() => import("./pages/Verify"));
 
 import { useTranslation } from "@/lib/i18n";
 
@@ -46,6 +49,8 @@ function Router() {
         <Route path={"/faculty"}>{() => <Portal section="faculty" />}</Route>
         <Route path={"/admin"}>{() => <Portal section="admin" />}</Route>
         <Route path={"/settings"}>{() => <Portal section="settings" />}</Route>
+        <Route path={"/login"} component={Login} />
+        <Route path={"/verify/:code"} component={Verify} />
         <Route path={"/404"} component={NotFound} />
         {/* Final fallback route */}
         <Route component={NotFound} />
@@ -86,7 +91,13 @@ function AppContent() {
 
 // All translation hooks must run below the provider, including the skip link.
 function App() {
-  return <I18nProvider><AppContent /></I18nProvider>;
+  return (
+    <I18nProvider>
+      <AuthProvider>
+        <AppContent />
+      </AuthProvider>
+    </I18nProvider>
+  );
 }
 
 export default App;

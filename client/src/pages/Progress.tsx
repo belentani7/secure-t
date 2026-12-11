@@ -12,7 +12,7 @@ import { Link } from "wouter";
 
 import SiteHeader from "../components/SiteHeader";
 import { CAMPUS_PROGRAMS } from "../data/campus.generated";
-import { useCampusProgress } from "../hooks/useCampusProgress";
+import { useSyncedProgress } from "../hooks/useSyncedProgress";
 import {
   CAMPUS_PROGRESS_KEY,
   campusItems,
@@ -37,7 +37,7 @@ function itemLabel(item: string, t: (k: string, p?: Record<string, string | numb
 
 export default function Progress() {
   const { t } = useTranslation();
-  const { state, save, toggle } = useCampusProgress();
+  const { state, save, toggle, syncing, error: syncError } = useSyncedProgress();
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
@@ -132,9 +132,15 @@ export default function Progress() {
               />
             </div>
             <p className="mt-3 text-xs text-white/50">
-              {t("progress.stored_under")}
-              <code className="font-mono">{CAMPUS_PROGRESS_KEY}</code>{" "}
-              {t("progress.in_localstorage")}
+              {syncing
+                ? t("progress.syncing")
+                : syncError
+                  ? syncError
+                  : t("progress.stored_under") +
+                    " " +
+                    CAMPUS_PROGRESS_KEY +
+                    " " +
+                    t("progress.in_localstorage")}
             </p>
           </div>
         </div>
