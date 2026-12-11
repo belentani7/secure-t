@@ -44,6 +44,39 @@ export function parseProgress(raw: string | null): ProgressState {
   }
 }
 
+export const MAX_PROGRESS_IMPORT_BYTES = 256 * 1024;
+
+/** Strict file import, unlike the forgiving reader for localStorage. */
+export function parseImportedProgress(raw: string, programs: readonly ProgressProgram[]): ProgressState {
+  if (new TextEncoder().encode(raw).byteLength > MAX_PROGRESS_IMPORT_BYTES) {
+    throw new Error("Progress backup exceeds size limit");
+  }
+  let value: unknown = JSON.parse(raw);
+  // Accept v1 exports from the standalone HTML campus; never import its local token.
+  if (value && typeof value === "object" && !Array.isArray(value) && Object.hasOwn(value, "estado")) {
+    const envelope = value as Record<string, unknown>;
+    if (envelope.version !== 1 || Object.keys(envelope).some(key => !["version", "estado", "token"].includes(key))) {
+      throw new Error("Unsupported progress backup format");
+    }
+    value = envelope.estado;
+  }
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    throw new Error("Invalid progress backup");
+  }
+  const allowed = new Set(programs.flatMap(program =>
+    program.items.map(item => progressId(program.slug, item))));
+  const entries = Object.entries(value);
+  if (entries.some(([id, done]) => !allowed.has(id) || typeof done !== "boolean")) {
+    throw new Error("Unknown progress identifier or invalid completion value");
+  }
+  return Object.fromEntries(entries.filter(([, done]) => done === true));
+}
+
+/** Imports add completed items; reset remains the only destructive operation. */
+export function mergeProgress(current: ProgressState, incoming: ProgressState): ProgressState {
+  return { ...normalizeProgress(current), ...normalizeProgress(incoming) };
+}
+
 export function serializeProgress(state: ProgressState): string {
   return JSON.stringify(state);
 }

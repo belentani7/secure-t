@@ -19,7 +19,8 @@ import {
   courseProgress,
   globalProgress,
   isExamUnlocked,
-  parseProgress,
+  MAX_PROGRESS_IMPORT_BYTES,
+  parseImportedProgress,
   serializeProgress,
 } from "../lib/progress";
 import { useTranslation } from "@/lib/i18n";
@@ -37,10 +38,11 @@ function itemLabel(item: string, t: (k: string, p?: Record<string, string | numb
 
 export default function Progress() {
   const { t } = useTranslation();
-  const { state, save, toggle } = useCampusProgress();
+  const { state, save, toggle, merge } = useCampusProgress();
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
+  const importRevision = useRef(0);
 
   const programs = CAMPUS_PROGRAMS.map(program => ({
     ...program,
@@ -67,17 +69,22 @@ export default function Progress() {
   };
 
   const importJson = async (file: File | undefined) => {
+    const revision = ++importRevision.current;
     if (!file) return;
     try {
+      if (file.size > MAX_PROGRESS_IMPORT_BYTES) throw new Error("Backup too large");
       const text = await file.text();
-      const next = parseProgress(text);
-      save(next);
+      if (revision !== importRevision.current) return;
+      const next = parseImportedProgress(text, programs);
+      if (!merge(next)) throw new Error("Local storage unavailable");
       announce(t("progress.imported", { count: Object.keys(next).length }));
     } catch {
-      setError(t("progress.import_error"));
-      setStatus("");
+      if (revision === importRevision.current) {
+        setError(t("progress.import_error"));
+        setStatus("");
+      }
     } finally {
-      if (fileRef.current) fileRef.current.value = "";
+      if (revision === importRevision.current && fileRef.current) fileRef.current.value = "";
     }
   };
 
@@ -85,6 +92,8 @@ export default function Progress() {
     if (!window.confirm(t("progress.reset_confirm"))) {
       return;
     }
+    ++importRevision.current;
+    if (fileRef.current) fileRef.current.value = "";
     save({});
     announce(t("progress.reset_done"));
   };
