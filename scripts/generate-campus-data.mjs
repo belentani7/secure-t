@@ -2,7 +2,8 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 
-const root = path.resolve(import.meta.dirname, "..");
+import { fileURLToPath } from "node:url";
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const coursesRoot = path.join(root, "campus", "cursos");
 const output = path.join(root, "client", "src", "data", "campus.generated.ts");
 
@@ -13,10 +14,13 @@ const PROGRAM_ORDER = [
   "gobernanza-compliance",
 ];
 
+function normalizeHeading(value) {
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
+}
 function section(text, heading) {
   const lines = text.split(/\r?\n/);
   const start = lines.findIndex(line =>
-    line.trim().toLowerCase().startsWith(`## ${heading.toLowerCase()}`),
+    normalizeHeading(line).startsWith(`## ${normalizeHeading(heading)}`),
   );
   if (start === -1) return "";
   const body = [];
@@ -108,10 +112,9 @@ function readCourse(slug) {
   const syllabus = readFileSync(path.join(dir, "syllabus.md"), "utf8");
   const title = syllabus.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? slug;
   const hours = Number(syllabus.match(/(\d+)\s*horas/i)?.[1] ?? 0);
-  const description = section(syllabus, "Descripcion") || section(syllabus, "DescripciÃ³n");
+  const description = section(syllabus, "Descripción") || section(syllabus, "DescripciÃ³n");
   const objectives = bullets(section(syllabus, "Objetivos de aprendizaje"));
-  const assessment = bullets(section(syllabus, "Evaluacion estilo Harvard"))
-    .concat(bullets(section(syllabus, "EvaluaciÃ³n estilo Harvard")));
+  const assessment = bullets(section(syllabus, "Evaluación estilo Harvard") || section(syllabus, "EvaluaciÃ³n estilo Harvard"));
 
   const weekFiles = readdirSync(dir)
     .filter(name => /^semana-\d+\.md$/.test(name))
@@ -122,7 +125,7 @@ function readCourse(slug) {
     const text = readFileSync(path.join(dir, file), "utf8");
     const fm = parseFrontMatter(text);
     const rawTitle = text.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? file;
-    const weekTitle = rawTitle.replace(/^Semana\s+\d+\s*[:Â·-]\s*/i, "").trim();
+    const weekTitle = rawTitle.replace(/^Semana\s+\d+\s*[:·–—-]\s*/i, "").trim();
     const learning = bullets(section(text, "Objetivos de aprendizaje"));
     const objective =
       learning[0] ||

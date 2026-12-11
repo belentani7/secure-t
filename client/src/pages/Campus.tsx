@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Activity,
   ArrowUpRight,
@@ -90,15 +90,31 @@ const DECISION_CASES = [
 
 
 const DECISION_TRANSLATIONS = {"pt":[["E-mail de identidade duvidosa","Uma mensagem simulada pede a uma funcionária que valide a conta por um link fora do domínio da organização.",["Abrir o link para confirmar","Reportar a mensagem e verificar por um canal independente","Reencaminhar o link para toda a equipe"],"Verifique por um canal conhecido e informe a equipe responsável. Não visite nem distribua links suspeitos."],["Acesso incomum","Um registro sintético mostra acesso de um dispositivo desconhecido após várias tentativas malsucedidas.",["Preservar os registros, verificar com o usuário e escalar conforme o procedimento","Apagar os registros","Ignorar o evento porque o acesso foi bem-sucedido"],"Preserve as evidências, valide o contexto e acione o procedimento de resposta. Um acesso bem-sucedido não comprova legitimidade."],["Arquivo compartilhado","Um documento interno fictício está acessível a qualquer pessoa com o link, embora devesse estar restrito a uma equipe.",["Divulgar o link para descobrir quem o abriu","Apagar todos os documentos da equipe","Restringir o acesso ao grupo autorizado e revisar o alcance da exposição"],"Aplique o menor privilégio, preserve os registros disponíveis e comunique a possível exposição ao responsável."],["Atualização de segurança","Uma aplicação interna de demonstração tem uma correção disponível, um ambiente de testes e um procedimento de reversão.",["Testar a atualização, verificar o resultado e implantar conforme o procedimento","Desativar permanentemente as atualizações","Atualizar sem backup ou possibilidade de recuperação"],"Valide a correção em ambiente controlado e implante com medidas de recuperação. Priorize conforme o risco."],["Backup","Existe uma cópia de dados sintéticos, mas ninguém verificou se ela pode ser restaurada.",["Considerar a recuperação garantida","Restaurar uma cópia em ambiente isolado e verificar a integridade","Apagar a cópia anterior antes de verificar"],"Um backup demonstra sua utilidade quando pode ser restaurado e sua integridade verificada."],["Dados de laboratório","Um estudante quer usar dados reais de clientes em um exercício de análise de registros.",["Publicar os registros sem alterações","Compartilhá-los por uma conta pessoal","Usar dados sintéticos ou um conjunto autorizado e minimizado"],"Minimize dados e use conjuntos sintéticos ou expressamente autorizados. A formação não justifica expor dados pessoais."]],"en":[["Suspicious identity email","A simulated message asks an employee to validate their account through a link outside the organization's domain.",["Open the link to confirm","Report the message and verify through an independent channel","Forward the link to the entire staff"],"Verify through a known channel and report to the responsible team. Do not visit or distribute suspicious links."],["Unusual access","A synthetic log shows access from an unknown device after several failed attempts.",["Preserve logs, verify with the user and escalate according to procedure","Delete the logs","Ignore the event because access succeeded"],"Preserve evidence, validate context and activate the response procedure. Successful access does not prove legitimacy."],["Shared file","A fictional internal document is accessible to anyone with the link, although only one team should see it.",["Distribute the link to find out who opened it","Delete every team document","Restrict access to the authorized group and review the scope of exposure"],"Apply least privilege, preserve available access logs and report potential exposure to the responsible party."],["Security update","A demonstration application has a security fix, a test environment and a rollback procedure.",["Test the update, verify the result and deploy according to procedure","Permanently disable updates","Update without a backup or recovery option"],"Validate the patch in a controlled environment and deploy with recovery measures. Prioritize based on risk."],["Backup","A backup of synthetic data exists, but nobody has checked whether it can be restored.",["Assume recovery is guaranteed","Restore a copy in an isolated environment and verify integrity","Delete the older backup before verification"],"A backup proves useful when restoration and data integrity can be verified."],["Lab data","A student wants to use real customer data for a log analysis exercise.",["Publish the logs unchanged","Share them through a personal account","Use synthetic data or an authorized, minimized dataset"],"Minimize data and use synthetic or explicitly authorized datasets. Training does not justify exposing personal data."]]} as const;
-const DECISION_LABELS = {"es":["Laboratorio de decisiones","Decisiones de defensa digital","Seis situaciones ficticias de seguridad. Practica decisiones de contención, privacidad y recuperación sin acceder a sistemas reales.","Casos respondidos","Aciertos","Resultado","Evaluación de práctica, no certificación. Tu resultado se conserva durante esta sesión.","Repetir laboratorio","CASO","¿Qué acción es más adecuada?","respuesta recomendada","revisar","Correcto.","Revisa esta decisión.","Ver resultado","Siguiente caso"],"pt":["Laboratório de decisões","Decisões de defesa digital","Seis situações fictícias de segurança. Pratique contenção, privacidade e recuperação sem acessar sistemas reais.","Casos respondidos","Acertos","Resultado","Avaliação de prática, não certificação. Seu resultado permanece nesta sessão.","Repetir laboratório","CASO","Qual ação é mais adequada?","resposta recomendada","revisar","Correto.","Revise esta decisão.","Ver resultado","Próximo caso"],"en":["Decision laboratory","Digital defense decisions","Six fictional security situations. Practice containment, privacy and recovery without accessing real systems.","Cases answered","Correct answers","Result","Practice assessment, not certification. Your result remains available during this session.","Repeat laboratory","CASE","Which action is most appropriate?","recommended answer","review","Correct.","Review this decision.","View result","Next case"]} as const;
+const DECISION_LABELS = {"es":["Laboratorio de decisiones","Decisiones de defensa digital","Seis situaciones ficticias de seguridad. Practica decisiones de contención, privacidad y recuperación sin acceder a sistemas reales.","Casos respondidos","Aciertos","Resultado","Evaluación de práctica, no certificación. Tu resultado se guarda en este navegador cuando el almacenamiento local está disponible.","Repetir laboratorio","CASO","¿Qué acción es más adecuada?","respuesta recomendada","revisar","Correcto.","Revisa esta decisión.","Ver resultado","Siguiente caso"],"pt":["Laboratório de decisões","Decisões de defesa digital","Seis situações fictícias de segurança. Pratique contenção, privacidade e recuperação sem acessar sistemas reais.","Casos respondidos","Acertos","Resultado","Avaliação de prática, não certificação. Seu resultado é salvo neste navegador quando o armazenamento local está disponível.","Repetir laboratório","CASO","Qual ação é mais adequada?","resposta recomendada","revisar","Correto.","Revise esta decisão.","Ver resultado","Próximo caso"],"en":["Decision laboratory","Digital defense decisions","Six fictional security situations. Practice containment, privacy and recovery without accessing real systems.","Cases answered","Correct answers","Result","Practice assessment, not certification. Your result is saved in this browser when local storage is available.","Repeat laboratory","CASE","Which action is most appropriate?","recommended answer","review","Correct.","Review this decision.","View result","Next case"]} as const;
+const DECISION_STORAGE_KEY = "secure-t.decision-lab.v1";
+type DecisionAttempt = { step: number; choice: number | null; score: number };
+function readDecisionAttempt(): DecisionAttempt {
+  const empty = { step: 0, choice: null, score: 0 };
+  try {
+    const raw = JSON.parse(window.localStorage.getItem(DECISION_STORAGE_KEY) || "null");
+    if (!raw || !Number.isInteger(raw.step) || raw.step < 0 || raw.step > DECISION_CASES.length ||
+        !Number.isInteger(raw.score) || raw.score < 0 ||
+        raw.score > raw.step + Number(raw.choice !== null) ||
+        (raw.choice !== null && (!Number.isInteger(raw.choice) || raw.choice < 0 || raw.choice > 2 || raw.step === DECISION_CASES.length))) return empty;
+    return { step: raw.step, choice: raw.choice, score: raw.score };
+  } catch { return empty; }
+}
 function DecisionLab() {
   const { lang } = useTranslation();
   const [selectedLanguage, setSelectedLanguage] = useState<"es" | "pt" | "en" | null>(null);
   const language = selectedLanguage ?? (lang === "pt" || lang === "en" ? lang : "es");
   const copy = DECISION_LABELS[language];
-  const [step, setStep] = useState(0);
-  const [choice, setChoice] = useState<number | null>(null);
-  const [score, setScore] = useState(0);
+  const [attempt, setAttempt] = useState<DecisionAttempt>(readDecisionAttempt);
+  const { step, choice, score } = attempt;
+  useEffect(() => {
+    try { window.localStorage.setItem(DECISION_STORAGE_KEY, JSON.stringify(attempt)); }
+    catch { /* Continue in memory if browser storage is unavailable. */ }
+  }, [attempt]);
   const finished = step >= DECISION_CASES.length;
   const idx = Math.min(step, DECISION_CASES.length - 1);
   const original = DECISION_CASES[idx];
@@ -106,10 +122,9 @@ function DecisionLab() {
   const scenario = translated ? { title: translated[0], context: translated[1], options: translated[2], explanation: translated[3], correct: original.correct } : original;
   function answer(value: number) {
     if (choice !== null || finished) return;
-    setChoice(value);
-    if (value === scenario.correct) setScore(s => s + 1);
+    setAttempt(previous => previous.choice !== null || previous.step >= DECISION_CASES.length ? previous : { ...previous, choice: value, score: previous.score + Number(value === scenario.correct) });
   }
-  function restart() { setStep(0); setChoice(null); setScore(0); }
+  function restart() { setAttempt({ step: 0, choice: null, score: 0 }); }
   return (
     <section id="decision-lab" lang={language} aria-labelledby="decision-lab-title" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-16 lg:px-8">
       <div className="overflow-hidden rounded-[28px] border border-[#b8f36b]/25 bg-gradient-to-br from-[#172d30] to-[#071016] p-5 shadow-xl sm:p-10">
@@ -136,7 +151,7 @@ function DecisionLab() {
             <p className="font-semibold">{copy[9]}</p>
             {scenario.options.map((option, i) => <button key={option} type="button" disabled={choice !== null} onClick={() => answer(i)} className={"min-h-12 rounded-xl border p-4 text-left " + (choice !== null && i === scenario.correct ? "border-[#b8f36b] bg-[#b8f36b]/10" : choice === i ? "border-red-400 bg-red-500/10" : "border-white/20 bg-white/5 hover:border-white/50")}>{option}{choice !== null && i === scenario.correct ? ` — ${copy[10]}` : choice === i ? ` — ${copy[11]}` : ""}</button>)}
             {choice !== null && <div role="status" className="rounded-xl border border-white/15 bg-black/20 p-4"><strong>{choice === scenario.correct ? copy[12] : copy[13]}</strong><p className="mt-2 text-white/80">{scenario.explanation}</p></div>}
-            {choice !== null && <button type="button" onClick={() => {setStep(s => s + 1);setChoice(null);}} className="min-h-12 rounded-xl bg-[#b8f36b] px-5 py-3 font-bold text-[#071016]">{step === DECISION_CASES.length - 1 ? copy[14] : copy[15]}</button>}
+            {choice !== null && <button type="button" onClick={() => setAttempt(previous => previous.choice === null ? previous : { ...previous, step: previous.step + 1, choice: null })} className="min-h-12 rounded-xl bg-[#b8f36b] px-5 py-3 font-bold text-[#071016]">{step === DECISION_CASES.length - 1 ? copy[14] : copy[15]}</button>}
           </div>
         </div>}
       </div>
@@ -144,14 +159,25 @@ function DecisionLab() {
   );
 }
 
+const SEARCH_COPY = {
+  es: ["Buscar programas, objetivos y semanas", "Ej. phishing, seguridad, redes…", "programas", "No hay programas que coincidan. Prueba otra búsqueda."],
+  pt: ["Buscar programas, objetivos e semanas", "Ex. phishing, segurança, redes…", "programas", "Nenhum programa encontrado. Tente outra busca."],
+  en: ["Search programs, objectives and weeks", "E.g. phishing, security, networks…", "programs", "No matching programs. Try another search."],
+} as const;
+function normalizeSearch(value: string) {
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
 export default function Campus() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
+  const searchCopy = SEARCH_COPY[lang === "pt" || lang === "en" ? lang : "es"];
   const { state } = useCampusProgress();
   const [query, setQuery] = useState("");
-  const matchingPrograms = CAMPUS_PROGRAMS.filter(program =>
-    [program.title, program.description, ...program.objectives, ...program.weeks.map(week => `${week.title} ${week.objective}`)]
-      .some(value => value.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()))
-  );
+  const searchTerms = normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
+  const matchingPrograms = CAMPUS_PROGRAMS.filter(program => {
+    const text = normalizeSearch([program.title, program.description, ...program.objectives,
+      ...program.weeks.map(week => `${week.title} ${week.objective}`)].join(" "));
+    return searchTerms.every(term => text.includes(term));
+  });
 
   const totalWeeks = CAMPUS_PROGRAMS.reduce(
     (total, program) => total + program.weeks.length,
@@ -289,11 +315,11 @@ export default function Campus() {
           </div>
 
           <div className="mt-8 max-w-xl">
-            <label htmlFor="program-search" className="mb-2 block text-sm font-semibold text-white/80">Buscar programas, objetivos y semanas</label>
-            <input id="program-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Ej. phishing, seguridad, redes…" className="w-full rounded-xl border border-white/25 bg-white/5 px-4 py-3 text-white placeholder:text-white/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b8f36b]" />
-            <p className="mt-2 text-sm text-white/60" role="status" aria-live="polite">{matchingPrograms.length} de {CAMPUS_PROGRAMS.length} programas</p>
+            <label htmlFor="program-search" className="mb-2 block text-sm font-semibold text-white/80">{searchCopy[0]}</label>
+            <input id="program-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={searchCopy[1]} className="w-full rounded-xl border border-white/25 bg-white/5 px-4 py-3 text-white placeholder:text-white/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b8f36b]" />
+            <p className="mt-2 text-sm text-white/60" role="status" aria-live="polite">{matchingPrograms.length} / {CAMPUS_PROGRAMS.length} {searchCopy[2]}</p>
           </div>
-          {matchingPrograms.length === 0 && <p className="mt-8 text-white/70">No hay programas que coincidan. Prueba otra búsqueda.</p>}
+          {matchingPrograms.length === 0 && <p className="mt-8 text-white/70">{searchCopy[3]}</p>}
           <ol className="mt-12 divide-y divide-white/10 border-y border-white/10">
             {matchingPrograms.map((program, index) => {
               const items = campusItems(program.weeks.length);
