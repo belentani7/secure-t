@@ -412,5 +412,6 @@
   "services.back_to_campus": "Retour au campus",
   "header.services": "Services",
   "verify.unavailable": "Le service de vérification est indisponible. Le code n’a pas été vérifié.",
-  "verify.scope": "Ce document atteste les activités déclarées terminées par l’apprenant. Il ne certifie pas des compétences évaluées et ne constitue pas un diplôme officiel."
+  "verify.scope": "Ce document atteste les activités déclarées terminées par l’apprenant. Il ne certifie pas des compétences évaluées et ne constitue pas un diplôme officiel.",
+  "campus.five_year_program": "Parcours sur cinq ans"
 }

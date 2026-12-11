@@ -479,5 +479,6 @@
   "verify.back": "Back to campus",
   "progress.syncing": "Syncing with your account…",
   "verify.unavailable": "The verification service is unavailable. The code has not been checked.",
-  "verify.scope": "This record confirms activities marked complete by the learner. It does not certify assessed skills or constitute an official qualification."
+  "verify.scope": "This record confirms activities marked complete by the learner. It does not certify assessed skills or constitute an official qualification.",
+  "campus.five_year_program": "Five-year learning pathway"
 }

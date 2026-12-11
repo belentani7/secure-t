@@ -412,5 +412,6 @@
   "services.back_to_campus": "Zur?ck zum Campus",
   "header.services": "Leistungen",
   "verify.unavailable": "Der Prüfdienst ist nicht verfügbar. Der Code wurde nicht geprüft.",
-  "verify.scope": "Dieser Nachweis bestätigt vom Lernenden als abgeschlossen markierte Aktivitäten. Er bescheinigt keine geprüften Kompetenzen und ist kein offizieller Abschluss."
+  "verify.scope": "Dieser Nachweis bestätigt vom Lernenden als abgeschlossen markierte Aktivitäten. Er bescheinigt keine geprüften Kompetenzen und ist kein offizieller Abschluss.",
+  "campus.five_year_program": "Fünfjähriger Lernpfad"
 }

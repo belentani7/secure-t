@@ -412,5 +412,6 @@
   "services.back_to_campus": "Tornar al campus",
   "header.services": "Serveis",
   "verify.unavailable": "El servei de verificació no està disponible. El codi no s’ha comprovat.",
-  "verify.scope": "Aquest registre acredita activitats marcades com a completades per l’alumne. No certifica competències avaluades ni és un títol oficial."
+  "verify.scope": "Aquest registre acredita activitats marcades com a completades per l’alumne. No certifica competències avaluades ni és un títol oficial.",
+  "campus.five_year_program": "Itinerari de cinc anys"
 }

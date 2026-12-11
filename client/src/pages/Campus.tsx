@@ -532,6 +532,9 @@ export default function Campus() {
             <Link href="/mentor" className="hover:text-white">
               {t("footer.mentor")}
             </Link>
+            <a href="campus/full/itinerarios/programa.html" className="hover:text-white">
+              {t("campus.five_year_program")}
+            </a>
             <a href="campus/full/progreso.html" className="hover:text-white">
               {t("footer.campus_progress")}
             </a>
