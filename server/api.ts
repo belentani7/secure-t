@@ -2,6 +2,16 @@ import { randomBytes } from "node:crypto";
 import { Router, type Request, type Response } from "express";
 import type { Db } from "./db.ts";
 import { audit } from "./db.ts";
+import { CAMPUS_PROGRAMS } from "../client/src/data/campus.generated.ts";
+import { campusItems, progressId } from "../client/src/lib/progress.ts";
+
+const programs = new Map(CAMPUS_PROGRAMS.map(program => [
+  program.slug, {
+    title: program.title,
+    required: campusItems(program.weeks.length).map(item => progressId(program.slug, item)),
+  },
+]));
+const allowedProgress = new Set([...programs.values()].flatMap(program => program.required));
 import {
   clearLoginAttempts,
   clearSessionCookie,
@@ -173,15 +183,21 @@ export function createApi(db: Db): Router {
     );
     const remove = db.prepare("DELETE FROM progress WHERE user_id = ? AND item_id = ?");
 
+    // Validate the entire batch before writing any progress.
     for (const [id, value] of entries) {
-      if (typeof id !== "string" || id.length === 0 || id.length > 120) {
-        return fail(res, 400, "Invalid progress item id");
+      if (!allowedProgress.has(id)) return fail(res, 400, "Unknown progress item id");
+      if (typeof value !== "boolean") return fail(res, 400, "Progress values must be boolean");
+    }
+    db.exec("BEGIN IMMEDIATE");
+    try {
+      for (const [id, value] of entries) {
+        if (value) upsert.run(user.id, id, now);
+        else remove.run(user.id, id);
       }
-      if (typeof value !== "boolean") {
-        return fail(res, 400, "Progress values must be boolean");
-      }
-      if (value) upsert.run(user.id, id, now);
-      else remove.run(user.id, id);
+      db.exec("COMMIT");
+    } catch (error) {
+      db.exec("ROLLBACK");
+      throw error;
     }
 
     res.json({ items: readProgress(db, user.id) });
@@ -218,19 +234,13 @@ export function createApi(db: Db): Router {
     if (!user) return;
 
     const slug = text(req.body?.programSlug, 60);
-    const title = text(req.body?.programTitle, 120);
-    const required = req.body?.requiredItems;
-
     if (!slug || !SLUG.test(slug)) return fail(res, 400, "Invalid program slug");
-    if (!title) return fail(res, 400, "Invalid program title");
-    if (!Array.isArray(required) || required.length === 0 || required.length > 500) {
-      return fail(res, 400, "requiredItems must be a non-empty array");
-    }
-
+    const program = programs.get(slug);
+    if (!program) return fail(res, 404, "Unknown program");
+    const title = program.title;
     const done = readProgress(db, user.id);
-    const missing = required.filter(
-      (item) => typeof item !== "string" || done[item] !== true,
-    );
+    // Client-supplied titles and requiredItems never authorize issuance.
+    const missing = program.required.filter(item => done[item] !== true);
     if (missing.length > 0) {
       return fail(res, 409, "Program is not complete", { missing: missing.length });
     }

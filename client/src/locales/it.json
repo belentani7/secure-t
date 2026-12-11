@@ -410,5 +410,7 @@
   "services.repository": "Vedi il progetto open source",
   "services.manual": "I servizi si concordano e fatturano manualmente. Questo sito non elabora pagamenti n? attiva un contratto di supporto.",
   "services.back_to_campus": "Torna al campus",
-  "header.services": "Servizi"
+  "header.services": "Servizi",
+  "verify.unavailable": "Il servizio di verifica non è disponibile. Il codice non è stato verificato.",
+  "verify.scope": "Questo registro attesta le attività dichiarate completate dallo studente. Non certifica competenze valutate e non costituisce un titolo ufficiale."
 }

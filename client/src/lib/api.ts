@@ -78,9 +78,19 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
 
   if (response.status === 204) return undefined as T;
 
-  const data = (await response.json().catch(() => ({}))) as { error?: string };
+  let data: unknown;
+  try {
+    data = await response.json();
+  } catch {
+    // A static host may return HTML, including a 200 SPA fallback.
+    throw new ApiError(503, "API unavailable: expected JSON");
+  }
+  if (!data || typeof data !== "object" || Array.isArray(data)) {
+    throw new ApiError(503, "API unavailable: invalid response");
+  }
   if (!response.ok) {
-    throw new ApiError(response.status, data.error || `HTTP ${response.status}`);
+    const message = (data as { error?: unknown }).error;
+    throw new ApiError(response.status, typeof message === "string" ? message : "HTTP " + response.status);
   }
   return data as T;
 }
@@ -107,10 +117,10 @@ export const api = {
     }),
 
   credentials: () => request<{ credentials: Credential[] }>("/api/me/credentials"),
-  issueCredential: (programSlug: string, programTitle: string, requiredItems: string[]) =>
+  issueCredential: (programSlug: string) =>
     request<{ credential: Credential; created: boolean }>("/api/me/credentials", {
       method: "POST",
-      body: JSON.stringify({ programSlug, programTitle, requiredItems }),
+      body: JSON.stringify({ programSlug }),
     }),
   verify: (code: string) => request<Verification>(`/api/credentials/${encodeURIComponent(code)}`),
 

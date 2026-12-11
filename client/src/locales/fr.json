@@ -410,5 +410,7 @@
   "services.repository": "Voir le projet ouvert",
   "services.manual": "Les services sont convenus et factur?s manuellement. Ce site ne traite pas de paiements et ne cr?e pas de contrat d'assistance.",
   "services.back_to_campus": "Retour au campus",
-  "header.services": "Services"
+  "header.services": "Services",
+  "verify.unavailable": "Le service de vérification est indisponible. Le code n’a pas été vérifié.",
+  "verify.scope": "Ce document atteste les activités déclarées terminées par l’apprenant. Il ne certifie pas des compétences évaluées et ne constitue pas un diplôme officiel."
 }

@@ -410,5 +410,7 @@
   "services.repository": "Veure el projecte obert",
   "services.manual": "La contractaci? s'acorda manualment i es factura. Aquest lloc no processa pagaments ni crea una relaci? de suport.",
   "services.back_to_campus": "Tornar al campus",
-  "header.services": "Serveis"
+  "header.services": "Serveis",
+  "verify.unavailable": "El servei de verificació no està disponible. El codi no s’ha comprovat.",
+  "verify.scope": "Aquest registre acredita activitats marcades com a completades per l’alumne. No certifica competències avaluades ni és un títol oficial."
 }

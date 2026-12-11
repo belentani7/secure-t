@@ -33,7 +33,7 @@ bash scripts/e2e-check.sh   # comprobación de extremo a extremo
 - **Base de datos:** SQLite en `data/secure-t.db`. Usa `node:sqlite`, incluido en Node 22 o superior. No hace falta instalar un servicio.
 - **Cuentas:** registro y acceso con `scrypt` y cookie de sesión HttpOnly. La contraseña nunca se devuelve al navegador.
 - **Progreso:** se guarda en la cuenta y se fusiona con el progreso local del navegador.
-- **Credenciales:** se emiten al completar un programa y se verifican en `/verify/<código>`.
+- **Credenciales:** registros de finalización autodeclarada; el servidor exige todos los elementos del programa canónico. No son pruebas de competencia evaluada ni títulos oficiales.
 - **Notificaciones y administración:** roles `student`, `faculty` y `admin`.
 - **Administrador inicial:** define `SECURE_T_ADMIN_EMAIL` y `SECURE_T_ADMIN_PASSWORD` antes del primer arranque.
 
@@ -53,3 +53,7 @@ Este repositorio unifica el código ejecutable, el campus y los materiales educa
 ### Correcciones de reproducibilidad (21-11-2026)
 
 El desarrollo y las pruebas regeneran el currículo antes de cargar React; de esta forma una instalación limpia no depende de un archivo de campus generado en una sesión anterior. Se incluye `pnpm-workspace.yaml` con la única excepción de compilación permitida (`esbuild`) y el override de `body-parser` ya presente en el lockfile. La portada distingue explícitamente los indicadores ficticios de ejemplo del progreso real de un alumno. Estos cambios no acreditan cuentas, titulaciones ni funciones remotas que aún no estén implementadas.
+
+### Integridad de progreso y credenciales — V22
+
+El servidor valida el lote completo de progreso contra el catálogo canónico de cuatro programas antes de iniciar una transacción SQLite. Los requisitos y el título de una credencial se determinan en el servidor, no en el navegador. Las credenciales previas no se revocan automáticamente. La verificación distingue códigos desconocidos de indisponibilidad de la API. El progreso sigue siendo autodeclarado: la evaluación acreditada de competencias requiere un flujo de revisión separado.

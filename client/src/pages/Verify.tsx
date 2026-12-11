@@ -9,7 +9,7 @@ export default function Verify() {
   const { t } = useTranslation();
   const [, params] = useRoute("/verify/:code");
   const code = params?.code ?? "";
-  const [state, setState] = useState<"loading" | "ok" | "missing">("loading");
+  const [state, setState] = useState<"loading" | "ok" | "missing" | "unavailable">("loading");
   const [data, setData] = useState<Verification | null>(null);
 
   useEffect(() => {
@@ -24,7 +24,7 @@ export default function Verify() {
       })
       .catch((error) => {
         if (cancelled) return;
-        setState(error instanceof ApiError && error.status === 404 ? "missing" : "missing");
+        setState(error instanceof ApiError && error.status === 404 ? "missing" : "unavailable");
       });
     return () => {
       cancelled = true;
@@ -49,6 +49,12 @@ export default function Verify() {
           </div>
         )}
 
+        {state === "unavailable" && (
+          <p role="alert" className="mt-8 rounded-xl border border-white/20 p-4 text-sm text-white/70">
+            {t("verify.unavailable")}
+          </p>
+        )}
+
         {state === "ok" && data && (
           <div className="mt-8 space-y-4">
             <div
@@ -62,6 +68,7 @@ export default function Verify() {
               {data.valid ? t("verify.valid") : t("verify.revoked")}
             </div>
 
+            <p className="text-sm leading-relaxed text-white/70">{t("verify.scope")}</p>
             <dl className="divide-y divide-white/10 rounded-xl border border-white/10">
               {[
                 [t("verify.holder"), data.holder],

@@ -410,5 +410,7 @@
   "services.repository": "Open-Source-Projekt ansehen",
   "services.manual": "Leistungen werden manuell vereinbart und abgerechnet. Diese Website verarbeitet keine Zahlungen und schlie?t keinen Supportvertrag ab.",
   "services.back_to_campus": "Zur?ck zum Campus",
-  "header.services": "Leistungen"
+  "header.services": "Leistungen",
+  "verify.unavailable": "Der Prüfdienst ist nicht verfügbar. Der Code wurde nicht geprüft.",
+  "verify.scope": "Dieser Nachweis bestätigt vom Lernenden als abgeschlossen markierte Aktivitäten. Er bescheinigt keine geprüften Kompetenzen und ist kein offizieller Abschluss."
 }

@@ -82,10 +82,10 @@ export default function Portal({ section }: { section: PortalSection }) {
 
   const global = globalProgress(progress, programs);
 
-  const issue = async (slug: string, title: string, items: string[]) => {
+  const issue = async (slug: string) => {
     setBusy(slug);
     try {
-      const result = await api.issueCredential(slug, title, items);
+      const result = await api.issueCredential(slug);
       toast.success(t("portal.credentials.issued"), {
         description: result.credential.code,
       });
@@ -328,6 +328,7 @@ export default function Portal({ section }: { section: PortalSection }) {
 
             <div className="rounded-2xl border border-white/10 bg-[#111922] p-6">
               <h2 className="font-display text-xl font-bold">{t("portal.credentials.available")}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-white/70">{t("verify.scope")}</p>
               <div className="mt-5 space-y-3">
                 {programs.map((program) => {
                   const result = courseProgress(progress, program.slug, program.items);
@@ -351,7 +352,7 @@ export default function Portal({ section }: { section: PortalSection }) {
                         <button
                           type="button"
                           disabled={busy === program.slug}
-                          onClick={() => void issue(program.slug, program.title, program.items)}
+                          onClick={() => void issue(program.slug)}
                           className="inline-flex items-center gap-2 rounded-xl bg-[#b8f36b] px-3 py-2 text-xs font-bold text-[#0b1117] disabled:opacity-50"
                         >
                           {busy === program.slug ? (

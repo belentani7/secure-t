@@ -4,6 +4,11 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { createApp } from "../server/app.ts";
+import { CAMPUS_PROGRAMS } from "../client/src/data/campus.generated.ts";
+import { campusItems, progressId } from "../client/src/lib/progress.ts";
+const program = CAMPUS_PROGRAMS.find(p => p.slug === "ciber-defensiva");
+assert.ok(program);
+const required = campusItems(program.weeks.length).map(item => progressId(program.slug,item));
 
 const dir = mkdtempSync(path.join(tmpdir(), "secure-t-api-"));
 const { server, db } = createApp({
@@ -145,7 +150,30 @@ test("credential is refused while the program is incomplete", async () => {
     },
   });
   assert.equal(result.status, 409);
-  assert.equal(result.data.missing, 1);
+  assert.equal(result.data.missing, required.length - 1);
+});
+
+test("credential rejects unknown programs and ignores shortened client requirements", async () => {
+  const unknown = await call("/api/me/credentials", {
+    method: "POST", cookie: studentCookie,
+    body: { programSlug: "invented-course", programTitle: "Fake", requiredItems: [required[0]] },
+  });
+  assert.equal(unknown.status, 404);
+  const shortened = await call("/api/me/credentials", {
+    method: "POST", cookie: studentCookie,
+    body: { programSlug: program.slug, programTitle: "Fake", requiredItems: [required[0]] },
+  });
+  assert.equal(shortened.status, 409);
+});
+test("invalid progress batch writes nothing", async () => {
+  const before = await call("/api/me/progress", { cookie: studentCookie });
+  const result = await call("/api/me/progress", {
+    method: "POST", cookie: studentCookie,
+    body: { items: { [required[1]]: true, "invented-course/quiz": true } },
+  });
+  assert.equal(result.status, 400);
+  const after = await call("/api/me/progress", { cookie: studentCookie });
+  assert.deepEqual(after.data.items, before.data.items);
 });
 
 let credentialCode = "";
@@ -154,7 +182,7 @@ test("credential is issued when every required item is done", async () => {
   await call("/api/me/progress", {
     method: "POST",
     cookie: studentCookie,
-    body: { items: { "ciber-defensiva/semana-02": true } },
+    body: { items: Object.fromEntries(required.map(id => [id, true])) },
   });
   const result = await call("/api/me/credentials", {
     method: "POST",
@@ -167,6 +195,7 @@ test("credential is issued when every required item is done", async () => {
   });
   assert.equal(result.status, 201);
   assert.equal(result.data.created, true);
+  assert.equal(result.data.credential.programTitle, program.title);
   credentialCode = result.data.credential.code;
   assert.match(credentialCode, /^ST-[A-Z0-9]{5}-[A-Z0-9]{5}$/);
 
