@@ -1,6 +1,6 @@
 
 'use client';
-import { Fragment, useEffect, useId, useRef } from 'react';
+import React, { Fragment, useEffect, useId, useRef, type ReactNode } from 'react';
 import { X } from 'lucide-react';
 import { cn } from '../utils/cn';
 import { Button } from './Button';
@@ -10,7 +10,7 @@ interface ModalProps {
   onClose: () => void;
   title?: string;
   description?: string;
-  children: React.ReactNode;
+  children: ReactNode;
   size?: 'sm' | 'md' | 'lg' | 'xl' | 'full';
 }
 

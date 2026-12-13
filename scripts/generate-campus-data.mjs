@@ -58,10 +58,10 @@ function readCourse(slug) {
   const syllabus = readFileSync(path.join(dir, "syllabus.md"), "utf8");
   const title = syllabus.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? slug;
   const hours = Number(syllabus.match(/(\d+)\s*horas/i)?.[1] ?? 0);
-  const description = section(syllabus, "Descripcion") || section(syllabus, "DescripciÃ³n");
+  const description = section(syllabus, "Descripcion") || section(syllabus, "Descripción");
   const objectives = bullets(section(syllabus, "Objetivos de aprendizaje"));
   const assessment = bullets(section(syllabus, "Evaluacion estilo Harvard"))
-    .concat(bullets(section(syllabus, "EvaluaciÃ³n estilo Harvard")));
+    .concat(bullets(section(syllabus, "Evaluación estilo Harvard")));
 
   const weekFiles = readdirSync(dir)
     .filter(name => /^semana-\d+\.md$/.test(name))
@@ -71,7 +71,7 @@ function readCourse(slug) {
     const number = Number(file.match(/semana-(\d+)/)?.[1] ?? 0);
     const text = readFileSync(path.join(dir, file), "utf8");
     const rawTitle = text.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? file;
-    const weekTitle = rawTitle.replace(/^Semana\s+\d+\s*[:Â·-]\s*/i, "").trim();
+    const weekTitle = rawTitle.replace(/^Semana\s+\d+\s*[:·-]\s*/i, "").trim();
     const learning = bullets(section(text, "Objetivos de aprendizaje"));
     const objective =
       learning[0] ||

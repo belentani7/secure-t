@@ -46,3 +46,5 @@ __pycache__/
 htmlcov/
 playwright-report/
 test-results/
+*.bak*
+*.bak-*

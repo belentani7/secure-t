@@ -22,12 +22,7 @@ keywords = ["vercel_"]
 description = "Identificadores públicos de localStorage da aplicação (não são credenciais)"
 regexTarget = "secret"
 regexes = [
-  '''^belentani-gems-v1$''',
-  '''^belentani\.omega\.v2$''',
-  '''^belentani-judas-ritual-v1$''',
-  '''^belentani-cv-studio:cv:v[0-9]+$''',
-  '''^manosabiertas\.ruta\.v1$'''
-]
+  '''^belentani-cv-studio:cv:v[0-9]+$'''
 
 # Histórico: exportação de chat removida do HEAD (commit d54fd99); a chave
 # Google embutida segue pendente de rotação (AGENTS.md §14.2). Fingerprints

@@ -1,11 +1,11 @@
 
 'use client';
-import type { ReactNode } from 'react';
+import React from 'react';
 import { cn } from '../utils/cn';
 import { Button } from './Button';
 
 interface EmptyStateProps {
-  icon?: React.ReactNode;
+  icon?: ReactNode;
   title: string;
   description?: string;
   action?: { label: string; onClick: () => void; variant?: 'primary' | 'secondary' };
