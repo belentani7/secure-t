@@ -1,7 +1,7 @@
 
 'use client';
-import { Children, cloneElement, forwardRef, isValidElement, type ButtonHTMLAttributes, type ReactElement, type ReactNode } from 'react';
-import { cn } from '../utils/cn';
+import { forwardRef, type ButtonHTMLAttributes, type ReactElement, type ReactNode, isValidElement, cloneElement } from 'react';
+import { cn } from '@/lib/utils';
 
 export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'> {
   variant?: 'primary' | 'secondary' | 'ghost' | 'danger';
@@ -31,21 +31,26 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     const isDisabled = disabled || loading;
     
     if (asChild) {
-      const child = Children.only(children);
-      if (!isValidElement(child)) return null;
-      return cloneElement(child as ReactElement<Record<string, unknown>>, {
-        ...props,
-        ref,
-        className: cn(
-          BASE,
-          VARIANTS[variant ?? 'primary'],
-          SIZES[size ?? 'md'],
-          className,
-          (child.props as { className?: string }).className
-        ),
-        'aria-busy': loading,
-        'aria-disabled': isDisabled,
-      });
+      return (
+        <slot>
+          {React.Children.map(children, child => 
+            isValidElement(child) ? cloneElement(child as ReactElement, {
+              ...props,
+              ref,
+              disabled: isDisabled,
+              className: cn(
+                BASE,
+                VARIANTS[variant ?? 'primary'],
+                SIZES[size ?? 'md'],
+                className,
+                child.props?.className
+              ),
+              'aria-busy': loading,
+              'aria-disabled': isDisabled
+            }) : child
+          )}
+        </slot>
+      );
     }
 
     return (

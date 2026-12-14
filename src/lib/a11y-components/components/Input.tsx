@@ -1,7 +1,7 @@
 
 'use client';
 import { forwardRef, type InputHTMLAttributes, useId } from 'react';
-import { cn } from '../utils/cn';
+import { cn } from '@/lib/utils';
 
 export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'size'> {
   label?: string;

@@ -1,8 +1,8 @@
 
 'use client';
-import React, { Fragment, useEffect, useId, useRef, type ReactNode } from 'react';
+import { Fragment, useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
-import { cn } from '../utils/cn';
+import { cn } from '@/lib/utils';
 import { Button } from './Button';
 
 interface ModalProps {
@@ -10,7 +10,7 @@ interface ModalProps {
   onClose: () => void;
   title?: string;
   description?: string;
-  children: ReactNode;
+  children: React.ReactNode;
   size?: 'sm' | 'md' | 'lg' | 'xl' | 'full';
 }
 
@@ -23,9 +23,6 @@ const SIZES = {
 } as const;
 
 export function Modal({ open, onClose, title, description, children, size = 'md' }: ModalProps) {
-  const instanceId = useId();
-  const titleId = `${instanceId}-title`;
-  const descriptionId = `${instanceId}-description`;
   const overlayRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const previousActiveElement = useRef<HTMLElement | null>(null);
@@ -86,14 +83,14 @@ export function Modal({ open, onClose, title, description, children, size = 'md'
         )}
         role="dialog"
         aria-modal="true"
-        aria-labelledby={title ? titleId : undefined}
-        aria-describedby={description ? descriptionId : undefined}
+        aria-labelledby={title ? 'modal-title' : undefined}
+        aria-describedby={description ? 'modal-description' : undefined}
       >
         {(title || description) && (
           <div className="mb-4 flex items-start justify-between gap-4">
             <div>
-              {title && <h2 id={titleId} className="text-lg font-semibold text-foreground">{title}</h2>}
-              {description && <p id={descriptionId} className="text-sm text-muted-foreground">{description}</p>}
+              {title && <h2 id="modal-title" className="text-lg font-semibold text-foreground">{title}</h2>}
+              {description && <p id="modal-description" className="text-sm text-muted-foreground">{description}</p>}
             </div>
             <Button variant="ghost" size="sm" onClick={onClose} aria-label="Close modal">
               <X className="h-4 w-4" aria-hidden="true" />

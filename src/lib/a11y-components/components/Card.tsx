@@ -1,7 +1,7 @@
 
 'use client';
-import { forwardRef, type HTMLAttributes, type KeyboardEvent } from 'react';
-import { cn } from '../utils/cn';
+import { forwardRef, type HTMLAttributes } from 'react';
+import { cn } from '@/lib/utils';
 
 export interface CardProps extends HTMLAttributes<HTMLDivElement> {
   variant?: 'default' | 'elevated' | 'outlined' | 'glass';
@@ -20,17 +20,12 @@ const BASE = 'rounded-xl transition-all duration-200 focus-visible:outline-none 
 
 export const Card = forwardRef<HTMLDivElement, CardProps>(
   ({ variant = 'default', interactive = false, loading = false, className, children, ...props }, ref) => {
+    const Component = interactive ? 'button' : 'div';
+    
     return (
-      <div
+      <Component
         ref={ref}
-        role={interactive ? 'button' : undefined}
-        tabIndex={interactive && !loading ? 0 : undefined}
-        onKeyDown={(event: KeyboardEvent<HTMLDivElement>) => {
-          if (interactive && (event.key === 'Enter' || event.key === ' ')) {
-            event.preventDefault();
-            props.onClick?.(event as unknown as React.MouseEvent<HTMLDivElement>);
-          }
-        }}
+        disabled={loading}
         aria-busy={loading}
         aria-disabled={loading}
         className={cn(
@@ -49,7 +44,7 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
           </div>
         )}
         {children}
-      </div>
+      </Component>
     );
   }
 );
