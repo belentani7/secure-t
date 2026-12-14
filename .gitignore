@@ -48,3 +48,6 @@ playwright-report/
 test-results/
 *.bak*
 *.bak-*
+
+# Local editor and recovery artifacts
+*.tmp
