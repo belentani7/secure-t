@@ -242,6 +242,14 @@ export default function Campus() {
                 {t("campus.continue_left_off")}
               </Link>
             </div>
+            <div lang="es" className="mt-4 flex flex-wrap gap-x-6 text-sm text-white/90">
+              <a className="inline-flex min-h-11 items-center gap-2 underline underline-offset-4" href={import.meta.env.BASE_URL + "estudiar/index.html"}>
+                Biblioteca de 80 semanas <ArrowUpRight aria-hidden="true" className="size-4" />
+              </a>
+              <a className="inline-flex min-h-11 items-center gap-2 underline underline-offset-4" href={import.meta.env.BASE_URL + "campus/full/workstation/turno.html"}>
+                Turno de guardia <ArrowUpRight aria-hidden="true" className="size-4" />
+              </a>
+            </div>
           </div>
 
           <dl className="grid grid-cols-2 gap-x-8 gap-y-6 border-t border-white/10 pt-6 text-sm">

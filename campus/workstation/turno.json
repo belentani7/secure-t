@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "title": "Una factura urgente",
+    "app": "Correo",
+    "question": "Compras solicita cambiar hoy la cuenta bancaria de un proveedor. ¿Qué harías antes de tramitar el pago?",
+    "lesson": "El nombre visible lo elige el remitente. Contrasta los datos de contacto con un registro independiente.",
+    "records": [
+      "Asunto · Factura 341, segundo aviso",
+      "Responder a · cobros@ejemplo.invalid\nFicha aprobada · pagos@proveedor.invalid",
+      "Adjunto · 142 KB"
+    ],
+    "options": [
+      "Responder al hilo para pedir garantías",
+      "Llamar al contacto de la ficha y detener el cambio hasta verificarlo",
+      "Aprobar porque coincide la referencia"
+    ],
+    "evidence": 1,
+    "action": 1,
+    "why": "El destino de la respuesta difiere del registro. La referencia puede haberse copiado. Un canal conocido permite resolver la duda sin depender del correo.",
+    "course": "ciber-defensiva"
+  },
+  {
+    "id": 2,
+    "title": "El archivo compartido",
+    "app": "Archivos",
+    "question": "Una tutora necesita revisar un único trabajo. ¿Qué permiso le concedes?",
+    "lesson": "El mínimo privilegio limita el alcance, la duración y las acciones autorizadas.",
+    "records": [
+      "Última edición · martes 16:42",
+      "Carpeta · 26 trabajos de clase",
+      "Encargo · comentar informe 08 hasta el viernes"
+    ],
+    "options": [
+      "Compartir solo el informe con permiso de comentario y caducidad",
+      "Dar edición sobre la carpeta a la tutora",
+      "Publicar el informe con enlace abierto"
+    ],
+    "evidence": 2,
+    "action": 0,
+    "why": "El encargo delimita documento, operación y plazo. Comprueba los permisos heredados y verifica su retirada al finalizar.",
+    "course": "gobernanza-compliance"
+  },
+  {
+    "id": 3,
+    "title": "La copia de anoche",
+    "app": "Respaldo",
+    "question": "Hay que volver al servicio en dos horas. ¿Qué prueba demuestra si el plan puede cumplir el objetivo?",
+    "lesson": "RTO es el tiempo objetivo de recuperación. RPO se refiere a cuántos datos recientes se admite perder.",
+    "records": [
+      "Ensayo aislado · restauración 145 min, sin validación",
+      "Copia finalizada · 03:00",
+      "Espacio libre · 210 GB"
+    ],
+    "options": [
+      "Declarar éxito porque la copia terminó",
+      "Comprar más espacio de almacenamiento",
+      "Reducir el tiempo de recuperación y repetir el ensayo con validación"
+    ],
+    "evidence": 0,
+    "action": 2,
+    "why": "145 minutos ya superan los 120 disponibles en 25. Mide también el tiempo de comprobar integridad y reabrir el servicio.",
+    "course": "ciber-defensiva"
+  },
+  {
+    "id": 4,
+    "title": "Un resumen demasiado seguro",
+    "app": "Asistente",
+    "question": "El resumen afirma que se aprobó una beca. ¿Qué se puede comunicar a la estudiante?",
+    "lesson": "Una respuesta fluida puede añadir hechos. Verifica cada afirmación decisiva en el documento autorizado.",
+    "records": [
+      "Resumen automático · aprobada por unanimidad",
+      "Acta firmada · decisión aplazada al día 17",
+      "Confianza indicada · 98 %"
+    ],
+    "options": [
+      "Confirmar la beca indicando la confianza",
+      "Comunicar el aplazamiento y corregir el resumen",
+      "Solicitar al mismo modelo un voto de desempate"
+    ],
+    "evidence": 1,
+    "action": 1,
+    "why": "El acta es la fuente de la decisión. Un porcentaje del modelo no sustituye un acuerdo documentado.",
+    "course": "ia-aplicada-segura"
+  },
+  {
+    "id": 5,
+    "title": "El informe mensual",
+    "app": "Datos",
+    "question": "Antes de publicar una tabla agregada, ¿qué riesgo queda por resolver?",
+    "lesson": "Una combinación infrecuente puede identificar a alguien incluso después de quitar su nombre.",
+    "records": [
+      "Sede norte · 280 participantes",
+      "Exportación · sin columna de nombre",
+      "Sede sur · turno noche · una sola persona · motivo de baja"
+    ],
+    "options": [
+      "Agrupar categorías y retirar el motivo antes de revisar de nuevo",
+      "Publicar porque faltan los nombres",
+      "Sustituir el nombre por iniciales"
+    ],
+    "evidence": 2,
+    "action": 0,
+    "why": "El grupo unitario permite atribuir información sensible a una persona. Reduce el detalle y comprueba si otras tablas permiten deducirlo.",
+    "course": "gobernanza-compliance"
+  },
+  {
+    "id": 6,
+    "title": "Cierre de turno",
+    "app": "Bitácora",
+    "question": "Un compañero sospecha una pérdida de archivos. Decide cómo cerrar el parte.",
+    "lesson": "Un buen relevo separa hechos, hipótesis y comprobaciones pendientes. Conserva la secuencia temporal.",
+    "records": [
+      "09:10 · disco no disponible. 09:14 · volumen montado. Integridad pendiente.",
+      "09:15 · chat interno: seguro que se borró todo",
+      "09:18 · fin del turno"
+    ],
+    "options": [
+      "Confirmar borrado definitivo en el parte",
+      "Cerrar el incidente porque el volumen volvió",
+      "Registrar la interrupción y asignar la verificación de integridad al relevo"
+    ],
+    "evidence": 0,
+    "action": 2,
+    "why": "La disponibilidad volvió en cuatro minutos. Aún falta comparar el contenido con una referencia válida antes de concluir si hubo pérdida.",
+    "course": "ciber-defensiva"
+  }
+]

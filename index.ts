@@ -1,3 +1,4 @@
+import cases from "./campus/workstation/turno.json";
 import express from "express";
 import { timingSafeEqual } from "node:crypto";
 import { createServer } from "http";
@@ -85,6 +86,17 @@ app.get("/api/health", (_req, res) => res.json({
   tutorConfigured: process.env.NODE_ENV !== "production" || Boolean(process.env.SECURE_T_TUTOR_API_KEY),
   capabilities: ["catalog", "demo-progress"],
 }));
+app.post("/api/guard", (req, res) => {
+  const { id, evidence, action } = req.body ?? {};
+  const item = cases.find(entry => entry.id === id);
+  const valid = (value: unknown) => typeof value === "number" && Number.isInteger(value) && value >= 0 && value < 3;
+  if (!item || !valid(evidence) || !valid(action)) {
+    res.status(400).json({ error: "Invalid exercise" });
+    return;
+  }
+  res.json({ proof: item.evidence === evidence, decision: item.action === action });
+});
+
 app.get("/api/catalog", (_req, res) => res.json(catalog));
 app.get("/api/progress", (_req, res) => res.json({
   demo: true, verified: false, persisted: false,

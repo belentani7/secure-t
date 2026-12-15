@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{--ink:#152e32;--paper:#f7f6ef;--line:#c3ccc4;--signal:#ffb053}
+body{margin:0;color:var(--ink);background:#10282b;font:1rem/1.48 system-ui,sans-serif}
+header,aside,nav,main{display:flex}
+header{color:var(--paper);align-items:center;gap:2rem;padding:.5rem 4vw;border-bottom:1px solid #446161}
+strong,legend,#status,#count{font:600 .85rem/1.5 monospace;letter-spacing:.04em}
+strong,#count{color:var(--signal)}
+a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:.25rem}
+header a{margin-left:auto}
+main{width:min(94%,74rem);margin:4vh auto;align-items:flex-start}
+aside,nav{flex-direction:column}
+aside{width:29%;padding:1rem 2rem 1rem 0;color:var(--paper)}
+h1,h2,h3,p{margin:0 0 1rem}
+h1{font-size:1.55rem;font-weight:500;letter-spacing:-.04em}
+button,summary,label{cursor:pointer;min-height:46px;padding:.7rem;font:inherit}
+button{color:var(--ink);background:var(--signal);border:0;font-weight:650}
+nav{margin:1rem 0 2rem}
+nav button{text-align:left;color:inherit;background:transparent;border-top:1px solid #466160;font-weight:450}
+nav button[aria-current]{background:#24474a;box-shadow:inset 3px 0 var(--signal)}
+article{flex:1;background:var(--paper);padding:clamp(1rem,3vw,3rem);border-top:5px solid var(--signal);min-width:0}
+h2{font:normal clamp(2rem,4vw,3.6rem)/1 Georgia,serif;letter-spacing:-.045em}
+#question{font-size:1.12rem;max-width:60ch}
+fieldset{border:0;padding:0;min-width:0;margin:1.25rem 0}
+legend{padding:0 0 .45rem}
+label{border-top:1px solid var(--line);display:flex;align-items:baseline;gap:.7rem;white-space:pre-line}
+input{accent-color:var(--ink);flex:none}
+label:has(:checked),label:hover,section{background:#dce7df}
+summary{padding-left:0}
+section{padding:1rem;margin-top:1rem}
+#next,#check{display:block;margin-top:.7rem;background:var(--ink);color:white;padding-inline:1.25rem}
+:focus-visible{outline:3px solid #0786cd;outline-offset:2px}
+@media(max-width:48rem){main{display:block;margin:0 auto 2rem}header span{display:none}aside{width:100%;padding:1rem 0 .4rem}nav{flex-direction:row;overflow:auto;margin:0 0 .4rem}nav button{white-space:nowrap}h1,#count{margin-bottom:.4rem}aside>a{display:none}label{padding-inline:.25rem}#check,#next{width:100%}}
