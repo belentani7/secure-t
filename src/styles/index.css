@@ -37,3 +37,26 @@ body {
   outline: 3px solid currentColor;
   outline-offset: 3px;
 }
+
+/* --- BELENTANI HYPERGL ENHANCEMENTS SECURE-T --- */
+.hypergl-glass-card {
+  background: rgba(13, 17, 23, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 255, 157, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 0 0 1px rgba(255, 255, 157, 0.1);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hypergl-glass-card:hover {
+  border-color: rgba(0, 255, 157, 0.6);
+  box-shadow: 0 12px 40px 0 rgba(0, 255, 157, 0.2), inset 0 0 15px rgba(0, 255, 157, 0.15);
+  transform: translateY(-2px);
+}
+.hypergl-neon-glow {
+  text-shadow: 0 0 12px rgba(0, 255, 157, 0.6), 0 0 24px rgba(0, 255, 157, 0.3);
+}
+.hypergl-gradient-text {
+  background: linear-gradient(135deg, #00FF9D 0%, #0ea5e9 50%, #FF0055 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

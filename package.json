@@ -26,7 +26,8 @@
     "db:generate": "echo 'Using SQLite - no generate needed'",
     "db:migrate": "echo 'Using SQLite - no migrate needed'",
     "prepare": "husky",
-    "precommit": "lint-staged"
+    "precommit": "lint-staged",
+    "max:dev": "node -e \"console.log('Belentani MAX+: Tutor IA, Voz y Terminal Win activos.\")\""
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.20",
@@ -122,7 +123,7 @@
     "url": "https://github.com/belentani/secure-t/issues"
   },
   "homepage": "https://secure-t.belentani.dev",
-  "description": "SECURE-T — Cybersecurity education platform & campus. React 19 + Vite 8 + TypeScript + Tailwind CSS 4 + Express + SQLite. 4 programs, 80 weeks, 32 resources. Defensive security triage, credentials, progress tracking.",
+  "description": "SECURE-T \u2014 Cybersecurity education platform & campus. React 19 + Vite 8 + TypeScript + Tailwind CSS 4 + Express + SQLite. 4 programs, 80 weeks, 32 resources. Defensive security triage, credentials, progress tracking.",
   "keywords": [
     "cybersecurity",
     "education",

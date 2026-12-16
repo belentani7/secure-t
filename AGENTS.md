@@ -1,52 +1,108 @@
-# AGENTS.md — secure-t
+# AGENTS.md — Plantilla Unificada BELENTANI/NOIACORE
 
-## ¿Qué es este repositorio?
+## ¿Qué es este repositorio
 
-`secure-t` es la plataforma de seguridad y campus educativo del ecosistema BELENTANI / NOIACORE / PVC-U: aplicación React con campus formativo en español (4 programas, 80 semanas, 32 recursos generados desde `campus/`).
+`_TEMPLATES` — Proyecto BELENTANI: _TEMPLATES
 
-## Stack real
+**Tipo**: config (web-app | python-lib | mcp-server | webgl-experience | data-pipeline | monorepo-package | documentation)
 
-- React 19.3 + Vite 8 + TypeScript 5.6 + Tailwind CSS 4 (`client/`, alias `@` → `client/src`, `@shared` → `shared`)
-- API Express 4 en `server/` con SQLite (`node:sqlite`), sesiones con cookie HttpOnly y contraseñas con `scrypt`
-- Vitest 5 para tests unitarios; `node --test` para integridad y API en `tests/`
-- Despliegue: Vercel (`vercel.json`, salida `dist/public`, rewrites SPA para las 11 rutas). La API necesita un host Node (`npm start`)
+## Stack Unificado
+
+### Frontend / WebGL
+- **TypeScript** + **React** (si aplica) / Vanilla ES Modules
+- **Vite** (dev/build) o **Next.js** (SSR)
+- **Three.js r187+** con **WebGPURenderer** → fallback **WebGL2**
+- **GSAP** para animaciones
+- **WGSL / GLSL ES 3.00** para shaders
+- **KTX2 (Basis Universal)** para texturas GPU
+- **GLB (glTF 2.0/2.1) + Meshopt/Draco** para geometría
+
+### Backend / Python Core
+- **Python 3.12+** (3.15 preferred: lazy imports, UTF-8 default, free-threading opcional)
+- **uv** para gestión de dependencias y entornos (`uv init`, `uv add`, `uv run`)
+- **FastAPI** / **Starlette** para APIs
+- **Pydantic v2** para validación
+- **DuckDB** (analítica embebida) + **SQLite** (OLTP embebido) + **PostgreSQL + pgvector** (producción)
+- **LanceDB / Qdrant** para búsqueda vectorial (embeddings CLAP 512d)
+- **Polars / PyArrow / Apache Parquet** para Big Data columnar
+- **WebDataset (.tar.zst shards)** para datasets multimedia masivos
+
+### Audio / DSP
+- **Web Audio API** + **AudioWorklet** (hilo de audio 2.67 ms @48kHz)
+- **Opus 96 kbps** (web/streaming) + **FLAC -8** (archivo lossless)
+- **loudnorm=I=-14:TP=-1.5** (Spotify/Audio streaming standard)
+- **librosa / soundfile / pyloudnorm / ffmpeg** para procesamiento Python
+- **CLAP embeddings** (512d) para búsqueda semántica de audio
+
+### Agentes / MCP
+- **MCP Python SDK v2.3.0** (`MCPServer`, `mcp-types`, OTel, stdio/Streamable HTTP)
+- **Protocolo MCP 2026-07-28** (stateless, `server/discover`, MRTR, Tasks extension)
+- **Transporte**: `stdio` (local) + `streamable-http` (remoto)
+- **Servidores MCP estándar**: `filesystem-mcp`, `database-mcp`, `audio-mcp`, `graphics-mcp`, `webgl-mcp`, `agent-mcp`, `memory-mcp`, `knowledge-mcp`, `analytics-mcp`
+
+### Datos / Big Data
+- **Apache Parquet** (128 MB - 1 GB row groups, Zstd)
+- **Apache Arrow IPC** (.arrow/.feather, zero-copy Python↔Rust/C++)
+- **Zarr v3** (chunks 1-16 MB, Blosc/Zstd) para tensores/espectrogramas
+- **Safetensors** para pesos de modelos
+- **Data Lake**: Bronze (raw) → Silver (clean/Parquet) → Gold (app-ready)
+
+### Infraestructura
+- **Node.js 20+**, **pnpm** workspaces para monorepos
+- **Docker** / **OCI** containers
+- **HTTP/3 (QUIC)**, **WebTransport**, **WebSockets**
+- **Brotli** (web) / **Zstandard** (archivos) para compresión
+- **SHA-256** content-addressable storage para deduplicación
 
 ## Cómo ejecutar
 
+### Python (uv)
 ```bash
-npm ci --no-audit --no-fund --legacy-peer-deps
-npm run dev          # genera datos del campus, sincroniza superficies estáticas y levanta Vite
-npm run build        # ídem + vite build -> dist/public
-npm run typecheck    # tsc --noEmit (regenera el currículo antes)
-npm test             # vitest run
-npm run quality:check  # typecheck + tests node + vitest + build + verify-bundle (puerta completa)
-npm start              # API + cliente compilado en http://localhost:3000
-bash scripts/e2e-check.sh  # registro, progreso, credencial y verificación reales
+uv sync                    # Instala deps desde uv.lock
+uv run python -m _TEMPLATES  # Ejecuta módulo
+uv add paquete         # Añade dependencia
 ```
 
-`npm run dev`/`build`/`test`/`typecheck` regeneran siempre `client/src/data/campus.generated.ts` desde `campus/` vía `scripts/generate-campus-data.mjs`; no editar ese archivo a mano.
+### Node.js (pnpm)
+```bash
+pnpm install               # Instala deps
+pnpm dev                   # Desarrollo
+pnpm build                 # Build producción
+pnpm typecheck             # TypeScript check
+pnpm lint                  # ESLint
+pnpm test                  # Tests
+```
 
-## Estructura
-
-- `client/src/` — aplicación (páginas, i18n en `locales/`, datos generados)
-- `server/` — `db.ts` (esquema SQLite), `auth.ts` (scrypt, sesiones), `api.ts` (rutas), `app.ts` (Express + estáticos)
-- `data/secure-t.db` — base de datos local, ignorada por Git
-- `campus/`, `conceptos/`, `academic/`, `education/`, `ui/` — material formativo; `scripts/sync-campus.mjs` lo publica en `client/public`
-- `scripts/verify-bundle.mjs` — verifica bundle React real, assets existentes y rutas del campus en `dist/public`
-- `tests/*.test.mjs` — integridad de despliegue, entrada React y reproducibilidad (20261121)
+### MCP Server
+```bash
+uv run server.py           # stdio transport
+uv run server.py --transport streamable-http  # HTTP transport
+```
 
 ## Despliegue
 
-Vercel: `installCommand: npm ci --legacy-peer-deps`, `buildCommand: npm run build && node scripts/verify-bundle.mjs`, `outputDirectory: dist/public`. `vercel.json` incluye rewrites de `/campus`, `/progress`, `/mentor`, `/services`, `/notifications`, `/record`, `/credentials`, `/research`, `/faculty`, `/admin`, `/settings` a `index.html` y cabeceras de seguridad (CSP, HSTS, nosniff, frame-ancestors vía X-Frame-Options). La publicación real en Vercel no queda verificada solo por existir `vercel.json` (ver README).
+- **Frontend**: Vercel / Cloudflare Pages / GitHub Pages (static export)
+- **Backend**: Railway / Fly.io / Cloudflare Workers / Docker
+- **MCP**: stdio (local) o Streamable HTTP (remoto con auth)
+- **Datos**: MinIO/S3 + DuckDB/Parquet + Qdrant/LanceDB
+
+### Checklist pre-deploy
+- [ ] Build exitoso (`pnpm build` / `uv run python -m build`)
+- [ ] Typecheck limpio (`pnpm typecheck` / `uv run pyright`)
+- [ ] Lint limpio (`pnpm lint` / `uv run ruff check`)
+- [ ] Tests pasan (`pnpm test` / `uv run pytest`)
+- [ ] gitleaks limpio (`gitleaks detect --source .`)
+- [ ] No secretos en `.env`, `.env.local`, `secrets/**`, `*.pem`, `id_rsa*`
+- [ ] Variables de entorno en User scope: `[Environment]::SetEnvironmentVariable("KEY", "val", "User")`
 
 ## Seguridad
 
-- No commitear `.env`, claves ni secretos; plantilla en `.env.example`. Escaneo: `.gitleaks.toml`.
-- `.gitignore` impide que entren `dist/`, `node_modules/` y archivos `.env` privados.
-
-## Limitaciones (declaradas en README)
-
-Pantallas de demostración del producto; IA, credenciales, autenticación y notificaciones reales requieren integraciones externas. No se emiten diplomas oficiales. Los tests de compilación no sustituyen la navegación visual.
+- **NUNCA** commitear `.env`, claves, secretos, `*.pem`, `id_rsa*`
+- **gitleaks** en pre-commit y CI (`.gitleaks.toml` estándar)
+- Rotar claves expuestas inmediatamente (VERCEL_OIDC_TOKEN, API keys, etc.)
+- Secrets solo en variables de entorno de usuario (Windows)
+- Citar claves: nombre + últimos 4 chars máximo
+- `AGENTS.md`, `hygiene.yml`, `.cursor/rules/hygiene.mdc` obligatorios en raíz
 
 ## Licencia
 
@@ -54,39 +110,16 @@ MIT (código del ecosistema © Pedro Marcos Santos Belentani).
 
 ## Idioma de documentación
 
-Português > Español > English + Català
-
+**Português > Español > English (+ Català)**
 
 ---
 
-## Stack GK aplicado (gk.txt) — especificación complementaria
+*Plantilla generada por NOIACORE forge. Personalizar _TEMPLATES, Proyecto BELENTANI: _TEMPLATES, config, _TEMPLATES antes de usar.*
 
-Este repositorio sigue el dossier `C:\Users\USER\Desktop\gk.txt` (Python 3.15 + WebGL/WebGPU + MCP + bases de datos + big data de sonido). Resumen normativo:
-
-### Frontend / WebGL
-- TypeScript / ES Modules; Three.js r187+ con WebGPURenderer -> fallback WebGL2.
-- Shaders GLSL ES 3.00 / WGSL (TSL). Texturas KTX2 (Basis Universal); geometría GLB (glTF 2.0/2.1) + Meshopt/Draco.
-- Presupuestos UHD 620: <100-150k triángulos visibles, <100 draw calls, KTX2 <=2048^2.
-
-### Backend / Python
-- Python 3.12+ (objetivo 3.15: lazy imports, UTF-8 por defecto, free-threading opcional); uv gestiona dependencias.
-- FastAPI/Starlette + Pydantic v2 en APIs; validación en frontera.
-
-### Agentes / MCP
-- MCP Python SDK v2.3.0 (MCPServer, mcp-types, OpenTelemetry); protocolo MCP 2026-07-28 stateless.
-- Transportes stdio (local) y Streamable HTTP (remoto con auth).
-
-### Datos / Big Data
-- SQLite (.db, WAL) para estado/OLTP; DuckDB (.duckdb) para analítica; PostgreSQL+pgvector en producción.
-- LanceDB/Qdrant para embeddings (CLAP 512d); Parquet (Zstd) y Arrow IPC zero-copy para intercambio columnar.
-- WebDataset (.tar shards) para datasets multimedia masivos.
-
-### Audio / DSP
-- Web Audio API + AudioWorklet (128 muestras @48 kHz); PannerNode HRTF.
-- Salida web: Opus 96 kbps (~0.7-1.4 MiB/min); archivo: FLAC (-8) desde WAV/BWF 44.1/48 kHz 24-bit.
-- Loudness: loudnorm I=-14 LUFS, TP=-1.5 dBTP (Spotify). Fórmula: bytes=sr*ch*(bits/8)*seg.
-- Python: librosa, soundfile, pyloudnorm, ffmpeg; features mel/MFCC/CLAP.
-
-### Seguridad
-- Nunca commitear .env, *.pem, id_rsa*; gitleaks obligatorio (ver hygiene.yml / .gitleaks.toml).
-- Secrets solo en variables de entorno de usuario (Windows); citar nombre + últimos 4 chars.
+<!-- BELENTANI-10X-SMALL-MODELS:BEGIN -->
+## Protocolo 10× (Modelos Pequeños) y Taxonomía
+- **Manifiesto inmutable:** `C:\Users\USER\.belentani\MANIFESTO_INMUTABLE_BELENTANI.md` (`.sha256` verificable; no editar en silencio).
+- **Dividir en 10 lotes (~10% c/u):** En modelos pequeños o contexto acotado, dividir TODA tarea, lectura o cambio en 10 micro-pasos atómicos (`01/10` alcance → `02/10` contrato → `03/10` repro/test → `04..06/10` slices → `07/10` a11y/perf → `08/10` gitleaks → `09/10` lint/build/test → `10/10` smoke + checkpoint). Leer máximo ~100 líneas por vista.
+- **Nem toda ferramenta é repositório:** Separar **Repos Git** (código + tests + historial) de **Herramientas/CLIs/MCPs/Skills/Scripts** (`.noiacore/mcp-servers`, `Desktop/VibeClean`, `BELENTANI-AGENT-TOOLS`, `.belentani/agent-harness`, `gh`/`uv`/`gitleaks`) y de **Artefactos/Mídia/Backups** (`G:\Mi unidad`, Desktop dumps). No contar herramientas como repos ni forzar plantillas de app sobre utilidades.
+- **Botón Honesto y privacidad:** Reportar solo `PASÓ | FALLÓ | NO EJECUTADO | NO APLICA` con salida real; nunca leer `00_PRIVADO_SENSIBLE/**`, `04_LEGAL_Y_DEFENSA/**` ni credenciales; mantener separados artista, clientes y educación.
+<!-- BELENTANI-10X-SMALL-MODELS:END -->

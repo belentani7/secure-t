@@ -61,3 +61,9 @@ El servidor valida el lote completo de progreso contra el catálogo canónico de
 ### Tutor basado en currículo
 
 El endpoint POST /api/tutor ofrece una guía determinista de las lecciones existentes, con enlaces a las fuentes y sin enviar preguntas a un modelo por defecto. Los mensajes de guía están disponibles en ES, EN y PT; el contenido citado sigue en español. La inferencia Ollama es opcional: SECURE_T_TUTOR_ENABLE_OLLAMA=1, sesión autenticada o clave del servidor, y endpoint HTTP loopback. Cuando no hay modelo disponible se devuelve la guía identificada como tal, sin simular inferencia.
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.

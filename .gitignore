@@ -1,53 +1,93 @@
-# Runtime dependencies and compiled artifacts
-node_modules/
-dist/
-build/
-coverage/
-.vite/
-.cache/
-*.tsbuildinfo
-*.log
-
-# Generated campus copies. Canonical source lives in campus/, conceptos/ and ui/.
-client/public/campus/full/
-client/public/conceptos/
-client/public/ui/
-client/public/404.html
-client/src/data/campus.generated.ts
-
-# Secrets and local environment
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.p12
-*.pfx
-*.sqlite
-*.db
-*.db-wal
-*.db-shm
-data/
-.vercel/
-.next/
-.vscode/
-.idea/
-
-# Generated OS metadata, tests, historical reports
+# === OS ===
 .DS_Store
 ._*
 __MACOSX/
 Thumbs.db
 Desktop.ini
 desktop.ini
-__pycache__/
-*.pyc
-*.pyo
-htmlcov/
-playwright-report/
-test-results/
-*.bak*
-*.bak-*
 
-# Local editor and recovery artifacts
-*.tmp
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+lib/
+lib64/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv/
+
+# === Node ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-store
+.pnp
+.pnp.js
+*.tsbuildinfo
+
+# === Build outputs ===
+dist/
+build/
+.next/
+out/
+*.class
+target/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Secrets ===
+.env
+.env.*
+!.env.example
+!.env.sample
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa
+id_ed25519
+.secrets/
+secrets.json
+*.enc
+.vault-pass
+
+# === Vercel ===
+.vercel
+
+# === Misc ===
+*.log
+npm-debug.log*
+yarn-integrity
+*.tsbuildinfo
+.eslintcache
