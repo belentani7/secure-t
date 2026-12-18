@@ -137,3 +137,18 @@
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+
+/* Secure-T landing: a calm, evidence-first security campus. */
+.secure-home { position: relative; isolation: isolate; background-image: radial-gradient(ellipse at 76% 8%, rgba(56,225,255,.09), transparent 35%), radial-gradient(ellipse at 8% 42%, rgba(182,255,46,.045), transparent 30%); }
+.secure-home__header { position: sticky; top: 0; background: rgba(7,16,22,.86); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.secure-home__hero { position: relative; }
+.secure-home__hero::before { content: ""; position: absolute; z-index: 0; top: 10%; right: 4%; width: clamp(220px,34vw,430px); aspect-ratio: 1; border: 1px solid rgba(56,225,255,.13); border-radius: 50%; background: radial-gradient(circle at center,rgba(56,225,255,.055),transparent 66%); box-shadow: 0 0 0 24px rgba(56,225,255,.022),0 0 0 58px rgba(56,225,255,.014),inset 0 0 80px rgba(56,225,255,.035); pointer-events: none; }
+.secure-home__hero > * { position: relative; z-index: 1; }
+.secure-home__preview-wrap::before { content: ""; position: absolute; inset: -12px -10px 12px 10px; border: 1px solid rgba(56,225,255,.2); border-radius: 1rem; transform: rotate(1.4deg); pointer-events: none; }
+.secure-home__preview { box-shadow: 0 24px 80px rgba(0,0,0,.34),0 0 36px rgba(56,225,255,.07); }
+.secure-home__program,.secure-home__step,.secure-home__course,.secure-home__lab { transition: border-color .2s ease,background-color .2s ease,transform .2s ease,box-shadow .2s ease; }
+.secure-home__program:hover,.secure-home__step:hover,.secure-home__course:hover { border-color: rgba(56,225,255,.32); background-color: rgba(16,29,36,.88); transform: translateY(-3px); box-shadow: 0 18px 38px rgba(0,0,0,.2); }
+.secure-home__lab { box-shadow: 0 18px 50px rgba(0,0,0,.18); }
+@media(max-width:640px) { .secure-home__hero::before { top: 2%; right: -35%; width: 75vw; opacity: .65; } .secure-home__preview-wrap::before { inset: -7px -5px 7px 5px; } }
+@media(prefers-reduced-motion:reduce) { .secure-home__program,.secure-home__step,.secure-home__course,.secure-home__lab { transition: none; } .secure-home__program:hover,.secure-home__step:hover,.secure-home__course:hover { transform: none; } }
