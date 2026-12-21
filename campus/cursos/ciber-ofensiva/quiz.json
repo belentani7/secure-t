@@ -64,5 +64,49 @@
     ],
     "correcta": 1,
     "explicacion": "El recon profesional minimiza impacto: primero pasivo, escaneo suave después."
+  },
+  {
+    "pregunta": "Antes de probar un objetivo se debe confirmar...",
+    "opciones": [
+      "autorización y alcance",
+      "que es popular",
+      "que no tiene logs",
+      "que usa Linux"
+    ],
+    "correcta": 0,
+    "explicacion": "La autorización define el límite ético y legal."
+  },
+  {
+    "pregunta": "Una prueba reproducible debe conservar...",
+    "opciones": [
+      "supuestos, comandos y resultados",
+      "sólo una captura",
+      "credenciales reales",
+      "datos personales"
+    ],
+    "correcta": 0,
+    "explicacion": "La reproducibilidad permite revisar el hallazgo sin ampliar daño."
+  },
+  {
+    "pregunta": "La divulgación responsable prioriza...",
+    "opciones": [
+      "notificar, coordinar y minimizar exposición",
+      "publicar secretos",
+      "borrar evidencia",
+      "ocultar el impacto"
+    ],
+    "correcta": 0,
+    "explicacion": "La coordinación protege a usuarios y permite corregir."
+  },
+  {
+    "pregunta": "El modelado de amenazas sirve para...",
+    "opciones": [
+      "priorizar riesgos antes de explotar",
+      "garantizar riesgo cero",
+      "sustituir pruebas",
+      "atribuir países"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una herramienta de diseño y priorización, no una prueba de atribución."
   }
 ]

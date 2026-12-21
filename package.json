@@ -11,7 +11,11 @@
     "start": "tsx index.ts",
     "test": "node scripts/generate-campus-data.mjs && vitest run",
     "typecheck": "node scripts/generate-campus-data.mjs && tsc --noEmit",
-    "quality:check": "npm run typecheck && node --test tests/*.test.mjs && npm test && npm run build && node scripts/verify-bundle.mjs"
+    "quality:check": "pnpm run typecheck && node --test tests/*.test.mjs && pnpm test && pnpm run build && node scripts/verify-bundle.mjs",
+    "audit:sovereignty": "node scripts/audit-sovereignty.mjs",
+    "content:audit": "node scripts/content-audit.mjs",
+    "audit": "node scripts/audit-sovereignty.mjs && pnpm run content:audit",
+    "verify": "pnpm run audit && pnpm run quality:check && VITE_BASE=/secure-t/ pnpm run build && python3 scripts/unify_platform.py"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.20",

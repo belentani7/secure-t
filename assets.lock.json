@@ -1,0 +1,81 @@
+{
+  "manifest": "secure-t · sovereign runtime v1",
+  "generated_at": "2026-12-21T16:19:32.475Z",
+  "policy": {
+    "hash_algorithm": "sha256",
+    "runtime_remote_urls": "forbidden",
+    "allowed_local_origins": [
+      "self",
+      "http://127.0.0.1:11434",
+      "http://localhost:*"
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/favicon.svg",
+      "sha256": "09b6df1f0650a7bd6fca28f853fcb263dc1b1f7d6fa0ca1f3a2cc47dc4ff8949",
+      "bytes": 460,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "assets/a11y.css",
+      "sha256": "da2c2a9fdbd9bc5edd4e37fefcdc4886bec86e0fd83f7b962a114abc3ee04b43",
+      "bytes": 755,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "assets/brand.css",
+      "sha256": "62006bd86ff29f47fab7b792df9947740d756b7b067d4b31dcff2e6fc1d2b159",
+      "bytes": 944,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "assets/css/styles.css",
+      "sha256": "961cab9a0c80d55b7069ea9aa8f422ec1ba9431d0bbf861a2e4f11709ed115e7",
+      "bytes": 3193,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "assets/css/variables.css",
+      "sha256": "71911b74095374e7316071d41f9a3cb9612975a0c110110613e0e76bbfa7ca98",
+      "bytes": 214,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "assets/js/app.js",
+      "sha256": "4e4cde777af6767d3a81c8f758e8fd950fb6080ea03c3529aef1bdda2f73f7e2",
+      "bytes": 3595,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "public/belentani-edu-terminal.js",
+      "sha256": "f5c612b23628b6c48d524825868517b43fd5b2597963fe0310aef5d1aa547882",
+      "bytes": 59649,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "project-owned"
+    },
+    {
+      "path": "campus/vendor/fuse.min.js",
+      "sha256": "b1f8a9d5e6f4a2918245c1dfcd9358e58a8da0eaaaa887c08ecdc7a05b1d90f8",
+      "bytes": 26416,
+      "status": "VERIFIED",
+      "source_url": "local repository",
+      "license": "Apache-2.0 (see campus/vendor/FUSE-LICENSE)"
+    }
+  ],
+  "pending": [],
+  "repos": []
+}

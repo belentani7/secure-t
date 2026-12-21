@@ -48,3 +48,7 @@ out/
 target/
 *.class
 .claude/
+
+# Optional offline vendors and operator evidence; large binaries stay out of Git.
+_vendor/
+_ops/

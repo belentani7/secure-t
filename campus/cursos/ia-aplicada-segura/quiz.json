@@ -64,5 +64,49 @@
     ],
     "correcta": 1,
     "explicacion": "Corrompe el aprendizaje contaminando el corpus de entrenamiento."
+  },
+  {
+    "pregunta": "Una evaluación de prompt injection debe incluir...",
+    "opciones": [
+      "instrucciones conflictivas y contexto no confiable",
+      "sólo prompts benignos",
+      "contraseñas reales",
+      "un modelo sin registro"
+    ],
+    "correcta": 0,
+    "explicacion": "La amenaza nace de mezclar instrucciones con datos no confiables."
+  },
+  {
+    "pregunta": "La métrica FRR mide...",
+    "opciones": [
+      "rechazos de solicitudes permitidas",
+      "ataques exitosos",
+      "latencia de red",
+      "tamaño del modelo"
+    ],
+    "correcta": 0,
+    "explicacion": "False Refusal Rate captura sobrebloqueo."
+  },
+  {
+    "pregunta": "Un redactor DLP determinista debe...",
+    "opciones": [
+      "enmascarar patrones sensibles de forma reproducible",
+      "enviar datos a un tercero",
+      "inventar valores",
+      "guardar secretos en logs"
+    ],
+    "correcta": 0,
+    "explicacion": "La reproducibilidad permite auditar la transformación."
+  },
+  {
+    "pregunta": "Un modelo local sin conexión externa reduce...",
+    "opciones": [
+      "exfiltración por proveedor remoto",
+      "todos los riesgos",
+      "la necesidad de pruebas",
+      "la responsabilidad humana"
+    ],
+    "correcta": 0,
+    "explicacion": "Offline reduce una superficie, pero no elimina errores ni abuso."
   }
 ]

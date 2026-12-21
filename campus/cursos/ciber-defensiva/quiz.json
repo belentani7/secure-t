@@ -64,5 +64,49 @@
     ],
     "correcta": 1,
     "explicacion": "Contener para frenar la propagación; el rescate no se paga como regla y borrar evidencia destruye la investigación."
+  },
+  {
+    "pregunta": "La evidencia más útil para ordenar eventos es...",
+    "opciones": [
+      "un log con timestamp y zona horaria",
+      "un pantallazo sin fecha",
+      "un rumor",
+      "un nombre de archivo"
+    ],
+    "correcta": 0,
+    "explicacion": "La línea temporal exige marcas temporales comparables."
+  },
+  {
+    "pregunta": "El principio de mínimo privilegio busca...",
+    "opciones": [
+      "dar acceso total",
+      "limitar permisos a lo necesario",
+      "eliminar auditoría",
+      "compartir cuentas"
+    ],
+    "correcta": 1,
+    "explicacion": "Reduce el impacto de errores y compromisos."
+  },
+  {
+    "pregunta": "Una regla de detección debe validarse contra...",
+    "opciones": [
+      "casos reales y benignos",
+      "sólo ataques extremos",
+      "la intuición",
+      "una única IP"
+    ],
+    "correcta": 0,
+    "explicacion": "Los controles benignos ayudan a medir falsos positivos."
+  },
+  {
+    "pregunta": "La cadena de custodia registra...",
+    "opciones": [
+      "quién, qué, cuándo y cómo se manejó la evidencia",
+      "sólo el nombre del analista",
+      "el color del panel",
+      "la contraseña"
+    ],
+    "correcta": 0,
+    "explicacion": "Permite demostrar integridad y trazabilidad."
   }
 ]

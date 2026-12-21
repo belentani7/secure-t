@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
-  "buildCommand": "npm run build && node scripts/verify-bundle.mjs",
-  "installCommand": "npm ci --legacy-peer-deps --no-audit --no-fund",
+  "buildCommand": "pnpm run build && node scripts/verify-bundle.mjs && pnpm run audit",
+  "installCommand": "pnpm install --frozen-lockfile",
   "outputDirectory": "dist/public",
   "cleanUrls": true,
   "headers": [
@@ -52,7 +52,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' http://127.0.0.1:11434 http://localhost:*; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
         }
       ]
     }

@@ -7,8 +7,8 @@ import path from "path";
 const SPA_CSP = [
   "default-src 'self'",
   "script-src 'self'",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
   "img-src 'self' data:",
   "connect-src 'self'",
   "manifest-src 'self'",
@@ -20,15 +20,14 @@ const SPA_CSP = [
   "frame-ancestors 'none'",
 ].join("; ");
 
-// The legacy campus is a self-contained static artifact that still compiles
-// Tailwind in the browser and renders Markdown client-side. Keep it functional
-// under a scoped policy without weakening the React app's strict CSP.
+// The legacy campus is served as a self-contained static artifact. It must not
+// load Tailwind, fonts or scripts from a third-party CDN at runtime.
 const LEGACY_CAMPUS_CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://unpkg.com",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com data:",
-  "img-src 'self' data: blob: https:",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self' data:",
+  "img-src 'self' data: blob:",
   "connect-src 'self'",
   "manifest-src 'self'",
   "worker-src 'self'",

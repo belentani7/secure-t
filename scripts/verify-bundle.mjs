@@ -11,7 +11,7 @@ assert.match(html,/id=["']root["']/,'React root missing in production');
 const urls=[...html.matchAll(/(?:src|href)=["']([^"']+\.(?:js|css))["']/g)].map(m=>m[1]);
 assert.ok(urls.some(u=>u.endsWith('.js')),'No JS bundle: this is only a decorative HTML shell');
 for(const url of urls){
-  const rel=url.replace(/^(?:\.\/|\/)/,'').split('?')[0];
+  const rel=url.replace(/^\/secure-t\//,'').replace(/^(?:\.\/|\/)/,'').split('?')[0];
   assert.ok(existsSync(path.join(out,rel)),'Missing compiled asset: '+url);
 }
 for(const name of ['campus/full/index.html','campus/full/cursos','ui/institutional.css']){

@@ -61,7 +61,7 @@ flowchart TD
 
 | Camada | Tecnologias Verificadas no Repositório |
 |---|---|
-| **Frontend & UI** | React `19.3`, TypeScript `5.6` (`strict`), Vite `8.3`, Tailwind CSS `4.3`, Radix UI, Wouter `3.12`, Lucide Icons |
+| **Frontend & UI** | React `19.3.0`, TypeScript `5.9.3` (`strict`), Vite `8.3.5`, Tailwind CSS `4.3.3`, Radix UI, Wouter `3.12.0`, Lucide Icons (versiones observadas con `pnpm install --frozen-lockfile`) |
 | **Motores Determinísticos** | `trust-safety-engine.ts` (TypeScript puro), `campus/academia/triage-core.mjs`, `campus/academia/threat-core.mjs` |
 | **Internacionalização & A11y** | `I18nProvider` próprio (`pt`, `es`, `en`, `ca`, `fr`, `it`, `de`, `nl`, `ja`), WCAG AA, `:focus-visible`, `prefers-reduced-motion` |
 | **Qualidade & Verificação** | Vitest `5.0`, Node Native Test Runner (`node --test`), `tsc --noEmit`, `scripts/verify-bundle.mjs` |
@@ -72,26 +72,27 @@ flowchart TD
 ## 4. Instalação e Execução em 3 Comandos
 
 ```powershell
-npm ci --legacy-peer-deps --no-audit --no-fund
-npm run quality:check
-npm run dev
+pnpm install --frozen-lockfile
+pnpm run quality:check
+pnpm run dev
 ```
 
 ### Comandos Individuais de Verificação (CI / Produção)
 
 ```powershell
 node --test tests/react-entry-integrity.test.mjs tests/deployment-integrity.test.mjs tests/reliability-20261121.test.mjs
-npm run typecheck
-npm test
-npm run build
+pnpm run typecheck
+pnpm test
+pnpm run build
 node scripts/verify-bundle.mjs
+pnpm run audit
 ```
 
 ---
 
 ## 5. Variáveis de Ambiente (`.env.example`)
 
-A aplicação React e todos os laboratórios do campus funcionam **100% offline-first no navegador sem variáveis de ambiente**. Para executar o servidor opcional Express/Tutor (`npm start`), copie `.env.example` para `.env` (nunca versione `.env`):
+A aplicação React e todos os laboratórios do campus funcionam **100% offline-first no navegador sem variáveis de ambiente**. Para executar o servidor opcional Express/Tutor (`pnpm start`), copie `.env.example` para `.env` (nunca versione `.env`):
 
 | Variável | Obrigatória (Frontend) | Finalidade (Servidor Opcional) |
 |---|---|---|

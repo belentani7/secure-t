@@ -193,11 +193,11 @@
     if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;
     const area=el("video-viewer"),mount=el("video-mount");
     mount.replaceChildren();
-    const frame=append(mount,make("iframe"));
-    frame.src="https://www.youtube-nocookie.com/embed/"+id+"?rel=0";
-    frame.title=title+" — YouTube";
-    frame.setAttribute("allowfullscreen","");
-    frame.setAttribute("loading","lazy");
+    const frame=append(mount,make("div"));
+    frame.className="offline-media-notice";
+    frame.textContent="Recurso audiovisual no distribuido en esta edición offline. El laboratorio continúa disponible sin conexión.";
+    frame.dataset.sourceId=id;
+    frame.setAttribute("role","status");
     frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
     frame.setAttribute("allow","accelerometer; encrypted-media; gyroscope; picture-in-picture");
     text(el("video-title"),title);

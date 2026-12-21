@@ -76,6 +76,8 @@ def local_path(value, context, site):
         return None
     prefix = origin.path.rstrip("/") + "/"
     path = unquote(target.path)
+    if path == origin.path.rstrip("/"):
+        return ""
     if not path.startswith(prefix):
         raise ValueError(f"Outside publication root: {value}")
     return path[len(prefix):]
@@ -107,6 +109,8 @@ def repair(source, name, site):
                 replacement = "index.html"
             elif target and target.startswith("campus/ui/"):
                 replacement = target.removeprefix("campus/")
+            elif target and target.startswith("campus/") and not target.startswith("campus/full/"):
+                replacement = "campus/full/" + target.removeprefix("campus/")
             if replacement is None:
                 return match.group(0)
             old = urlsplit(html.unescape(raw))

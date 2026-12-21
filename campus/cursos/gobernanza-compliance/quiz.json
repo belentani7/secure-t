@@ -64,5 +64,49 @@
     ],
     "correcta": 1,
     "explicacion": "Un expediente es una cadena de afirmaciones → artefactos (logs, revisiones, matrices), no un PDF bonito."
+  },
+  {
+    "pregunta": "Un control de gobernanza debe tener...",
+    "opciones": [
+      "propietario, evidencia y periodicidad",
+      "sólo un nombre",
+      "una promesa",
+      "un logo"
+    ],
+    "correcta": 0,
+    "explicacion": "Sin responsable y evidencia no se puede operar ni auditar."
+  },
+  {
+    "pregunta": "La proporcionalidad en Trust & Safety exige...",
+    "opciones": [
+      "medida ajustada al riesgo y revisión",
+      "bloqueo total siempre",
+      "atribución automática",
+      "opacidad"
+    ],
+    "correcta": 0,
+    "explicacion": "La intervención debe ser necesaria, explicable y revisable."
+  },
+  {
+    "pregunta": "Una evaluación de impacto documenta...",
+    "opciones": [
+      "riesgos, afectados, mitigaciones y residual",
+      "sólo el presupuesto",
+      "la marca",
+      "una contraseña"
+    ],
+    "correcta": 0,
+    "explicacion": "Hace explícitas decisiones y riesgos remanentes."
+  },
+  {
+    "pregunta": "Un registro de decisión permite...",
+    "opciones": [
+      "reconstruir criterio, fecha y evidencia",
+      "eliminar apelaciones",
+      "evitar controles",
+      "ocultar cambios"
+    ],
+    "correcta": 0,
+    "explicacion": "La trazabilidad sostiene rendición de cuentas."
   }
 ]

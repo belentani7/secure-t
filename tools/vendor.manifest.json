@@ -1,0 +1,24 @@
+{
+  "manifest": "secure-t · vendor & assets v1",
+  "policy": {
+    "runtime_remote_urls": "forbidden",
+    "allowed_origins": ["self", "http://127.0.0.1:11434", "http://localhost:*"],
+    "hash_algorithm": "sha256",
+    "large_binaries": "release-assets-or-lfs-gitignored"
+  },
+  "manager": { "name": "pnpm", "version": "11.25.0", "lockfile": "pnpm-lock.yaml" },
+  "repos": [
+    { "id": "xterm", "url": "https://github.com/xtermjs/xterm.js", "pin": "PENDING_FETCH", "license": "MIT", "purpose": "terminal web" },
+    { "id": "node-pty", "url": "https://github.com/microsoft/node-pty", "pin": "PENDING_FETCH", "license": "MIT", "purpose": "PTY local only" },
+    { "id": "pyodide", "url": "https://github.com/pyodide/pyodide", "pin": "PENDING_FETCH", "license": "MPL-2.0", "purpose": "Python offline optional" },
+    { "id": "piper", "url": "https://github.com/rhasspy/piper", "pin": "PENDING_FETCH", "license": "MIT", "purpose": "TTS local optional" },
+    { "id": "whisper.cpp", "url": "https://github.com/ggml-org/whisper.cpp", "pin": "PENDING_FETCH", "license": "MIT", "purpose": "STT local optional" }
+  ],
+  "models": [],
+  "references": [
+    { "id": "disarm", "status": "PENDING_CAPTURE", "purpose": "reference content only" },
+    { "id": "owasp-llm", "status": "PENDING_CAPTURE", "purpose": "reference content only" },
+    { "id": "santa-clara", "status": "PENDING_CAPTURE", "purpose": "reference content only" },
+    { "id": "eu-dsa", "status": "PENDING_CAPTURE", "purpose": "legal citation only" }
+  ]
+}

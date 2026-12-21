@@ -11,19 +11,22 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: npm
+          cache: pnpm
       - name: Install without destructive migration
-        run: npm ci --no-audit --no-fund --legacy-peer-deps
+        run: pnpm install --frozen-lockfile
       - name: Verify TypeScript contracts
-        run: npm run typecheck
+        run: pnpm run typecheck
       - name: Check real React entry, translations and deployment contract
         run: node --test tests/*.test.mjs
       - name: Exercise React component tests
-        run: npm test
+        run: pnpm test
       - name: Build live campus content
-        run: npm run build
+        run: pnpm run build
       - name: Prove bundle and educational assets exist
         run: node scripts/verify-bundle.mjs
+      - name: Audit sovereign runtime and curriculum
+        run: pnpm run audit
