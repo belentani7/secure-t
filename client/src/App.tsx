@@ -42,20 +42,20 @@ function Router() {
   return (
     <Suspense fallback={<RouteFallback />}>
       <Switch>
-        <Route path={"/"} component={Home} />
-        <Route path={"/campus"} component={Campus} />
-        <Route path={"/trust-safety"} component={TrustSafetyLab} />
-        <Route path={"/progress"} component={ProgressPage} />
-        <Route path={"/mentor"} component={Mentor} />
-        <Route path={"/services"} component={Services} />
-        <Route path={"/notifications"} component={Notifications} />
-        <Route path={"/record"}>{() => <Portal section="record" />}</Route>
-        <Route path={"/credentials"}>{() => <Portal section="credentials" />}</Route>
-        <Route path={"/research"}>{() => <Portal section="research" />}</Route>
-        <Route path={"/faculty"}>{() => <Portal section="faculty" />}</Route>
-        <Route path={"/admin"}>{() => <Portal section="admin" />}</Route>
-        <Route path={"/settings"}>{() => <Portal section="settings" />}</Route>
-        <Route path={"/404"} component={NotFound} />
+        <Route path={/^\/(?:index\.html)?$/} component={Home} />
+        <Route path={/^\/campus(?:\/index\.html)?\/?$/} component={Campus} />
+        <Route path={/^\/trust-safety(?:\/index\.html)?\/?$/} component={TrustSafetyLab} />
+        <Route path={/^\/progress(?:\/index\.html)?\/?$/} component={ProgressPage} />
+        <Route path={/^\/mentor(?:\/index\.html)?\/?$/} component={Mentor} />
+        <Route path={/^\/services(?:\/index\.html)?\/?$/} component={Services} />
+        <Route path={/^\/notifications(?:\/index\.html)?\/?$/} component={Notifications} />
+        <Route path={/^\/record(?:\/index\.html)?\/?$/}>{() => <Portal section="record" />}</Route>
+        <Route path={/^\/credentials(?:\/index\.html)?\/?$/}>{() => <Portal section="credentials" />}</Route>
+        <Route path={/^\/research(?:\/index\.html)?\/?$/}>{() => <Portal section="research" />}</Route>
+        <Route path={/^\/faculty(?:\/index\.html)?\/?$/}>{() => <Portal section="faculty" />}</Route>
+        <Route path={/^\/admin(?:\/index\.html)?\/?$/}>{() => <Portal section="admin" />}</Route>
+        <Route path={/^\/settings(?:\/index\.html)?\/?$/}>{() => <Portal section="settings" />}</Route>
+        <Route path={/^\/404(?:\/index\.html)?\/?$/} component={NotFound} />
         {/* Final fallback route */}
         <Route component={NotFound} />
       </Switch>

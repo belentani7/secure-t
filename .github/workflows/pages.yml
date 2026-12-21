@@ -45,13 +45,11 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Python publication regression tests
+        run: python -m unittest discover -s tests -p test_unify_platform.py
+
       - name: Assemble and verify unified Python campus
         run: python scripts/unify_platform.py
-
-      # The app uses a client-side router; GitHub Pages has no rewrite rules,
-      # so index.html doubles as the 404 page and deep links keep working.
-      - name: SPA fallback
-        run: cp dist/public/index.html dist/public/404.html
 
       - uses: actions/configure-pages@v5
         with:

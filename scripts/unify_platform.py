@@ -24,7 +24,8 @@ COURSES = ("ciber-defensiva", "ciber-ofensiva", "ia-aplicada-segura", "gobernanz
 LEGACY = re.compile(r"campus/full/itinerarios/cursos/([a-z-]+)/semana-(\d{2})\.html$")
 WEEK = re.compile(r"campus/full/cursos/([a-z-]+)/semana-(\d{2})\.md$")
 READER = re.compile(r"estudiar/([a-z-]+)/semana-(\d{2})-(lectura|practica|evidencia)\.html$")
-ROUTES = ("campus", "trust-safety", "progress", "mentor", "services", "notifications", "record", "credentials", "research", "faculty", "admin", "settings")
+ROUTES = ("campus", "trust-safety", "progress", "mentor", "services", "notifications", "record", "credentials", "research", "faculty", "admin", "settings", "404")
+ROUTE_INDEXES = frozenset(route + "/index.html" for route in ROUTES)
 TAGS = re.compile(r'<(?:a|link|script|img|audio|source|video|form)\b[^>]*>', re.I)
 ATTR = re.compile(r'(\b(?:href|src|poster|action)\s*=\s*)(["\'])(.*?)\2', re.I | re.S)
 SECRET = re.compile(rb'-----BEGIN (?:[A-Z]+ )*PRIVATE KEY-----|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{40,}|AKIA[0-9A-Z]{16}|sk-(?:proj-)?[A-Za-z0-9_-]{32,}')
@@ -142,6 +143,22 @@ def group(name):
     return "Plataforma / Platform"
 
 
+def materialize_routes(root):
+    """Serve every known React route as an actual directory entry on static hosts."""
+    entry = (root / "index.html").read_text(encoding="utf-8")
+    if not re.search(r'\bid=["\']root["\']', entry):
+        raise ValueError("Missing compiled React root")
+    for route in ROUTES:
+        target = root / route / "index.html"
+        if target.exists() and target.read_text(encoding="utf-8") != entry:
+            raise ValueError("Route conflicts with an authored page: " + route)
+        write(target, entry)
+    # Unknown routes retain the existing Pages fallback; known routes no longer
+    # depend on it. This file must be included in the final link validation.
+    write(root / "404.html", entry)
+    return len(ROUTES)
+
+
 def build(root, site):
     root = root.resolve()
     url = urlsplit(site)
@@ -176,7 +193,7 @@ def build(root, site):
     entries = []
     for path in sorted(root.rglob("*.html")):
         name = path.relative_to(root).as_posix()
-        if name.startswith("explorar/"):
+        if name.startswith("explorar/") or name in ROUTE_INDEXES:
             continue
         source = path.read_text(encoding="utf-8")
         if m := READER.fullmatch(name):
@@ -211,8 +228,8 @@ def build(root, site):
                         '</small></li>' for e in rows)
         sections.append('<section data-group><h2>' + html.escape(label) + '</h2><ul>' + cards + '</ul></section>')
     nav = '<nav aria-label="Plataforma">' + "".join('<a href="../' + route + '">' + label + '</a>' for route,label in (
-        ("index.html","Início / Inicio"),("campus","Campus"),("estudiar/index.html","Biblioteca"),("trust-safety","Trust & Safety"),
-        ("progress","Progresso"),("mentor","Mentor"),("services","Serviços"))) + '</nav>'
+        ("","Início / Inicio"),("campus/","Campus"),("estudiar/index.html","Biblioteca"),("trust-safety/","Trust & Safety"),
+        ("progress/","Progresso"),("mentor/","Mentor"),("services/","Serviços"))) + '</nav>'
     write(hub/"index.html", shell("SECURE-T · Catálogo unificado",
         '<header><strong>SECURE-T / BELENTANI</strong>' + nav + '</header><main><h1>Campus unificado</h1>'
         '<p>Catálogo gerado em Python · Catálogo unificado · Unified campus · Campus unificat.</p>'
@@ -223,13 +240,14 @@ def build(root, site):
         "".join(sections) + '</main><footer>Formação aberta · Sem acreditação oficial · Sem telemetria de pesquisa.</footer><script src="search.js" defer></script>'))
     write(hub/"search.js", SEARCH)
     write(hub/"catalog.json", json.dumps({"weeks":len(weeks),"readers":len(readers),"historical_without_source":archived,"pages":entries},ensure_ascii=False,indent=2))
-    sitemap = [site + "/", site + "/explorar/"] + [site + "/" + quote(e["path"],safe="/") for e in entries if e["path"] != "index.html" and not e["historical_without_source"]]
+    sitemap = [site + "/", site + "/explorar/"] + [site + "/" + route + "/" for route in ROUTES if route not in {"404", "admin", "settings", "record", "credentials", "notifications"}] + [site + "/" + quote(e["path"],safe="/") for e in entries if e["path"] != "index.html" and not e["historical_without_source"]]
     write(root/"sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "\n".join("<url><loc>"+html.escape(u)+"</loc></url>" for u in sitemap) + "\n</urlset>\n")
     write(root/"robots.txt", "User-agent: *\nAllow: /\nSitemap: " + site + "/sitemap.xml\n")
     write(root/".nojekyll", "")
+    route_count = materialize_routes(root)
     checks = verify(root, site)
-    report = {"canonical_weeks":len(weeks),"study_views":len(readers),"historical_without_source":archived,
+    report = {"static_route_entries":route_count,"canonical_weeks":len(weeks),"study_views":len(readers),"historical_without_source":archived,
               "indexed_pages":len(entries),"links_repaired":fixed,"internal_files_excluded":len(removed),"verified_links":checks}
     write(hub/"build-report.json", json.dumps(report,indent=2))
     print(json.dumps(report,ensure_ascii=False))
@@ -256,8 +274,6 @@ def verify(root, site):
                 missing.append(f"{name}: path escapes site")
             elif dest.is_file() or (dest/"index.html").is_file():
                 continue
-            elif tag == "a" and target.rstrip("/") in ROUTES:
-                continue
             else:
                 missing.append(f"{name} -> {value}")
     if missing:
@@ -275,9 +291,10 @@ def serve(root, port):
         def do_HEAD(self):
             self.respond(True)
         def respond(self, head):
-            requested = unquote(urlsplit(self.path).path)
-            if requested.startswith("/secure-t/"):
-                requested = requested.removeprefix("/secure-t")
+            parsed = urlsplit(self.path)
+            requested = unquote(parsed.path)
+            prefix = "/secure-t" if requested == "/secure-t" or requested.startswith("/secure-t/") else ""
+            requested = requested.removeprefix(prefix) or "/"
             if requested == "/api/health":
                 data = b'{"status":"ok","runtime":"python","mode":"read-only"}'
                 kind = "application/json"
@@ -289,9 +306,16 @@ def serve(root, port):
                 if not path.is_relative_to(root):
                     self.send_error(404); return
                 if path.is_dir():
+                    if not parsed.path.endswith("/"):
+                        location = parsed.path + "/" + ("?" + parsed.query if parsed.query else "")
+                        # Preserve the mount prefix, use only a local path.
+                        if not location.startswith("/") or location.startswith("//") or any(c in location for c in "\r\n"):
+                            self.send_error(400); return
+                        self.send_response(308)
+                        self.send_header("Location", location)
+                        self.send_header("Content-Length", "0")
+                        self.end_headers(); return
                     path = path/"index.html"
-                if not path.is_file() and name.rstrip("/") in ROUTES:
-                    path = root/"index.html"
                 if not path.is_file():
                     self.send_error(404); return
                 data = path.read_bytes()
