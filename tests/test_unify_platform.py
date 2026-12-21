@@ -16,8 +16,9 @@ class PublicationRoutes(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
         platform.write(self.root / "index.html",
-                       '<!doctype html><div id="root"></div><script src="/secure-t/assets/main.js"></script>')
+                       '<!doctype html><div id="root"></div><script src="/secure-t/assets/main.js"></script><script src="./terminal.js"></script>')
         platform.write(self.root / "assets/main.js", "void 0;")
+        platform.write(self.root / "terminal.js", "void 0;")
         platform.write(self.root / "campus/full/index.html", '<a href="../../campus/">Campus</a>')
 
     def tearDown(self):
@@ -29,8 +30,9 @@ class PublicationRoutes(unittest.TestCase):
         self.assertEqual(platform.materialize_routes(self.root), len(platform.ROUTES))
         self.assertEqual((self.root / "campus/full/index.html").read_bytes(), before)
         for route in platform.ROUTES:
-            self.assertEqual((self.root / route / "index.html").read_bytes(),
-                             (self.root / "index.html").read_bytes())
+            entry = (self.root / route / "index.html").read_text()
+            self.assertIn('src="../terminal.js"', entry)
+            self.assertIn('src="/secure-t/assets/main.js"', entry)
         self.assertGreater(platform.verify(self.root, platform.SITE), 0)
 
     def test_missing_route_is_not_silently_accepted(self):

@@ -143,18 +143,38 @@ def group(name):
     return "Plataforma / Platform"
 
 
-def materialize_routes(root):
+def route_entry(entry, route, site):
+    """Relocate local URLs from the compiled root document to a route directory."""
+    original = site + "/index.html"
+    destination = site + "/" + route + "/index.html"
+    if Document(entry).base:
+        raise ValueError("Unexpected base element in compiled root")
+    def rewrite_tag(tag):
+        def rewrite_attr(match):
+            key, delimiter, raw = match.groups()
+            parsed = urlsplit(html.unescape(raw))
+            if parsed.scheme or parsed.netloc or not parsed.path or parsed.path.startswith("/"):
+                return match.group(0)
+            target = local_path(raw, original, site)
+            if target is None:
+                return match.group(0)
+            value = urlunsplit(("", "", relative(destination, target, site), parsed.query, parsed.fragment))
+            return key + delimiter + html.escape(value, quote=True) + delimiter
+        return ATTR.sub(rewrite_attr, tag.group(0))
+    return TAGS.sub(rewrite_tag, entry)
+
+
+def materialize_routes(root, site=SITE):
     """Serve every known React route as an actual directory entry on static hosts."""
     entry = (root / "index.html").read_text(encoding="utf-8")
     if not re.search(r'\bid=["\']root["\']', entry):
         raise ValueError("Missing compiled React root")
     for route in ROUTES:
         target = root / route / "index.html"
-        if target.exists() and target.read_text(encoding="utf-8") != entry:
+        relocated = route_entry(entry, route, site)
+        if target.exists() and target.read_text(encoding="utf-8") != relocated:
             raise ValueError("Route conflicts with an authored page: " + route)
-        write(target, entry)
-    # Unknown routes retain the existing Pages fallback; known routes no longer
-    # depend on it. This file must be included in the final link validation.
+        write(target, relocated)
     write(root / "404.html", entry)
     return len(ROUTES)
 
@@ -245,7 +265,7 @@ def build(root, site):
           "\n".join("<url><loc>"+html.escape(u)+"</loc></url>" for u in sitemap) + "\n</urlset>\n")
     write(root/"robots.txt", "User-agent: *\nAllow: /\nSitemap: " + site + "/sitemap.xml\n")
     write(root/".nojekyll", "")
-    route_count = materialize_routes(root)
+    route_count = materialize_routes(root, site)
     checks = verify(root, site)
     report = {"static_route_entries":route_count,"canonical_weeks":len(weeks),"study_views":len(readers),"historical_without_source":archived,
               "indexed_pages":len(entries),"links_repaired":fixed,"internal_files_excluded":len(removed),"verified_links":checks}
