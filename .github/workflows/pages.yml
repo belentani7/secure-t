@@ -41,6 +41,13 @@ jobs:
         env:
           VITE_BASE: /secure-t/
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Assemble and verify unified Python campus
+        run: python scripts/unify_platform.py
+
       # The app uses a client-side router; GitHub Pages has no rewrite rules,
       # so index.html doubles as the 404 page and deep links keep working.
       - name: SPA fallback

@@ -109,3 +109,17 @@ A aplicação React e todos os laboratórios do campus funcionam **100% offline-
 
 - **Sem diplomas oficiais ou telemetria oculta:** O progresso curricular e os relatórios forenses do laboratório permanecem no `localStorage` do dispositivo do estudante, exportáveis em JSON auditável.
 - **Telas institucionais demonstrativas:** As rotas `/record`, `/credentials`, `/faculty`, `/admin` e `/settings` exibem avisos explícitos de modo demonstração e nunca simulam conexões ativas com provedores externos.
+
+
+## Plataforma canônica / Canonical Python publication
+
+GitHub Pages: https://belentani7.github.io/secure-t/ · Catálogo: https://belentani7.github.io/secure-t/explorar/
+
+The existing React client remains the interactive frontend. Python 3.12 assembles its compiled output, normalizes historical navigation, indexes all published HTML, verifies 80 source weeks and 240 readers, distinguishes historical placeholders from real curriculum, removes internal Python/test artifacts from the public tree, and generates the sitemap. Git sources remain intact. The publication gate rejects broken local references and suspected credentials. This is a static deployment; GitHub Pages does not run Python HTTP services. Local read-only runtime: after a Pages-base build, run `python scripts/unify_platform.py --serve` (localhost only; catalog and health endpoints). The existing grading API and external tutor integrations are not activated by this server.
+
+```bash
+pnpm install --frozen-lockfile
+VITE_BASE=/secure-t/ pnpm run build
+python scripts/unify_platform.py
+python scripts/unify_platform.py --serve
+```
