@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#061721">
+<title>Secure T · Incident Studio</title>
+<link rel="stylesheet" href="sala.css">
+<script src="sala.js" defer></script>
+</head>
+<body>
+<header><a id="back" href="./"><svg viewBox="0 0 42 46" aria-hidden="true"><path d="M21 3 39 10V22Q36 36 21 43Q6 36 3 22V10ZM12 21 19 28 31 15"/></svg>SECURE T</a><div><button id="profile">Token</button> <select id="lang" aria-label="Idioma / Language"><option value="es">ES</option><option value="pt">PT</option><option value="en">EN</option></select></div></header>
+<main>
+<section class="hero"><div><small>INCIDENT STUDIO　 /　 SECURE T</small><h1 id="title"></h1><p id="lede"></p></div>
+<svg class="radar" viewBox="0 0 300 240" aria-hidden="true"><g transform="translate(150,120)" stroke="#59a9b5" fill="none">
+<circle r="109"/><circle r="80"/><circle r="51"/><circle r="24"/>
+<path d="M-145 0H145M0-120V120M-77-77 77 77M-77 77 77-77" stroke-dasharray="3 5"/>
+<path class="sweep" d="M0 0 0-109A109 109 0 0 1 77-77Z" fill="#b9ff6022" stroke="#baff70"/>
+<g fill="#c6ff8c"><circle cx="-44" cy="21" r="5"/><circle cx="61" cy="-69" r="6"/><circle cx="28" cy="38" r="4"/></g>
+</g></svg></section>
+<div class="line"><span id="session"></span><progress id="progress" max="9" value="0" aria-label="Progreso / Progress"></progress><span id="score"></span></div>
+<div class="board"><nav id="cases"></nav><section id="work" tabindex="-1"></section></div>
+<aside id="review"></aside>
+</main>
+<footer><span id="rights"></span><p><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" rel="noopener noreferrer" target="_blank">NIST SP 800-61r3 ↗</a>　<a href="https://www.belentani.es/aula/">Aula Belentani ↗</a></p></footer>
+<dialog id="access"><form method="dialog"><button class="close" aria-label="Cerrar / Close">×</button></form>
+<h2>Token</h2><p id="policy"></p>
+<form id="login"><button type="button" id="create"></button><label id="prompt" for="key"></label><input id="key" autocomplete="off" type="password" maxlength="32" required><button id="open"></button></form>
+<div id="active" hidden><input readonly id="newKey" aria-label="Token" hidden><button id="exit"></button><button id="erase"></button></div>
+<p role="status" id="notice"></p></dialog>
+</body></html>
