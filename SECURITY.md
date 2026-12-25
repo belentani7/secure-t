@@ -1,25 +1,41 @@
+# Política de Seguridad
 
+## Versiones Soportadas
 
-<!-- repo-forge:security:inicio -->
-# Seguridad
+| Versión | Soportada |
+|---------|-----------|
+| main    | ✅ Sí     |
+| develop | ✅ Sí     |
 
-## Reportar una vulnerabilidad
+## Reportar una Vulnerabilidad
 
-No abras un issue público. Usa el canal privado de GitHub Security del repositorio.
-Incluye: versión o commit, pasos para reproducir, impacto y, si puedes, una corrección.
+Si descubres una vulnerabilidad de seguridad, por favor reportarla de manera responsable:
 
-## Qué se considera vulnerabilidad
+1. **No abras un issue público** con detalles de la vulnerabilidad
+2. Envía un correo electrónico a: `belentani7studio@proton.com`
+3. Incluye la siguiente información:
+   - Descripción de la vulnerabilidad
+   - Pasos para reproducirla
+   - Impacto potencial
+   - Versión afectada
+   - PoC (si aplica)
 
-- Ejecución de código o comandos no previstos.
-- Lectura o escritura de archivos fuera del alcance declarado.
-- Exposición de credenciales en logs, informes o manifiestos.
-- Dependencia con CVE conocido en una ruta ejecutable.
+## Proceso de Respuesta
 
-## Reglas del proyecto
+- **Confirmación de recepción:** dentro de 48 horas
+- **Evaluación inicial:** dentro de 7 días
+- **Parche o mitigación:** dentro de 30 días (según gravedad)
 
-- Ningún secreto se escribe en disco, en un log ni en un informe.
-- Toda operación de escritura requiere `--apply` explícito.
-- Las operaciones destructivas están bloqueadas por diseño.
+## Escaneo de Seguridad Automatizado
 
-<!-- repo-forge:security -->
-<!-- repo-forge:security:fin -->
+Este repositorio utiliza:
+- **Dependabot** para monitoreo de dependencias vulnerables
+- **CodeQL** para análisis estático de código (SAST)
+- **gitleaks** para detección de secretos en el historial de git
+- **pnpm audit** en el pipeline de CI
+
+## Hallazgos de Seguridad Reconocidos
+
+No hay hallazgos críticos conocidos en la versión actual.
+
+Última actualización: 2026-12-25
